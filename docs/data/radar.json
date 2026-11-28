@@ -1,33 +1,44 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-28 09:45",
+ "consultado": "2026-11-28 10:00",
  "radar": "RMA17",
- "observacion": "2026-11-28 09:06",
+ "observacion": "2026-11-28 09:31",
  "nucleos": [
   {
-   "lat": -32.0645,
-   "lon": -64.9787,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 12.9
+   "lat": -32.0371,
+   "lon": -65.0007,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 10.6
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Los Romeros": {
-   "km": 24.2,
-   "max_dbz": 55,
-   "tope_km": 12.9,
+  "San Javier Y Yacanto": {
+   "km": 2.7,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "nivel": "muy intensa"
+  },
+  "Conlara": {
+   "km": 23.1,
+   "max_dbz": 56,
+   "tope_km": 10.6,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
   "La Poblacion": {
-   "km": 1.8,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "cuenca_de": "Arroyo Cruz Del Quebracho",
+   "km": 3.5,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "nivel": "muy intensa"
+  },
+  "San Javier": {
+   "km": 3.6,
+   "max_dbz": 56,
+   "tope_km": 10.6,
    "nivel": "muy intensa"
   }
  },
- "minutos": 39
+ "minutos": 29
 }
