@@ -1,72 +1,105 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 18:45",
+ "consultado": "2026-11-29 19:03",
  "radar": "RMA1",
- "observacion": "2026-11-29 18:28",
+ "observacion": "2026-11-29 18:46",
  "nucleos": [
   {
-   "lat": -31.5941,
-   "lon": -64.4824,
-   "dbz": 53,
-   "max_dbz": 62,
-   "tope_km": 11.1
+   "lat": -31.4681,
+   "lon": -64.7191,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 12.3
   },
   {
-   "lat": -32.1053,
-   "lon": -64.7406,
-   "dbz": 50,
+   "lat": -32.0964,
+   "lon": -64.7836,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -32.0338,
+   "lon": -64.7621,
+   "dbz": 49,
    "max_dbz": 53,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -32.0785,
-   "lon": -64.8159,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 11.7
+   "tope_km": 13.5
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "SanAntonio_CPaz": {
+   "nucleos": 1,
+   "max_dbz": 59
+  }
+ },
  "localidades": {
-  "Alta Gracia": {
-   "km": 9.3,
-   "max_dbz": 62,
-   "tope_km": 11.1,
-   "cuenca_de": "Arroyo Falda del Carmen",
+  "Villa Carlos Paz": {
+   "km": 22.3,
+   "max_dbz": 59,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
+  "Cuesta Blanca": {
+   "km": 12.4,
+   "max_dbz": 59,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
   "El Corcovado el Torreon": {
-   "km": 30.0,
-   "max_dbz": 54,
-   "tope_km": 11.7,
+   "km": 27.3,
+   "max_dbz": 53,
+   "tope_km": 13.5,
    "cuenca_de": "Rio Santa Rosa",
    "nivel": "intensa"
   },
+  "Mayu Sumaj": {
+   "km": 16.3,
+   "max_dbz": 59,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
   "Santa Mónica": {
-   "km": 18.8,
-   "max_dbz": 54,
-   "tope_km": 11.7,
+   "km": 13.3,
+   "max_dbz": 53,
+   "tope_km": 13.5,
    "cuenca_de": "Río Santa Rosa",
    "nivel": "intensa"
   },
+  "Tala Huasi": {
+   "km": 14.1,
+   "max_dbz": 59,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
   "El Corcovado": {
-   "km": 29.5,
-   "max_dbz": 54,
-   "tope_km": 11.7,
+   "km": 26.2,
+   "max_dbz": 53,
+   "tope_km": 13.5,
    "cuenca_de": "Rio Santa Rosa",
    "nivel": "intensa"
   },
-  "Falda del Carmen": {
-   "km": 1.0,
-   "max_dbz": 62,
-   "tope_km": 11.1,
+  "El Durazno": {
+   "km": 11.6,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "cuenca_de": "Río El Durazno",
    "nivel": "muy intensa"
   },
-  "Villa Yacanto": {
-   "km": 3.5,
+  "San Miguel de los Ríos": {
+   "km": 1.5,
    "max_dbz": 53,
-   "tope_km": 11.7,
+   "tope_km": 13.5,
    "nivel": "intensa"
+  },
+  "Villa Yacanto": {
+   "km": 4.7,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
   }
  },
  "minutos": 17
