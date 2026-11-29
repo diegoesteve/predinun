@@ -1,106 +1,78 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 19:03",
+ "consultado": "2026-11-29 19:15",
  "radar": "RMA1",
- "observacion": "2026-11-29 18:46",
+ "observacion": "2026-11-29 19:04",
  "nucleos": [
   {
-   "lat": -31.4681,
-   "lon": -64.7191,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -32.0964,
-   "lon": -64.7836,
-   "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 11.7
-  },
-  {
    "lat": -32.0338,
-   "lon": -64.7621,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 13.5
+   "lon": -64.7298,
+   "dbz": 53,
+   "max_dbz": 62,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -31.396,
+   "lon": -64.7729,
+   "dbz": 51,
+   "max_dbz": 61,
+   "tope_km": 12.3
   }
  ],
  "cuencas": {
-  "SanAntonio_CPaz": {
+  "Cosquin": {
    "nucleos": 1,
-   "max_dbz": 59
+   "max_dbz": 61
   }
  },
  "localidades": {
-  "Villa Carlos Paz": {
-   "km": 22.3,
-   "max_dbz": 59,
+  "Santa María de Punilla": {
+   "km": 33.5,
+   "max_dbz": 61,
    "tope_km": 12.3,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
-  },
-  "Cuesta Blanca": {
-   "km": 12.4,
-   "max_dbz": 59,
-   "tope_km": 12.3,
-   "cuenca_de": "Rio San Antonio",
+   "cuenca_de": "Río Cosquín",
    "nivel": "muy intensa"
   },
   "El Corcovado el Torreon": {
-   "km": 27.3,
-   "max_dbz": 53,
-   "tope_km": 13.5,
+   "km": 24.7,
+   "max_dbz": 62,
+   "tope_km": 11.1,
    "cuenca_de": "Rio Santa Rosa",
-   "nivel": "intensa"
-  },
-  "Mayu Sumaj": {
-   "km": 16.3,
-   "max_dbz": 59,
-   "tope_km": 12.3,
-   "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
   "Santa Mónica": {
-   "km": 13.3,
-   "max_dbz": 53,
-   "tope_km": 13.5,
+   "km": 10.3,
+   "max_dbz": 62,
+   "tope_km": 11.1,
    "cuenca_de": "Río Santa Rosa",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
-  "Tala Huasi": {
-   "km": 14.1,
-   "max_dbz": 59,
+  "San Roque": {
+   "km": 30.1,
+   "max_dbz": 61,
    "tope_km": 12.3,
-   "cuenca_de": "Rio San Antonio",
+   "cuenca_de": "Lago San Roque",
    "nivel": "muy intensa"
   },
   "El Corcovado": {
-   "km": 26.2,
-   "max_dbz": 53,
-   "tope_km": 13.5,
+   "km": 23.4,
+   "max_dbz": 62,
+   "tope_km": 11.1,
    "cuenca_de": "Rio Santa Rosa",
-   "nivel": "intensa"
-  },
-  "El Durazno": {
-   "km": 11.6,
-   "max_dbz": 55,
-   "tope_km": 11.7,
-   "cuenca_de": "Río El Durazno",
    "nivel": "muy intensa"
   },
   "San Miguel de los Ríos": {
-   "km": 1.5,
-   "max_dbz": 53,
-   "tope_km": 13.5,
-   "nivel": "intensa"
+   "km": 4.0,
+   "max_dbz": 62,
+   "tope_km": 11.1,
+   "nivel": "muy intensa"
   },
   "Villa Yacanto": {
-   "km": 4.7,
-   "max_dbz": 55,
-   "tope_km": 11.7,
+   "km": 4.6,
+   "max_dbz": 62,
+   "tope_km": 11.1,
    "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 11
 }
