@@ -1,116 +1,180 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 07:45",
+ "consultado": "2026-11-29 08:00",
  "radar": "RMA17",
- "observacion": "2026-11-29 07:27",
+ "observacion": "2026-11-29 07:44",
  "nucleos": [
   {
-   "lat": -32.1831,
-   "lon": -64.9018,
-   "dbz": 55,
-   "max_dbz": 58,
+   "lat": -32.2013,
+   "lon": -64.9347,
+   "dbz": 58,
+   "max_dbz": 72,
    "tope_km": 15.2
   },
   {
-   "lat": -32.2833,
-   "lon": -64.8908,
-   "dbz": 53,
-   "max_dbz": 59,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -32.0006,
-   "lon": -64.8908,
-   "dbz": 52,
-   "max_dbz": 59,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -32.4015,
+   "lat": -32.4924,
    "lon": -64.8358,
-   "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 12.9
+   "dbz": 54,
+   "max_dbz": 61,
+   "tope_km": 14.1
   },
   {
-   "lat": -32.0919,
-   "lon": -64.9127,
-   "dbz": 51,
-   "max_dbz": 58,
+   "lat": -32.0463,
+   "lon": -64.9237,
+   "dbz": 53,
+   "max_dbz": 61,
    "tope_km": 17.0
   },
   {
-   "lat": -32.7101,
+   "lat": -32.6195,
    "lon": -64.8798,
-   "dbz": 51,
+   "dbz": 52,
    "max_dbz": 59,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.1375,
+   "lon": -64.9567,
+   "dbz": 52,
+   "max_dbz": 64,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -31.9823,
+   "lon": -64.8908,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -32.3379,
+   "lon": -64.9127,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.9184,
+   "lon": -64.8798,
+   "dbz": 50,
+   "max_dbz": 57,
    "tope_km": 14.1
   }
  ],
  "cuencas": {},
  "localidades": {
+  "Los Reartes": {
+   "km": 28.5,
+   "max_dbz": 57,
+   "tope_km": 14.1,
+   "cuenca_de": "Rio De Los Reartes",
+   "nivel": "muy intensa"
+  },
+  "Alpa Corral": {
+   "km": 15.1,
+   "max_dbz": 59,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio Barrancas",
+   "nivel": "muy intensa"
+  },
   "Cañada del Sauce": {
-   "km": 18.1,
-   "max_dbz": 51,
-   "tope_km": 12.9,
+   "km": 22.2,
+   "max_dbz": 61,
+   "tope_km": 14.1,
    "cuenca_de": "Rio Quillinzo",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "El Corcovado el Torreon": {
-   "km": 39.7,
-   "max_dbz": 59,
-   "tope_km": 12.9,
+   "km": 40.7,
+   "max_dbz": 61,
+   "tope_km": 17.0,
    "cuenca_de": "Rio Santa Rosa",
    "nivel": "muy intensa"
   },
   "Santa Mónica": {
-   "km": 25.9,
-   "max_dbz": 59,
-   "tope_km": 12.9,
+   "km": 28.5,
+   "max_dbz": 61,
+   "tope_km": 17.0,
    "cuenca_de": "Río Santa Rosa",
    "nivel": "muy intensa"
   },
   "Villa la Rivera": {
-   "km": 32.1,
-   "max_dbz": 51,
-   "tope_km": 12.9,
+   "km": 37.5,
+   "max_dbz": 61,
+   "tope_km": 14.1,
    "cuenca_de": "Rio Quillinzo",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
+  },
+  "Paso del Río Seco": {
+   "km": 37.1,
+   "max_dbz": 59,
+   "tope_km": 17.0,
+   "cuenca_de": "Río de las Barrancas",
+   "nivel": "muy intensa"
+  },
+  "Luyaba": {
+   "km": 9.4,
+   "max_dbz": 64,
+   "tope_km": 17.0,
+   "cuenca_de": "Acc Privado",
+   "nivel": "muy intensa"
+  },
+  "Intiyaco": {
+   "km": 15.8,
+   "max_dbz": 57,
+   "tope_km": 14.1,
+   "cuenca_de": "Río de los Reartes",
+   "nivel": "muy intensa"
   },
   "El Corcovado": {
-   "km": 38.8,
-   "max_dbz": 59,
-   "tope_km": 12.9,
+   "km": 40.2,
+   "max_dbz": 61,
+   "tope_km": 17.0,
    "cuenca_de": "Rio Santa Rosa",
    "nivel": "muy intensa"
   },
-  "El Durazno": {
-   "km": 14.0,
-   "max_dbz": 58,
+  "Los Romeros": {
+   "km": 24.9,
+   "max_dbz": 64,
    "tope_km": 17.0,
-   "cuenca_de": "Arroyo Sombra de Toro",
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Capilla Vieja": {
+   "km": 26.1,
+   "max_dbz": 57,
+   "tope_km": 14.1,
+   "cuenca_de": "Rio De Los Reartes",
    "nivel": "muy intensa"
   },
   "San Miguel de los Ríos": {
-   "km": 11.7,
-   "max_dbz": 59,
-   "tope_km": 12.9,
+   "km": 12.3,
+   "max_dbz": 51,
+   "tope_km": 14.1,
    "cuenca_de": "Arroyo Las Socabonas (Las Mesillas)",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
   "Santa Rita": {
-   "km": 41.5,
+   "km": 47.9,
    "max_dbz": 59,
-   "tope_km": 14.1,
+   "tope_km": 17.0,
    "cuenca_de": "Río Cuarto (Chocancharava)",
    "nivel": "muy intensa"
   },
-  "Pueblo Escondido": {
-   "km": 4.4,
-   "max_dbz": 51,
-   "tope_km": 12.9,
-   "nivel": "intensa"
+  "La Boca del Río": {
+   "km": 44.8,
+   "max_dbz": 57,
+   "tope_km": 14.1,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "muy intensa"
+  },
+  "Villa la Merced": {
+   "km": 37.4,
+   "max_dbz": 57,
+   "tope_km": 14.1,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 17
 }
