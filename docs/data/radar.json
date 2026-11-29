@@ -1,10 +1,40 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 14:30",
- "radar": "RMA17",
- "observacion": "2026-11-29 14:08",
- "nucleos": [],
+ "consultado": "2026-11-29 14:46",
+ "radar": "RMA1",
+ "observacion": "2026-11-29 14:34",
+ "nucleos": [
+  {
+   "lat": -32.5159,
+   "lon": -64.7298,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 11.1
+  }
+ ],
  "cuencas": {},
- "localidades": {},
- "minutos": 23
+ "localidades": {
+  "La Cruz": {
+   "km": 29.6,
+   "max_dbz": 48,
+   "tope_km": 11.1,
+   "cuenca_de": "Río de la Cruz",
+   "nivel": "intensa"
+  },
+  "Rio de los Sauces": {
+   "km": 12.8,
+   "max_dbz": 48,
+   "tope_km": 11.1,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "intensa"
+  },
+  "Paso Cabral": {
+   "km": 24.3,
+   "max_dbz": 48,
+   "tope_km": 11.1,
+   "cuenca_de": "Río de la Cruz",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 11
 }
