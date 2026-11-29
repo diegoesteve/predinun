@@ -1,81 +1,73 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 18:30",
+ "consultado": "2026-11-29 18:45",
  "radar": "RMA1",
- "observacion": "2026-11-29 18:10",
+ "observacion": "2026-11-29 18:28",
  "nucleos": [
   {
-   "lat": -31.6121,
-   "lon": -64.5254,
-   "dbz": 55,
-   "max_dbz": 63,
-   "tope_km": 13.5
+   "lat": -31.5941,
+   "lon": -64.4824,
+   "dbz": 53,
+   "max_dbz": 62,
+   "tope_km": 11.1
   },
   {
-   "lat": -32.0874,
-   "lon": -64.8267,
+   "lat": -32.1053,
+   "lon": -64.7406,
    "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -32.3198,
-   "lon": -64.8051,
-   "dbz": 49,
    "max_dbz": 53,
    "tope_km": 11.7
   },
   {
-   "lat": -32.2215,
-   "lon": -64.6868,
-   "dbz": 49,
+   "lat": -32.0785,
+   "lon": -64.8159,
+   "dbz": 50,
    "max_dbz": 54,
-   "tope_km": 11.1
+   "tope_km": 11.7
   }
  ],
  "cuencas": {},
  "localidades": {
   "Alta Gracia": {
-   "km": 6.8,
-   "max_dbz": 63,
-   "tope_km": 13.5,
-   "cuenca_de": "Chicamtoltina",
+   "km": 9.3,
+   "max_dbz": 62,
+   "tope_km": 11.1,
+   "cuenca_de": "Arroyo Falda del Carmen",
    "nivel": "muy intensa"
   },
   "El Corcovado el Torreon": {
-   "km": 30.7,
-   "max_dbz": 55,
+   "km": 30.0,
+   "max_dbz": 54,
    "tope_km": 11.7,
    "cuenca_de": "Rio Santa Rosa",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
   "Santa Mónica": {
-   "km": 20.0,
-   "max_dbz": 55,
+   "km": 18.8,
+   "max_dbz": 54,
    "tope_km": 11.7,
    "cuenca_de": "Río Santa Rosa",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
   "El Corcovado": {
-   "km": 30.3,
-   "max_dbz": 55,
+   "km": 29.5,
+   "max_dbz": 54,
    "tope_km": 11.7,
    "cuenca_de": "Rio Santa Rosa",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
   "Falda del Carmen": {
-   "km": 4.9,
-   "max_dbz": 63,
-   "tope_km": 13.5,
+   "km": 1.0,
+   "max_dbz": 62,
+   "tope_km": 11.1,
    "nivel": "muy intensa"
   },
-  "Pozo del Tala": {
-   "km": 3.0,
-   "max_dbz": 63,
-   "tope_km": 13.5,
-   "cuenca_de": "Arroyo de la Buena Esperanza",
-   "nivel": "muy intensa"
+  "Villa Yacanto": {
+   "km": 3.5,
+   "max_dbz": 53,
+   "tope_km": 11.7,
+   "nivel": "intensa"
   }
  },
- "minutos": 20
+ "minutos": 17
 }
