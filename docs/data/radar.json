@@ -1,40 +1,54 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 07:15",
+ "consultado": "2026-11-29 07:31",
  "radar": "RMA17",
- "observacion": "2026-11-29 06:54",
+ "observacion": "2026-11-29 07:19",
  "nucleos": [
   {
-   "lat": -32.2195,
-   "lon": -64.9018,
-   "dbz": 52,
-   "max_dbz": 52,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -32.6467,
-   "lon": -64.3082,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -32.0554,
-   "lon": -64.9127,
-   "dbz": 49,
-   "max_dbz": 51,
+   "lat": -32.0006,
+   "lon": -64.8908,
+   "dbz": 53,
+   "max_dbz": 60,
    "tope_km": 12.9
+  },
+  {
+   "lat": -32.6285,
+   "lon": -64.3192,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 10.6
   }
  ],
  "cuencas": {},
  "localidades": {
-  "El Durazno": {
-   "km": 16.4,
-   "max_dbz": 51,
+  "El Corcovado el Torreon": {
+   "km": 39.7,
+   "max_dbz": 60,
    "tope_km": 12.9,
-   "cuenca_de": "Arroyo Sombra de Toro",
-   "nivel": "intensa"
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "Santa Mónica": {
+   "km": 25.9,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "cuenca_de": "Río Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "El Corcovado": {
+   "km": 38.8,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "San Miguel de los Ríos": {
+   "km": 11.7,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "cuenca_de": "Arroyo Las Socabonas (Las Mesillas)",
+   "nivel": "muy intensa"
   }
  },
- "minutos": 21
+ "minutos": 12
 }
