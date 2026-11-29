@@ -1,7 +1,7 @@
 {
- "generado": "2026-11-29 15:00",
+ "generado": "2026-11-29 17:00",
  "horas": 48,
- "smap_atraso_dias": 2.8,
+ "smap_atraso_dias": 1.9,
  "cuencas": [
   {
    "cuenca": "SierrasChicas",
@@ -34,11 +34,11 @@
    "nivel": "naranja",
    "nivel_por_lluvia": "naranja",
    "suelo": {
-    "smap_m3m3": 0.123,
+    "smap_m3m3": 0.122,
     "smap_percentil": 75,
-    "smap_fecha": "2026-11-26 22:30 UTC",
-    "estimado_hoy_m3m3": 0.104,
-    "estimado_hoy_percentil": 39,
+    "smap_fecha": "2026-11-27 22:30 UTC",
+    "estimado_hoy_m3m3": 0.106,
+    "estimado_hoy_percentil": 42,
     "percentil": 75,
     "es_estimado": false,
     "estado": "normal"
@@ -88,12 +88,12 @@
    "nivel": "naranja",
    "nivel_por_lluvia": "naranja",
    "suelo": {
-    "smap_m3m3": 0.129,
-    "smap_percentil": 79,
-    "smap_fecha": "2026-11-26 22:30 UTC",
-    "estimado_hoy_m3m3": 0.108,
-    "estimado_hoy_percentil": 44,
-    "percentil": 79,
+    "smap_m3m3": 0.128,
+    "smap_percentil": 77,
+    "smap_fecha": "2026-11-27 22:30 UTC",
+    "estimado_hoy_m3m3": 0.115,
+    "estimado_hoy_percentil": 53,
+    "percentil": 77,
     "es_estimado": false,
     "estado": "normal"
    },
@@ -142,11 +142,11 @@
    "nivel": "naranja",
    "nivel_por_lluvia": "naranja",
    "suelo": {
-    "smap_m3m3": 0.156,
+    "smap_m3m3": 0.154,
     "smap_percentil": 80,
-    "smap_fecha": "2026-11-26 22:30 UTC",
-    "estimado_hoy_m3m3": 0.138,
-    "estimado_hoy_percentil": 64,
+    "smap_fecha": "2026-11-27 22:30 UTC",
+    "estimado_hoy_m3m3": 0.144,
+    "estimado_hoy_percentil": 68,
     "percentil": 80,
     "es_estimado": false,
     "estado": "saturado"
@@ -189,20 +189,20 @@
     }
    },
    "ensambles": {
-    "GFS ENS": 0.26,
-    "ICON EPS": 0.65
+    "ECMWF ENS": 0.12,
+    "GFS ENS": 0.26
    },
    "nivel": "naranja",
    "nivel_por_lluvia": "naranja",
    "suelo": {
-    "smap_m3m3": 0.18,
-    "smap_percentil": 80,
-    "smap_fecha": "2026-11-26 22:30 UTC",
-    "estimado_hoy_m3m3": 0.142,
-    "estimado_hoy_percentil": 19,
-    "percentil": 80,
+    "smap_m3m3": 0.178,
+    "smap_percentil": 79,
+    "smap_fecha": "2026-11-27 22:30 UTC",
+    "estimado_hoy_m3m3": 0.159,
+    "estimado_hoy_percentil": 41,
+    "percentil": 79,
     "es_estimado": false,
-    "estado": "saturado"
+    "estado": "normal"
    },
    "secado": {
     "dias_atras": 10,
@@ -239,26 +239,26 @@
     "prob": [
      0.0,
      0.0,
-     0.37,
+     0.29,
+     0.02,
+     0.01,
+     0.0,
+     0.0,
      0.03,
-     0.02,
-     0.0,
-     0.0,
-     0.05,
-     0.02,
-     0.06
+     0.01,
+     0.04
     ],
     "mm": [
-     0.2,
-     2.1,
-     20.2,
-     2.1,
      0.6,
+     2.0,
+     16.1,
+     2.3,
+     0.4,
      0.1,
-     0.9,
-     2.1,
-     1.4,
-     3.3
+     1.0,
+     1.7,
+     1.5,
+     4.3
     ]
    },
    "Cosquin": {
@@ -319,18 +319,18 @@
    },
    "Capital": {
     "nombre": "Capital (experimental)",
-    "suelo_saturado": true,
+    "suelo_saturado": false,
     "prob": [
      0.0,
-     0.12,
-     0.65,
-     0.08,
-     0.01,
+     0.05,
+     0.38,
+     0.02,
      0.0,
-     0.01,
      0.0,
-     0.01,
-     0.07
+     0.0,
+     0.0,
+     0.0,
+     0.02
     ],
     "mm": [
      0.8,
