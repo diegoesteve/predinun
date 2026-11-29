@@ -1,61 +1,95 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 17:30",
+ "consultado": "2026-11-29 17:45",
  "radar": "RMA1",
- "observacion": "2026-11-29 17:16",
+ "observacion": "2026-11-29 17:34",
  "nucleos": [
   {
-   "lat": -32.1322,
-   "lon": -64.6438,
+   "lat": -31.666,
+   "lon": -64.6222,
    "dbz": 53,
-   "max_dbz": 61,
-   "tope_km": 12.9
+   "max_dbz": 66,
+   "tope_km": 14.7
   },
   {
-   "lat": -31.693,
-   "lon": -64.676,
-   "dbz": 53,
-   "max_dbz": 62,
-   "tope_km": 15.8
+   "lat": -32.1322,
+   "lon": -64.633,
+   "dbz": 52,
+   "max_dbz": 61,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.1501,
+   "lon": -64.8051,
+   "dbz": 50,
+   "max_dbz": 58,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.8536,
+   "lon": -64.8697,
+   "dbz": 47,
+   "max_dbz": 48,
+   "tope_km": 11.7
   }
  ],
  "cuencas": {},
  "localidades": {
   "Anisacate": {
-   "km": 24.6,
-   "max_dbz": 62,
-   "tope_km": 15.8,
+   "km": 20.3,
+   "max_dbz": 66,
+   "tope_km": 14.7,
    "cuenca_de": "Río Anizacate",
    "nivel": "muy intensa"
   },
   "Amboy": {
-   "km": 7.7,
+   "km": 6.9,
    "max_dbz": 61,
-   "tope_km": 12.9,
+   "tope_km": 12.3,
    "cuenca_de": "Arroyo Amboy",
    "nivel": "muy intensa"
   },
   "La Serranita": {
-   "km": 21.1,
-   "max_dbz": 62,
-   "tope_km": 15.8,
+   "km": 17.2,
+   "max_dbz": 66,
+   "tope_km": 14.7,
    "cuenca_de": "Río Anizacate",
    "nivel": "muy intensa"
   },
+  "El Durazno": {
+   "km": 2.1,
+   "max_dbz": 58,
+   "tope_km": 12.3,
+   "cuenca_de": "Arroyo Sombra de Toro",
+   "nivel": "muy intensa"
+  },
+  "Villa el Chacay": {
+   "km": 3.1,
+   "max_dbz": 48,
+   "tope_km": 11.7,
+   "nivel": "intensa"
+  },
   "La Paisanita": {
-   "km": 18.5,
-   "max_dbz": 62,
-   "tope_km": 15.8,
+   "km": 14.5,
+   "max_dbz": 66,
+   "tope_km": 14.7,
    "cuenca_de": "Río Anizacate",
    "nivel": "muy intensa"
   },
   "Villa Amancay": {
-   "km": 9.8,
+   "km": 9.0,
    "max_dbz": 61,
-   "tope_km": 12.9,
+   "tope_km": 12.3,
    "cuenca_de": "Arroyo Amboy",
    "nivel": "muy intensa"
+  },
+  "Santa Rita": {
+   "km": 34.1,
+   "max_dbz": 48,
+   "tope_km": 11.7,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "intensa"
   }
  },
- "minutos": 14
+ "minutos": 11
 }
