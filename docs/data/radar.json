@@ -1,46 +1,81 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 18:16",
+ "consultado": "2026-11-29 18:19",
  "radar": "RMA1",
- "observacion": "2026-11-29 18:01",
+ "observacion": "2026-11-29 18:10",
  "nucleos": [
   {
    "lat": -31.6121,
-   "lon": -64.5039,
-   "dbz": 54,
+   "lon": -64.5254,
+   "dbz": 55,
    "max_dbz": 63,
-   "tope_km": 12.9
+   "tope_km": 13.5
   },
   {
-   "lat": -32.2037,
-   "lon": -64.7298,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 12.9
+   "lat": -32.0874,
+   "lon": -64.8267,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -32.3198,
+   "lon": -64.8051,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -32.2215,
+   "lon": -64.6868,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 11.1
   }
  ],
  "cuencas": {},
  "localidades": {
   "Alta Gracia": {
-   "km": 5.0,
+   "km": 6.8,
    "max_dbz": 63,
-   "tope_km": 12.9,
+   "tope_km": 13.5,
    "cuenca_de": "Chicamtoltina",
    "nivel": "muy intensa"
   },
+  "El Corcovado el Torreon": {
+   "km": 30.7,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "Santa Mónica": {
+   "km": 20.0,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "cuenca_de": "Río Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "El Corcovado": {
+   "km": 30.3,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
   "Falda del Carmen": {
-   "km": 3.5,
+   "km": 4.9,
    "max_dbz": 63,
-   "tope_km": 12.9,
+   "tope_km": 13.5,
    "nivel": "muy intensa"
   },
   "Pozo del Tala": {
-   "km": 1.0,
+   "km": 3.0,
    "max_dbz": 63,
-   "tope_km": 12.9,
+   "tope_km": 13.5,
    "cuenca_de": "Arroyo de la Buena Esperanza",
    "nivel": "muy intensa"
   }
  },
- "minutos": 14
+ "minutos": 9
 }
