@@ -1,40 +1,59 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 03:15",
+ "consultado": "2026-11-29 03:30",
  "radar": "RMA17",
- "observacion": "2026-11-29 02:57",
+ "observacion": "2026-11-29 03:14",
  "nucleos": [
   {
-   "lat": -32.0371,
-   "lon": -64.9127,
-   "dbz": 51,
-   "max_dbz": 55,
+   "lat": -32.0006,
+   "lon": -65.0007,
+   "dbz": 54,
+   "max_dbz": 60,
+   "tope_km": 15.8
+  },
+  {
+   "lat": -32.0554,
+   "lon": -64.9567,
+   "dbz": 49,
+   "max_dbz": 52,
    "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "El Corcovado el Torreon": {
-   "km": 40.1,
-   "max_dbz": 55,
-   "tope_km": 17.0,
-   "cuenca_de": "Rio Santa Rosa",
+  "Villa Dolores": {
+   "km": 21.1,
+   "max_dbz": 60,
+   "tope_km": 15.8,
+   "cuenca_de": "Rio De Los Sauces",
    "nivel": "muy intensa"
   },
-  "Santa Mónica": {
-   "km": 27.5,
-   "max_dbz": 55,
-   "tope_km": 17.0,
-   "cuenca_de": "Río Santa Rosa",
+  "Chuchiras": {
+   "km": 8.0,
+   "max_dbz": 60,
+   "tope_km": 15.8,
+   "cuenca_de": "Arroyo Chuchiras",
    "nivel": "muy intensa"
   },
-  "El Corcovado": {
-   "km": 39.4,
-   "max_dbz": 55,
+  "San Javier Y Yacanto": {
+   "km": 4.1,
+   "max_dbz": 60,
+   "tope_km": 15.8,
+   "nivel": "muy intensa"
+  },
+  "Conlara": {
+   "km": 26.6,
+   "max_dbz": 52,
    "tope_km": 17.0,
-   "cuenca_de": "Rio Santa Rosa",
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "San Javier": {
+   "km": 1.1,
+   "max_dbz": 60,
+   "tope_km": 15.8,
    "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 17
 }
