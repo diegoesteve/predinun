@@ -1,40 +1,59 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 06:45",
+ "consultado": "2026-11-29 07:00",
  "radar": "RMA17",
- "observacion": "2026-11-29 06:30",
+ "observacion": "2026-11-29 06:38",
  "nucleos": [
   {
-   "lat": -32.1831,
+   "lat": -32.1739,
    "lon": -64.9127,
-   "dbz": 55,
+   "dbz": 50,
    "max_dbz": 55,
-   "tope_km": 15.2
+   "tope_km": 17.0
   },
   {
-   "lat": -32.9544,
+   "lat": -32.5015,
+   "lon": -64.8138,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -32.2833,
    "lon": -65.0227,
-   "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 11.1
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Tilisarao": {
-   "km": 31.8,
-   "max_dbz": 50,
-   "tope_km": 11.1,
-   "cuenca_de": "sin nombre",
+  "Cañada del Sauce": {
+   "km": 21.2,
+   "max_dbz": 54,
+   "tope_km": 14.7,
+   "cuenca_de": "Rio Quillinzo",
    "nivel": "intensa"
   },
-  "El Tala": {
-   "km": 12.8,
-   "max_dbz": 50,
-   "tope_km": 11.1,
-   "cuenca_de": "sin nombre",
+  "La Ramada": {
+   "km": 3.5,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "nivel": "intensa"
+  },
+  "Villa la Rivera": {
+   "km": 36.6,
+   "max_dbz": 54,
+   "tope_km": 14.7,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "intensa"
+  },
+  "Paraje las Chacras": {
+   "km": 4.5,
+   "max_dbz": 52,
+   "tope_km": 17.0,
    "nivel": "intensa"
   }
  },
- "minutos": 15
+ "minutos": 22
 }
