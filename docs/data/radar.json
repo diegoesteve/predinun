@@ -1,9 +1,26 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 10:00",
- "radar": null,
- "observacion": null,
- "nucleos": [],
+ "consultado": "2026-11-29 10:07",
+ "radar": "RMA17",
+ "observacion": "2026-11-29 09:54",
+ "nucleos": [
+  {
+   "lat": -32.2742,
+   "lon": -64.9787,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 7.6
+  }
+ ],
  "cuencas": {},
- "localidades": {}
+ "localidades": {
+  "Cruz de Caña": {
+   "km": 4.8,
+   "max_dbz": 51,
+   "tope_km": 7.6,
+   "cuenca_de": "Arroyo Seco",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 13
 }
