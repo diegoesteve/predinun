@@ -1,20 +1,41 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 03:45",
+ "consultado": "2026-11-29 04:00",
  "radar": "RMA17",
- "observacion": "2026-11-29 03:14",
+ "observacion": "2026-11-29 03:46",
  "nucleos": [
   {
-   "lat": -32.0006,
-   "lon": -65.0007,
+   "lat": -32.0189,
+   "lon": -64.9457,
    "dbz": 54,
-   "max_dbz": 60,
-   "tope_km": 15.8
+   "max_dbz": 54,
+   "tope_km": 17.0
   },
   {
-   "lat": -32.0554,
+   "lat": -31.9275,
+   "lon": -64.9457,
+   "dbz": 54,
+   "max_dbz": 54,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.5469,
+   "lon": -64.9018,
+   "dbz": 54,
+   "max_dbz": 60,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.3288,
    "lon": -64.9567,
-   "dbz": 49,
+   "dbz": 53,
+   "max_dbz": 59,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -32.2195,
+   "lon": -65.0007,
+   "dbz": 52,
    "max_dbz": 52,
    "tope_km": 17.0
   }
@@ -22,38 +43,85 @@
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 21.1,
-   "max_dbz": 60,
-   "tope_km": 15.8,
-   "cuenca_de": "Rio De Los Sauces",
-   "nivel": "muy intensa"
-  },
-  "Chuchiras": {
-   "km": 8.0,
-   "max_dbz": 60,
-   "tope_km": 15.8,
-   "cuenca_de": "Arroyo Chuchiras",
-   "nivel": "muy intensa"
-  },
-  "San Javier Y Yacanto": {
-   "km": 4.1,
-   "max_dbz": 60,
-   "tope_km": 15.8,
-   "nivel": "muy intensa"
-  },
-  "Conlara": {
-   "km": 26.6,
-   "max_dbz": 52,
+   "km": 18.8,
+   "max_dbz": 54,
    "tope_km": 17.0,
-   "cuenca_de": "sin nombre",
+   "cuenca_de": "Canal De Riego",
    "nivel": "intensa"
   },
-  "San Javier": {
-   "km": 1.1,
+  "La Paz": {
+   "km": 4.3,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "nivel": "intensa"
+  },
+  "Cañada del Sauce": {
+   "km": 30.8,
    "max_dbz": 60,
-   "tope_km": 15.8,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio Quillinzo",
    "nivel": "muy intensa"
+  },
+  "Villa de Merlo": {
+   "km": 3.2,
+   "max_dbz": 59,
+   "tope_km": 14.7,
+   "nivel": "muy intensa"
+  },
+  "Villa la Rivera": {
+   "km": 46.2,
+   "max_dbz": 60,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
+  },
+  "Las Tapias": {
+   "km": 14.5,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "intensa"
+  },
+  "Las Chacras Norte": {
+   "km": 8.7,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo Los Hornillos",
+   "nivel": "intensa"
+  },
+  "San Javier Y Yacanto": {
+   "km": 6.0,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo San Javier",
+   "nivel": "intensa"
+  },
+  "Santa Rosa del Conlara": {
+   "km": 20.2,
+   "max_dbz": 59,
+   "tope_km": 14.7,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Paraje las Chacras": {
+   "km": 3.5,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "nivel": "intensa"
+  },
+  "Loma Bola": {
+   "km": 2.6,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "nivel": "intensa"
+  },
+  "Los Hornillos": {
+   "km": 4.0,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio Los Hornillos",
+   "nivel": "intensa"
   }
  },
- "minutos": 32
+ "minutos": 14
 }
