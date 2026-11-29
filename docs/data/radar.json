@@ -1,39 +1,116 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 04:45",
+ "consultado": "2026-11-29 05:00",
  "radar": "RMA17",
- "observacion": "2026-11-29 04:27",
+ "observacion": "2026-11-29 04:35",
  "nucleos": [
   {
-   "lat": -32.1284,
-   "lon": -64.9347,
+   "lat": -32.6195,
+   "lon": -64.9018,
    "dbz": 52,
-   "max_dbz": 57,
+   "max_dbz": 52,
    "tope_km": 17.0
+  },
+  {
+   "lat": -32.1922,
+   "lon": -64.9347,
+   "dbz": 51,
+   "max_dbz": 58,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.4288,
+   "lon": -64.9237,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 12.9
   },
   {
    "lat": -32.0554,
    "lon": -64.9457,
-   "dbz": 50,
+   "dbz": 51,
    "max_dbz": 53,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.1284,
+   "lon": -64.9567,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -31.9458,
+   "lon": -64.9347,
+   "dbz": 49,
+   "max_dbz": 54,
    "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "El Durazno": {
-   "km": 14.5,
-   "max_dbz": 57,
+  "Alpa Corral": {
+   "km": 17.0,
+   "max_dbz": 52,
    "tope_km": 17.0,
-   "cuenca_de": "Arroyo Sombra de Toro",
+   "cuenca_de": "Rio Barrancas",
+   "nivel": "intensa"
+  },
+  "Villa Dolores": {
+   "km": 19.9,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "cuenca_de": "Canal De Riego",
+   "nivel": "intensa"
+  },
+  "Cañada del Sauce": {
+   "km": 26.8,
+   "max_dbz": 51,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "intensa"
+  },
+  "La Travesía": {
+   "km": 8.1,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo de la Cal",
    "nivel": "muy intensa"
   },
+  "Villa la Rivera": {
+   "km": 40.9,
+   "max_dbz": 51,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "intensa"
+  },
+  "Las Tapias": {
+   "km": 15.3,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "intensa"
+  },
+  "Paso del Río Seco": {
+   "km": 38.7,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "cuenca_de": "Río de las Barrancas",
+   "nivel": "intensa"
+  },
+  "Villa de las Rosas": {
+   "km": 6.0,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo Las Chacras",
+   "nivel": "intensa"
+  },
   "Los Romeros": {
-   "km": 27.5,
-   "max_dbz": 53,
+   "km": 24.9,
+   "max_dbz": 56,
    "tope_km": 17.0,
    "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "La Poblacion": {
    "km": 4.9,
@@ -41,7 +118,27 @@
    "tope_km": 17.0,
    "cuenca_de": "Arroyo Cruz Del Quebracho",
    "nivel": "intensa"
+  },
+  "Santa Rita": {
+   "km": 49.4,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "intensa"
+  },
+  "Unión de los Rios": {
+   "km": 13.9,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo El Talita",
+   "nivel": "intensa"
+  },
+  "Pueblo Escondido": {
+   "km": 4.7,
+   "max_dbz": 51,
+   "tope_km": 12.9,
+   "nivel": "intensa"
   }
  },
- "minutos": 18
+ "minutos": 25
 }
