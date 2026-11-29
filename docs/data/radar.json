@@ -1,47 +1,40 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-29 06:30",
+ "consultado": "2026-11-29 06:45",
  "radar": "RMA17",
- "observacion": "2026-11-29 06:13",
+ "observacion": "2026-11-29 06:30",
  "nucleos": [
   {
-   "lat": -32.1648,
-   "lon": -64.9018,
-   "dbz": 52,
-   "max_dbz": 66,
+   "lat": -32.1831,
+   "lon": -64.9127,
+   "dbz": 55,
+   "max_dbz": 55,
    "tope_km": 15.2
   },
   {
-   "lat": -32.2195,
-   "lon": -64.9567,
-   "dbz": 51,
-   "max_dbz": 63,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -32.0828,
-   "lon": -64.9237,
+   "lat": -32.9544,
+   "lon": -65.0227,
    "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 17.0
+   "max_dbz": 50,
+   "tope_km": 11.1
   }
  ],
  "cuencas": {},
  "localidades": {
-  "El Durazno": {
-   "km": 11.2,
-   "max_dbz": 66,
-   "tope_km": 15.2,
-   "cuenca_de": "Arroyo Sombra de Toro",
-   "nivel": "muy intensa"
+  "Tilisarao": {
+   "km": 31.8,
+   "max_dbz": 50,
+   "tope_km": 11.1,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
   },
-  "Loma Bola": {
-   "km": 6.7,
-   "max_dbz": 63,
-   "tope_km": 17.0,
-   "cuenca_de": "Arroyo El Arenal",
-   "nivel": "muy intensa"
+  "El Tala": {
+   "km": 12.8,
+   "max_dbz": 50,
+   "tope_km": 11.1,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
   }
  },
- "minutos": 17
+ "minutos": 15
 }
