@@ -1,7 +1,47 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-11-29 16:15",
+ "consultado": "2026-11-29 16:30",
  "alertas": [
+  {
+   "id": "2026_11_29_1913_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-11-29T19:13:00-03:00",
+   "hasta": "2026-11-29T21:13:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "zona": "CORDOBA: RIO CUARTO.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_29_1913_cap_es.xml",
+   "desde_local": "29/11 19:13",
+   "hasta_local": "29/11 21:13",
+   "localidades": 5,
+   "poligonos": [
+    [
+     [
+      -64.9,
+      -33.48
+     ],
+     [
+      -64.91,
+      -33.09
+     ],
+     [
+      -64.26,
+      -32.95
+     ],
+     [
+      -64.32,
+      -33.46
+     ],
+     [
+      -64.9,
+      -33.48
+     ]
+    ]
+   ]
+  },
   {
    "id": "CAP_20261129084710_Tormenta_Patagonia_alertas_alertas_14",
    "tipo": "alerta",
@@ -11215,10 +11255,12 @@
    "CAP_20261129084710_Tormenta_Llanura_alertas_alertas_57"
   ],
   "Rio Cuarto": [
+   "2026_11_29_1913_cap_es",
    "CAP_20261129084710_Tormenta_Patagonia_alertas_alertas_55",
    "CAP_20261129084710_Tormenta_Llanura_alertas_alertas_55"
   ],
   "Santa Catalina": [
+   "2026_11_29_1913_cap_es",
    "CAP_20261129084710_Tormenta_Patagonia_alertas_alertas_55",
    "CAP_20261129084710_Tormenta_Llanura_alertas_alertas_55"
   ],
@@ -11227,6 +11269,7 @@
    "CAP_20261129084710_Tormenta_Llanura_alertas_alertas_55"
   ],
   "La Carolina el Potosí": [
+   "2026_11_29_1913_cap_es",
    "CAP_20261129084710_Tormenta_Patagonia_alertas_alertas_55",
    "CAP_20261129084710_Tormenta_Llanura_alertas_alertas_55"
   ],
@@ -11259,10 +11302,12 @@
    "CAP_20261129084710_Tormenta_Llanura_alertas_alertas_55"
   ],
   "Las Higueras": [
+   "2026_11_29_1913_cap_es",
    "CAP_20261129084710_Tormenta_Patagonia_alertas_alertas_55",
    "CAP_20261129084710_Tormenta_Llanura_alertas_alertas_55"
   ],
   "Las Vertientes": [
+   "2026_11_29_1913_cap_es",
    "CAP_20261129084710_Tormenta_Patagonia_alertas_alertas_55",
    "CAP_20261129084710_Tormenta_Llanura_alertas_alertas_55"
   ],
