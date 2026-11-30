@@ -1,82 +1,103 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-30 16:30",
+ "consultado": "2026-11-30 16:45",
  "radar": "RMA1",
- "observacion": "2026-11-30 16:20",
+ "observacion": "2026-11-30 16:29",
  "nucleos": [
   {
-   "lat": -32.0517,
-   "lon": -64.902,
-   "dbz": 50,
+   "lat": -31.9711,
+   "lon": -64.7836,
+   "dbz": 51,
+   "max_dbz": 62,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -31.9979,
+   "lon": -64.8912,
+   "dbz": 51,
    "max_dbz": 57,
    "tope_km": 14.1
   },
   {
-   "lat": -31.9442,
-   "lon": -64.8267,
-   "dbz": 50,
-   "max_dbz": 60,
-   "tope_km": 14.1
+   "lat": -32.0874,
+   "lon": -64.902,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 12.9
   }
  ],
  "cuencas": {},
  "localidades": {
   "Los Reartes": {
-   "km": 23.6,
-   "max_dbz": 60,
-   "tope_km": 14.1,
+   "km": 20.1,
+   "max_dbz": 62,
+   "tope_km": 14.7,
    "cuenca_de": "Rio De Los Reartes",
    "nivel": "muy intensa"
   },
   "El Corcovado el Torreon": {
-   "km": 38.6,
+   "km": 39.9,
    "max_dbz": 57,
    "tope_km": 14.1,
    "cuenca_de": "Rio Santa Rosa",
    "nivel": "muy intensa"
   },
   "Santa Mónica": {
-   "km": 26.5,
+   "km": 26.0,
    "max_dbz": 57,
    "tope_km": 14.1,
    "cuenca_de": "Río Santa Rosa",
    "nivel": "muy intensa"
   },
   "Intiyaco": {
-   "km": 10.2,
-   "max_dbz": 60,
-   "tope_km": 14.1,
+   "km": 6.0,
+   "max_dbz": 62,
+   "tope_km": 14.7,
    "cuenca_de": "Río de los Reartes",
    "nivel": "muy intensa"
   },
   "El Corcovado": {
-   "km": 38.0,
+   "km": 38.9,
    "max_dbz": 57,
    "tope_km": 14.1,
    "cuenca_de": "Rio Santa Rosa",
    "nivel": "muy intensa"
   },
+  "El Durazno": {
+   "km": 13.4,
+   "max_dbz": 54,
+   "tope_km": 12.9,
+   "cuenca_de": "Arroyo Sombra de Toro",
+   "nivel": "intensa"
+  },
   "Capilla Vieja": {
-   "km": 21.1,
-   "max_dbz": 60,
-   "tope_km": 14.1,
+   "km": 17.7,
+   "max_dbz": 62,
+   "tope_km": 14.7,
    "cuenca_de": "Rio De Los Reartes",
    "nivel": "muy intensa"
   },
-  "La Boca del Río": {
-   "km": 40.6,
-   "max_dbz": 60,
+  "San Miguel de los Ríos": {
+   "km": 11.8,
+   "max_dbz": 57,
    "tope_km": 14.1,
+   "cuenca_de": "Arroyo Las Socabonas (Las Mesillas)",
+   "nivel": "muy intensa"
+  },
+  "La Boca del Río": {
+   "km": 37.7,
+   "max_dbz": 62,
+   "tope_km": 14.7,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 33.7,
-   "max_dbz": 60,
-   "tope_km": 14.1,
+   "km": 31.6,
+   "max_dbz": 62,
+   "tope_km": 14.7,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   }
  },
- "minutos": 11
+ "minutos": 17
 }
