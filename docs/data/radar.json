@@ -1,74 +1,95 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-30 15:46",
+ "consultado": "2026-11-30 16:00",
  "radar": "RMA1",
- "observacion": "2026-11-30 15:35",
+ "observacion": "2026-11-30 15:53",
  "nucleos": [
   {
-   "lat": -31.8725,
-   "lon": -64.8267,
-   "dbz": 53,
-   "max_dbz": 61,
-   "tope_km": 11.7
+   "lat": -31.9173,
+   "lon": -64.8159,
+   "dbz": 50,
+   "max_dbz": 59,
+   "tope_km": 12.9
   },
   {
-   "lat": -31.98,
-   "lon": -65.1924,
+   "lat": -32.596,
+   "lon": -64.8267,
    "dbz": 49,
-   "max_dbz": 56,
-   "tope_km": 17.0
+   "max_dbz": 51,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -32.0606,
+   "lon": -65.1494,
+   "dbz": 48,
+   "max_dbz": 55,
+   "tope_km": 14.7
   }
  ],
  "cuencas": {},
  "localidades": {
+  "La Cruz": {
+   "km": 42.3,
+   "max_dbz": 51,
+   "tope_km": 12.9,
+   "cuenca_de": "Río de la Cruz",
+   "nivel": "intensa"
+  },
+  "Rio de los Sauces": {
+   "km": 22.7,
+   "max_dbz": 51,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "intensa"
+  },
   "Los Reartes": {
-   "km": 21.0,
-   "max_dbz": 61,
-   "tope_km": 11.7,
-   "cuenca_de": "Río del Medio",
-   "nivel": "muy intensa"
-  },
-  "Villa Dolores": {
-   "km": 4.5,
-   "max_dbz": 56,
-   "tope_km": 17.0,
-   "nivel": "muy intensa"
-  },
-  "Villa Berna": {
-   "km": 9.8,
-   "max_dbz": 61,
-   "tope_km": 11.7,
-   "cuenca_de": "Río del Medio",
+   "km": 22.5,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio De Los Reartes",
    "nivel": "muy intensa"
   },
   "La Cumbrecita": {
-   "km": 5.3,
-   "max_dbz": 61,
-   "tope_km": 11.7,
-   "cuenca_de": "Rio Del Medio",
+   "km": 4.6,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
+  },
+  "Paso Cabral": {
+   "km": 36.7,
+   "max_dbz": 51,
+   "tope_km": 12.9,
+   "cuenca_de": "Río de la Cruz",
+   "nivel": "intensa"
+  },
+  "Intiyaco": {
+   "km": 10.3,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "cuenca_de": "Río de los Reartes",
+   "nivel": "muy intensa"
+  },
+  "Capilla Vieja": {
+   "km": 20.1,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio De Los Reartes",
    "nivel": "muy intensa"
   },
   "La Boca del Río": {
-   "km": 39.2,
-   "max_dbz": 61,
-   "tope_km": 11.7,
+   "km": 38.9,
+   "max_dbz": 59,
+   "tope_km": 12.9,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 31.2,
-   "max_dbz": 61,
-   "tope_km": 11.7,
+   "km": 31.6,
+   "max_dbz": 59,
+   "tope_km": 12.9,
    "cuenca_de": "Río de los Molinos",
-   "nivel": "muy intensa"
-  },
-  "Los Cajones": {
-   "km": 18.7,
-   "max_dbz": 56,
-   "tope_km": 17.0,
-   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   }
  },
- "minutos": 11
+ "minutos": 8
 }
