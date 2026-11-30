@@ -1,86 +1,93 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-30 20:00",
+ "consultado": "2026-11-30 20:15",
  "radar": "RMA1",
- "observacion": "2026-11-30 19:47",
+ "observacion": "2026-11-30 19:56",
  "nucleos": [
   {
-   "lat": -32.8536,
-   "lon": -65.2785,
+   "lat": -32.8802,
+   "lon": -65.2139,
    "dbz": 54,
-   "max_dbz": 66,
+   "max_dbz": 63,
    "tope_km": 17.0
   },
   {
-   "lat": -32.4892,
-   "lon": -65.4937,
-   "dbz": 53,
-   "max_dbz": 60,
+   "lat": -32.7471,
+   "lon": -65.5905,
+   "dbz": 52,
+   "max_dbz": 62,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -32.4624,
+   "lon": -65.3753,
+   "dbz": 52,
+   "max_dbz": 59,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.1769,
+   "lon": -64.4394,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.756,
+   "lon": -65.4076,
+   "dbz": 50,
+   "max_dbz": 58,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.6316,
+   "lon": -65.1494,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -32.6493,
+   "lon": -65.3538,
+   "dbz": 49,
+   "max_dbz": 49,
    "tope_km": 14.7
   },
   {
-   "lat": -32.6938,
-   "lon": -65.4506,
-   "dbz": 52,
-   "max_dbz": 57,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -32.159,
-   "lon": -64.5039,
-   "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -32.7027,
-   "lon": -65.5474,
-   "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -32.596,
-   "lon": -65.1924,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 14.1
+   "lat": -33.4107,
+   "lon": -65.0418,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 14.7
   }
  ],
  "cuencas": {},
  "localidades": {
+  "Embalse": {
+   "km": 3.8,
+   "max_dbz": 55,
+   "tope_km": 11.1,
+   "nivel": "muy intensa"
+  },
+  "Villa del Dique": {
+   "km": 2.1,
+   "max_dbz": 55,
+   "tope_km": 11.1,
+   "nivel": "muy intensa"
+  },
   "Tilisarao": {
-   "km": 10.8,
-   "max_dbz": 66,
+   "km": 14.6,
+   "max_dbz": 63,
    "tope_km": 17.0,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "El Corcovado el Torreon": {
-   "km": 1.4,
-   "max_dbz": 58,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
-  },
-  "El Corcovado": {
-   "km": 3.1,
-   "max_dbz": 58,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
-  },
-  "Concarán": {
-   "km": 8.9,
-   "max_dbz": 52,
-   "tope_km": 14.1,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
   "Villa Rumipal": {
-   "km": 3.1,
-   "max_dbz": 58,
-   "tope_km": 12.9,
+   "km": 4.0,
+   "max_dbz": 55,
+   "tope_km": 11.1,
    "nivel": "muy intensa"
   }
  },
- "minutos": 14
+ "minutos": 20
 }
