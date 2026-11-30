@@ -1,7 +1,47 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-11-30 19:15",
+ "consultado": "2026-11-30 19:30",
  "alertas": [
+  {
+   "id": "2026_11_30_2212_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas severas",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "desde": "2026-11-30T22:12:00-03:00",
+   "hasta": "2026-11-30T23:12:00-03:00",
+   "descripcion": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, ",
+   "zona": "CORDOBA: RIO CUARTO. SAN LUIS: CNEL PRINGLES - GRAL PEDERNERA - JUAN M.  DE PUEYRREDON.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_11_30_2212_cap_es.xml",
+   "desde_local": "30/11 22:12",
+   "hasta_local": "30/11 23:12",
+   "localidades": 1,
+   "poligonos": [
+    [
+     [
+      -67.15,
+      -33.19
+     ],
+     [
+      -66.21,
+      -34.05
+     ],
+     [
+      -64.69,
+      -33.88
+     ],
+     [
+      -64.6,
+      -33.21
+     ],
+     [
+      -67.15,
+      -33.19
+     ]
+    ]
+   ]
+  },
   {
    "id": "CAP_20261130205108_Tormenta_Llanura_alertas_alertas_10",
    "tipo": "alerta",
@@ -20313,6 +20353,7 @@
   "San José del Morro": [
    "CAP_20261130205108_Tormenta_Llanura_alertas_alertas_25",
    "CAP_20261130205108_Tormenta_Patagonia_alertas_alertas_25",
+   "2026_11_30_2212_cap_es",
    "CAP_20261130205108_Tormenta_Patagonia_alertas_alertas_78",
    "CAP_20261130205108_Tormenta_Llanura_alertas_alertas_78"
   ],
