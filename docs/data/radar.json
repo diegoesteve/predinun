@@ -1,86 +1,141 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-30 20:30",
+ "consultado": "2026-11-30 20:48",
  "radar": "RMA1",
- "observacion": "2026-11-30 20:14",
+ "observacion": "2026-11-30 20:32",
  "nucleos": [
   {
-   "lat": -32.4981,
-   "lon": -65.2785,
+   "lat": -31.5761,
+   "lon": -64.5685,
    "dbz": 54,
-   "max_dbz": 67,
-   "tope_km": 17.0
+   "max_dbz": 68,
+   "tope_km": 14.1
   },
   {
-   "lat": -32.8979,
-   "lon": -65.1279,
-   "dbz": 54,
-   "max_dbz": 65,
-   "tope_km": 17.0
+   "lat": -31.98,
+   "lon": -64.6438,
+   "dbz": 52,
+   "max_dbz": 59,
+   "tope_km": 14.1
   },
   {
-   "lat": -31.5581,
-   "lon": -64.676,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -32.676,
-   "lon": -65.343,
+   "lat": -32.5515,
+   "lon": -65.1709,
    "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 15.2
-  },
-  {
-   "lat": -32.8536,
-   "lon": -65.5474,
-   "dbz": 49,
    "max_dbz": 54,
-   "tope_km": 11.7
+   "tope_km": 17.0
   },
   {
-   "lat": -32.9157,
-   "lon": -65.4183,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 11.7
+   "lat": -32.9423,
+   "lon": -65.1171,
+   "dbz": 50,
+   "max_dbz": 59,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -33.0308,
+   "lon": -65.5367,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.8814,
+   "lon": -64.633,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -32.7648,
+   "lon": -65.257,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 12.9
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "SanAntonio_CPaz": {
+   "nucleos": 1,
+   "max_dbz": 68
+  }
+ },
  "localidades": {
+  "Villa Carlos Paz": {
+   "km": 20.1,
+   "max_dbz": 68,
+   "tope_km": 14.1,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
+  "Los Reartes": {
+   "km": 2.6,
+   "max_dbz": 53,
+   "tope_km": 14.1,
+   "cuenca_de": "Río del Medio",
+   "nivel": "intensa"
+  },
+  "San Antonio de Arredondo": {
+   "km": 10.0,
+   "max_dbz": 68,
+   "tope_km": 14.1,
+   "cuenca_de": "Arroyo San Antonio",
+   "nivel": "muy intensa"
+  },
   "Tilisarao": {
-   "km": 20.4,
-   "max_dbz": 65,
-   "tope_km": 17.0,
+   "km": 25.0,
+   "max_dbz": 59,
+   "tope_km": 13.5,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "Anisacate": {
-   "km": 30.4,
-   "max_dbz": 56,
-   "tope_km": 11.7,
-   "cuenca_de": "Río Anizacate",
+  "El Corcovado el Torreon": {
+   "km": 23.4,
+   "max_dbz": 59,
+   "tope_km": 14.1,
+   "cuenca_de": "Rio Santa Rosa",
    "nivel": "muy intensa"
   },
-  "Naschel": {
-   "km": 2.7,
-   "max_dbz": 47,
-   "tope_km": 11.7,
+  "Santa Mónica": {
+   "km": 7.3,
+   "max_dbz": 59,
+   "tope_km": 14.1,
+   "cuenca_de": "Río Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "El Corcovado": {
+   "km": 21.1,
+   "max_dbz": 59,
+   "tope_km": 14.1,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "El Tala": {
+   "km": 3.9,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "La Boca del Río": {
+   "km": 21.1,
+   "max_dbz": 53,
+   "tope_km": 14.1,
+   "cuenca_de": "Río de los Molinos",
    "nivel": "intensa"
   },
-  "La Serranita": {
-   "km": 28.2,
-   "max_dbz": 56,
-   "tope_km": 11.7,
-   "cuenca_de": "Río Anizacate",
-   "nivel": "muy intensa"
+  "Villa la Merced": {
+   "km": 14.3,
+   "max_dbz": 53,
+   "tope_km": 14.1,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "intensa"
   },
-  "La Paisanita": {
-   "km": 25.8,
-   "max_dbz": 56,
-   "tope_km": 11.7,
-   "cuenca_de": "Río Anizacate",
+  "Las Jarillas": {
+   "km": 5.0,
+   "max_dbz": 68,
+   "tope_km": 14.1,
+   "cuenca_de": "Arroyo San Antonio",
    "nivel": "muy intensa"
   }
  },
