@@ -1,111 +1,100 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 05:00",
+ "consultado": "2026-12-01 05:15",
  "radar": "RMA1",
- "observacion": "2026-12-01 04:32",
+ "observacion": "2026-12-01 05:00",
  "nucleos": [
   {
-   "lat": -29.8238,
-   "lon": -64.3748,
-   "dbz": 53,
+   "lat": -29.8604,
+   "lon": -64.2995,
+   "dbz": 51,
+   "max_dbz": 60,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -30.6267,
+   "lon": -65.3968,
+   "dbz": 51,
    "max_dbz": 58,
-   "tope_km": 12.9
+   "tope_km": 14.7
   },
   {
-   "lat": -30.4357,
-   "lon": -64.9235,
+   "lat": -30.2717,
+   "lon": -64.0628,
    "dbz": 50,
-   "max_dbz": 52,
-   "tope_km": 13.5
+   "max_dbz": 53,
+   "tope_km": 7.0
   },
   {
-   "lat": -30.6631,
-   "lon": -64.8267,
+   "lat": -30.6176,
+   "lon": -64.4071,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 15.2
+  },
+  {
+   "lat": -30.7085,
+   "lon": -64.3641,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 15.2
+  },
+  {
+   "lat": -30.4084,
+   "lon": -64.4931,
    "dbz": 49,
    "max_dbz": 54,
-   "tope_km": 14.7
+   "tope_km": 15.2
   },
   {
-   "lat": -30.5722,
-   "lon": -64.8697,
+   "lat": -30.4175,
+   "lon": -63.8261,
    "dbz": 49,
    "max_dbz": 53,
-   "tope_km": 14.7
+   "tope_km": 8.2
   },
   {
-   "lat": -30.7629,
-   "lon": -64.7083,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -30.5631,
-   "lon": -64.1812,
-   "dbz": 48,
-   "max_dbz": 49,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -30.5358,
-   "lon": -64.9557,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -30.8355,
-   "lon": -64.6868,
+   "lat": -29.9245,
+   "lon": -64.2027,
    "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 13.5
+   "max_dbz": 48,
+   "tope_km": 15.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Los Sauces": {
-   "km": 4.1,
-   "max_dbz": 50,
-   "tope_km": 13.5,
-   "nivel": "intensa"
-  },
-  "Olivares de San Nicolás": {
-   "km": 2.7,
-   "max_dbz": 53,
-   "tope_km": 14.7,
-   "nivel": "intensa"
-  },
-  "San Antonio": {
-   "km": 36.0,
+  "Cañada de Rio Pinto": {
+   "km": 20.0,
    "max_dbz": 54,
-   "tope_km": 14.7,
+   "tope_km": 15.2,
    "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "Canteras Quilpo": {
-   "km": 3.8,
-   "max_dbz": 49,
-   "tope_km": 13.5,
-   "nivel": "intensa"
-  },
-  "El Brete": {
-   "km": 4.8,
-   "max_dbz": 54,
+  "Serrezuela": {
+   "km": 1.6,
+   "max_dbz": 58,
    "tope_km": 14.7,
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
-  "Las Playas": {
-   "km": 4.8,
+  "Jaime Peter": {
+   "km": 1.0,
    "max_dbz": 54,
-   "tope_km": 14.7,
+   "tope_km": 15.2,
    "nivel": "intensa"
   },
-  "Los Chañaritos": {
-   "km": 4.2,
-   "max_dbz": 50,
-   "tope_km": 13.5,
+  "Villa Albertina": {
+   "km": 9.2,
+   "max_dbz": 55,
+   "tope_km": 15.2,
+   "cuenca_de": "Río Grande",
+   "nivel": "muy intensa"
+  },
+  "Ischilín Viejo": {
+   "km": 1.7,
+   "max_dbz": 54,
+   "tope_km": 15.2,
    "nivel": "intensa"
   }
  },
- "minutos": 28
+ "minutos": 16
 }
