@@ -1,47 +1,121 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 01:15",
+ "consultado": "2026-12-01 01:30",
  "radar": "RMA1",
- "observacion": "2026-12-01 01:03",
+ "observacion": "2026-12-01 01:12",
  "nucleos": [
   {
-   "lat": -30.6176,
-   "lon": -65.4614,
-   "dbz": 50,
-   "max_dbz": 50,
+   "lat": -30.7629,
+   "lon": -64.902,
+   "dbz": 51,
+   "max_dbz": 57,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -30.6267,
+   "lon": -65.4076,
+   "dbz": 49,
+   "max_dbz": 53,
    "tope_km": 12.9
   },
   {
-   "lat": -30.772,
-   "lon": -64.945,
+   "lat": -30.4084,
+   "lon": -64.6438,
    "dbz": 49,
-   "max_dbz": 54,
+   "max_dbz": 51,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -30.6903,
+   "lon": -64.2134,
+   "dbz": 48,
+   "max_dbz": 48,
    "tope_km": 14.1
   },
   {
-   "lat": -31.3689,
-   "lon": -63.7831,
+   "lat": -30.6358,
+   "lon": -64.9988,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 15.8
+  },
+  {
+   "lat": -30.7175,
+   "lon": -64.0413,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -30.7266,
+   "lon": -63.9552,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -30.7811,
+   "lon": -63.7724,
    "dbz": 47,
+   "max_dbz": 49,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -30.6812,
+   "lon": -64.4931,
+   "dbz": 47,
+   "max_dbz": 49,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -30.5994,
+   "lon": -64.2672,
+   "dbz": 46,
    "max_dbz": 47,
    "tope_km": 14.7
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Paraje Puesto del Gallo": {
-   "km": 18.1,
-   "max_dbz": 54,
+  "Villa del Totoral": {
+   "km": 2.9,
+   "max_dbz": 50,
    "tope_km": 14.1,
+   "nivel": "intensa"
+  },
+  "Serrezuela": {
+   "km": 0.3,
+   "max_dbz": 53,
+   "tope_km": 12.9,
    "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "Paraje Palo Parado": {
-   "km": 15.6,
-   "max_dbz": 54,
-   "tope_km": 14.1,
+  "Paraje Puesto del Gallo": {
+   "km": 18.1,
+   "max_dbz": 57,
+   "tope_km": 13.5,
    "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Copacabana": {
+   "km": 4.2,
+   "max_dbz": 49,
+   "tope_km": 14.1,
+   "nivel": "intensa"
+  },
+  "Paraje Palo Parado": {
+   "km": 15.4,
+   "max_dbz": 57,
+   "tope_km": 13.5,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Las Manzanas": {
+   "km": 2.4,
+   "max_dbz": 48,
+   "tope_km": 14.1,
    "nivel": "intensa"
   }
  },
- "minutos": 12
+ "minutos": 18
 }
