@@ -1,103 +1,140 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 03:00",
+ "consultado": "2026-12-01 03:16",
  "radar": "RMA1",
- "observacion": "2026-12-01 02:43",
+ "observacion": "2026-12-01 03:01",
  "nucleos": [
   {
-   "lat": -30.6358,
-   "lon": -64.3963,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -30.5358,
-   "lon": -63.9122,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 11.1
-  },
-  {
    "lat": -30.6267,
-   "lon": -64.6868,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -30.6812,
-   "lon": -65.1602,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -30.6721,
-   "lon": -64.0305,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -30.7085,
-   "lon": -64.2672,
-   "dbz": 48,
+   "lon": -64.6653,
+   "dbz": 50,
    "max_dbz": 53,
    "tope_km": 12.3
   },
   {
-   "lat": -30.6631,
-   "lon": -63.7186,
-   "dbz": 48,
-   "max_dbz": 53,
+   "lat": -30.6176,
+   "lon": -64.2457,
+   "dbz": 50,
+   "max_dbz": 54,
    "tope_km": 12.9
   },
   {
    "lat": -30.6358,
-   "lon": -63.9337,
-   "dbz": 48,
-   "max_dbz": 51,
+   "lon": -64.1596,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.5904,
+   "lon": -64.3533,
+   "dbz": 50,
+   "max_dbz": 56,
    "tope_km": 12.3
   },
   {
-   "lat": -30.6994,
-   "lon": -63.9015,
-   "dbz": 47,
-   "max_dbz": 48,
-   "tope_km": 13.5
+   "lat": -30.6631,
+   "lon": -64.8374,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -30.6631,
+   "lon": -63.7186,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.7357,
+   "lon": -64.1166,
+   "dbz": 49,
+   "max_dbz": 56,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -30.5631,
+   "lon": -63.7939,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -30.5267,
+   "lon": -63.7078,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -30.6267,
+   "lon": -64.5254,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 12.3
   }
  ],
  "cuencas": {},
  "localidades": {
   "Cañada de Rio Pinto": {
-   "km": 21.9,
-   "max_dbz": 49,
-   "tope_km": 11.7,
+   "km": 16.8,
+   "max_dbz": 56,
+   "tope_km": 12.3,
    "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Villa del Totoral": {
+   "km": 3.9,
+   "max_dbz": 56,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio Totoral",
+   "nivel": "muy intensa"
+  },
+  "Copacabana": {
+   "km": 2.7,
+   "max_dbz": 52,
+   "tope_km": 12.3,
    "nivel": "intensa"
   },
   "Olivares de San Nicolás": {
-   "km": 15.9,
-   "max_dbz": 52,
+   "km": 17.8,
+   "max_dbz": 53,
    "tope_km": 12.3,
    "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "Ischilín Viejo": {
-   "km": 1.5,
+  "San Antonio": {
+   "km": 35.4,
    "max_dbz": 49,
-   "tope_km": 11.7,
-   "cuenca_de": "Arroyo Ojo de Agua",
+   "tope_km": 8.8,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "Las Manzanas": {
-   "km": 6.3,
-   "max_dbz": 53,
+  "Ischilín": {
+   "km": 1.4,
+   "max_dbz": 56,
    "tope_km": 12.3,
-   "cuenca_de": "Arroyo Los Mimbres",
+   "nivel": "muy intensa"
+  },
+  "El Brete": {
+   "km": 3.8,
+   "max_dbz": 49,
+   "tope_km": 8.8,
+   "nivel": "intensa"
+  },
+  "Las Playas": {
+   "km": 4.6,
+   "max_dbz": 49,
+   "tope_km": 8.8,
+   "nivel": "intensa"
+  },
+  "Villa Gutierrez": {
+   "km": 4.7,
+   "max_dbz": 54,
+   "tope_km": 12.9,
    "nivel": "intensa"
   }
  },
- "minutos": 17
+ "minutos": 15
 }
