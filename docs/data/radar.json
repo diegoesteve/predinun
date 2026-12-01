@@ -1,10 +1,46 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 20:30",
+ "consultado": "2026-12-01 20:45",
  "radar": "RMA1",
- "observacion": "2026-12-01 20:15",
- "nucleos": [],
+ "observacion": "2026-12-01 20:33",
+ "nucleos": [
+  {
+   "lat": -31.7019,
+   "lon": -64.6115,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 11.7
+  }
+ ],
  "cuencas": {},
- "localidades": {},
- "minutos": 16
+ "localidades": {
+  "Anisacate": {
+   "km": 18.4,
+   "max_dbz": 48,
+   "tope_km": 11.7,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "La Serranita": {
+   "km": 14.9,
+   "max_dbz": 48,
+   "tope_km": 11.7,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "San Clemente": {
+   "km": 2.7,
+   "max_dbz": 48,
+   "tope_km": 11.7,
+   "nivel": "intensa"
+  },
+  "La Paisanita": {
+   "km": 12.3,
+   "max_dbz": 48,
+   "tope_km": 11.7,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 13
 }
