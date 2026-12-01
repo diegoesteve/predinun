@@ -1,126 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 01:01",
+ "consultado": "2026-12-01 01:15",
  "radar": "RMA1",
- "observacion": "2026-12-01 00:45",
+ "observacion": "2026-12-01 01:03",
  "nucleos": [
   {
-   "lat": -30.5722,
-   "lon": -65.5905,
+   "lat": -30.6176,
+   "lon": -65.4614,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.772,
+   "lon": -64.945,
    "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.2517,
-   "lon": -63.9875,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -30.8717,
-   "lon": -64.2995,
-   "dbz": 48,
-   "max_dbz": 49,
-   "tope_km": 15.2
-  },
-  {
-   "lat": -31.441,
-   "lon": -63.8477,
-   "dbz": 48,
-   "max_dbz": 51,
+   "max_dbz": 54,
    "tope_km": 14.1
   },
   {
-   "lat": -31.2517,
-   "lon": -64.0736,
+   "lat": -31.3689,
+   "lon": -63.7831,
    "dbz": 47,
-   "max_dbz": 50,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -30.9442,
-   "lon": -64.1274,
-   "dbz": 47,
-   "max_dbz": 50,
-   "tope_km": 15.2
-  },
-  {
-   "lat": -30.8808,
-   "lon": -64.4394,
-   "dbz": 47,
-   "max_dbz": 48,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -30.7992,
-   "lon": -64.4071,
-   "dbz": 47,
-   "max_dbz": 49,
+   "max_dbz": 47,
    "tope_km": 14.7
   }
  ],
  "cuencas": {},
  "localidades": {
-  "San Marcos Sierras": {
-   "km": 21.5,
-   "max_dbz": 48,
-   "tope_km": 14.7,
-   "cuenca_de": "Rio San Marcos Sierra",
-   "nivel": "intensa"
-  },
-  "Jesús María": {
-   "km": 4.8,
-   "max_dbz": 50,
-   "tope_km": 15.2,
-   "nivel": "intensa"
-  },
-  "Capilla del Monte": {
-   "km": 6.2,
-   "max_dbz": 48,
-   "tope_km": 14.7,
-   "cuenca_de": "Río Calabalumba",
-   "nivel": "intensa"
-  },
-  "La Paz": {
-   "km": 12.5,
-   "max_dbz": 49,
-   "tope_km": 15.2,
+  "Paraje Puesto del Gallo": {
+   "km": 18.1,
+   "max_dbz": 54,
+   "tope_km": 14.1,
    "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "Colonia Hogar": {
-   "km": 3.4,
-   "max_dbz": 49,
-   "tope_km": 15.2,
-   "nivel": "intensa"
-  },
-  "Paraje San Pellegrino": {
-   "km": 11.0,
-   "max_dbz": 49,
-   "tope_km": 14.7,
-   "cuenca_de": "Río Pinto",
-   "nivel": "intensa"
-  },
-  "Cañada Martel": {
-   "km": 4.5,
-   "max_dbz": 49,
-   "tope_km": 15.2,
-   "nivel": "intensa"
-  },
-  "El Rincon": {
-   "km": 3.0,
-   "max_dbz": 48,
-   "tope_km": 14.7,
-   "nivel": "intensa"
-  },
-  "Sinsacate": {
-   "km": 4.1,
-   "max_dbz": 50,
-   "tope_km": 15.2,
+  "Paraje Palo Parado": {
+   "km": 15.6,
+   "max_dbz": 54,
+   "tope_km": 14.1,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   }
  },
- "minutos": 16
+ "minutos": 12
 }
