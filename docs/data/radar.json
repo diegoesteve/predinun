@@ -1,67 +1,75 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 05:30",
+ "consultado": "2026-12-01 05:45",
  "radar": "RMA1",
- "observacion": "2026-12-01 05:09",
+ "observacion": "2026-12-01 05:28",
  "nucleos": [
   {
-   "lat": -29.8788,
-   "lon": -64.2027,
-   "dbz": 51,
+   "lat": -30.6176,
+   "lon": -64.0413,
+   "dbz": 50,
    "max_dbz": 56,
-   "tope_km": 15.2
+   "tope_km": 14.1
   },
   {
-   "lat": -30.4448,
-   "lon": -64.3641,
-   "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 14.7
+   "lat": -30.2626,
+   "lon": -64.1489,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 13.5
   },
   {
-   "lat": -30.6449,
-   "lon": -65.1064,
+   "lat": -30.5813,
+   "lon": -65.257,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 13.5
+   "max_dbz": 52,
+   "tope_km": 14.1
   },
   {
-   "lat": -30.7266,
-   "lon": -64.2457,
-   "dbz": 48,
-   "max_dbz": 53,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -30.6085,
-   "lon": -65.343,
+   "lat": -30.7538,
+   "lon": -63.8799,
    "dbz": 48,
    "max_dbz": 52,
-   "tope_km": 14.7
+   "tope_km": 12.3
   },
   {
-   "lat": -30.3355,
-   "lon": -64.5039,
+   "lat": -30.6903,
+   "lon": -64.7729,
+   "dbz": 48,
+   "max_dbz": 49,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -30.1622,
+   "lon": -64.3103,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.0434,
+   "lon": -64.4824,
    "dbz": 47,
    "max_dbz": 49,
-   "tope_km": 14.1
+   "tope_km": 13.5
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Cañada de Rio Pinto": {
-   "km": 2.3,
-   "max_dbz": 58,
-   "tope_km": 14.7,
-   "nivel": "muy intensa"
-  },
-  "Las Manzanas": {
-   "km": 4.7,
-   "max_dbz": 53,
+  "San José de las Salinas": {
+   "km": 13.7,
+   "max_dbz": 49,
    "tope_km": 13.5,
-   "cuenca_de": "Arroyo Los Mimbres",
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "San Antonio": {
+   "km": 41.7,
+   "max_dbz": 49,
+   "tope_km": 10.6,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   }
  },
- "minutos": 21
+ "minutos": 17
 }
