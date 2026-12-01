@@ -1,58 +1,115 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 00:30",
+ "consultado": "2026-12-01 00:47",
  "radar": "RMA1",
- "observacion": "2026-12-01 00:17",
+ "observacion": "2026-12-01 00:36",
  "nucleos": [
   {
-   "lat": -30.7811,
-   "lon": -64.8482,
+   "lat": -31.2336,
+   "lon": -64.0628,
    "dbz": 48,
    "max_dbz": 51,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -30.8173,
+   "lon": -64.8159,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -30.9533,
+   "lon": -64.3318,
+   "dbz": 48,
+   "max_dbz": 49,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -31.387,
+   "lon": -63.923,
+   "dbz": 47,
+   "max_dbz": 50,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -30.8264,
+   "lon": -64.4501,
+   "dbz": 47,
+   "max_dbz": 51,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -30.9895,
+   "lon": -64.235,
+   "dbz": 47,
+   "max_dbz": 49,
    "tope_km": 15.2
   },
   {
-   "lat": -31.1252,
-   "lon": -64.1489,
-   "dbz": 48,
-   "max_dbz": 49,
+   "lat": -31.5671,
+   "lon": -63.8584,
+   "dbz": 47,
+   "max_dbz": 48,
    "tope_km": 14.1
   },
   {
-   "lat": -31.3599,
-   "lon": -64.1489,
-   "dbz": 47,
-   "max_dbz": 51,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.1523,
-   "lon": -64.235,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -31.2607,
+   "lat": -31.3238,
    "lon": -64.0305,
    "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 14.7
+   "max_dbz": 48,
+   "tope_km": 14.1
   }
  ],
- "cuencas": {
-  "Capital": {
-   "nucleos": 1,
-   "max_dbz": 51
-  }
- },
+ "cuencas": {},
  "localidades": {
-  "General Paz": {
-   "km": 1.1,
+  "Ascochinga": {
+   "km": 4.5,
    "max_dbz": 49,
-   "tope_km": 14.1,
+   "tope_km": 14.7,
+   "nivel": "intensa"
+  },
+  "San Marcos Sierras": {
+   "km": 18.1,
+   "max_dbz": 51,
+   "tope_km": 14.7,
+   "cuenca_de": "Rio San Marcos Sierra",
+   "nivel": "intensa"
+  },
+  "Jesús María": {
+   "km": 9.6,
+   "max_dbz": 49,
+   "tope_km": 15.2,
+   "cuenca_de": "Jesus Maria",
+   "nivel": "intensa"
+  },
+  "Cruz del Eje": {
+   "km": 7.9,
+   "max_dbz": 52,
+   "tope_km": 14.7,
+   "cuenca_de": "Cruz Del Eje",
+   "nivel": "intensa"
+  },
+  "Capilla del Monte": {
+   "km": 6.2,
+   "max_dbz": 51,
+   "tope_km": 14.7,
+   "cuenca_de": "Río Calabalumba",
+   "nivel": "intensa"
+  },
+  "La Paz": {
+   "km": 10.8,
+   "max_dbz": 49,
+   "tope_km": 14.7,
+   "cuenca_de": "Río Ascochinga",
+   "nivel": "intensa"
+  },
+  "El Rincon": {
+   "km": 4.4,
+   "max_dbz": 51,
+   "tope_km": 14.7,
    "nivel": "intensa"
   }
  },
- "minutos": 13
+ "minutos": 11
 }
