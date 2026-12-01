@@ -1,52 +1,81 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 01:45",
+ "consultado": "2026-12-01 02:00",
  "radar": "RMA1",
- "observacion": "2026-12-01 01:30",
+ "observacion": "2026-12-01 01:39",
  "nucleos": [
   {
-   "lat": -30.4266,
-   "lon": -64.5469,
+   "lat": -30.4539,
+   "lon": -64.4716,
    "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 12.3
+   "max_dbz": 57,
+   "tope_km": 11.7
   },
   {
-   "lat": -30.7811,
-   "lon": -64.7083,
+   "lat": -30.8083,
+   "lon": -64.6007,
    "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -30.6358,
-   "lon": -65.3,
-   "dbz": 49,
-   "max_dbz": 52,
+   "max_dbz": 55,
    "tope_km": 14.1
   },
   {
-   "lat": -30.5994,
-   "lon": -64.7513,
+   "lat": -30.6449,
+   "lon": -65.1709,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -30.4994,
+   "lon": -64.1596,
+   "dbz": 49,
+   "max_dbz": 50,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -30.5085,
+   "lon": -64.6545,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -30.9533,
+   "lon": -64.6007,
    "dbz": 48,
+   "max_dbz": 49,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.5401,
+   "lon": -64.0413,
+   "dbz": 47,
    "max_dbz": 51,
    "tope_km": 13.5
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Jaime Peter": {
-   "km": 5.0,
-   "max_dbz": 56,
-   "tope_km": 12.3,
+  "San Marcos Sierras": {
+   "km": 4.3,
+   "max_dbz": 55,
+   "tope_km": 14.1,
+   "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "muy intensa"
   },
-  "Huascha": {
-   "km": 1.1,
-   "max_dbz": 51,
-   "tope_km": 13.5,
-   "nivel": "intensa"
+  "Jaime Peter": {
+   "km": 6.3,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "San Pedro de Toyos": {
+   "km": 2.3,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 15
+ "minutos": 21
 }
