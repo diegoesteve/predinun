@@ -1,139 +1,72 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 00:00",
+ "consultado": "2026-12-01 00:15",
  "radar": "RMA1",
- "observacion": "2026-11-30 23:50",
+ "observacion": "2026-11-30 23:59",
  "nucleos": [
   {
-   "lat": -31.7199,
-   "lon": -63.8477,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -31.387,
-   "lon": -63.9337,
-   "dbz": 49,
+   "lat": -31.5401,
+   "lon": -64.2027,
+   "dbz": 48,
    "max_dbz": 53,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.4951,
+   "lon": -63.9015,
+   "dbz": 48,
+   "max_dbz": 51,
    "tope_km": 14.1
   },
   {
-   "lat": -31.4681,
-   "lon": -64.0413,
-   "dbz": 49,
+   "lat": -31.2878,
+   "lon": -63.9445,
+   "dbz": 48,
    "max_dbz": 52,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.4591,
-   "lon": -63.923,
-   "dbz": 49,
-   "max_dbz": 54,
    "tope_km": 14.1
   },
   {
-   "lat": -31.5311,
-   "lon": -63.8692,
+   "lat": -31.423,
+   "lon": -63.9875,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.414,
+   "lon": -63.8799,
    "dbz": 48,
    "max_dbz": 50,
    "tope_km": 14.1
   },
   {
-   "lat": -31.3058,
-   "lon": -64.0628,
+   "lat": -31.3599,
+   "lon": -64.1489,
    "dbz": 48,
-   "max_dbz": 53,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -31.7289,
-   "lon": -64.0198,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -31.675,
-   "lon": -63.923,
-   "dbz": 48,
-   "max_dbz": 53,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -31.2336,
-   "lon": -64.1166,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 14.7
+   "max_dbz": 52,
+   "tope_km": 10.6
   },
   {
    "lat": -31.2968,
-   "lon": -64.1704,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -31.5311,
-   "lon": -64.278,
-   "dbz": 48,
+   "lon": -64.0198,
+   "dbz": 47,
    "max_dbz": 50,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.387,
-   "lon": -64.0628,
-   "dbz": 47,
-   "max_dbz": 51,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.1704,
-   "lon": -64.1489,
-   "dbz": 47,
-   "max_dbz": 49,
    "tope_km": 14.7
+  },
+  {
+   "lat": -31.4951,
+   "lon": -64.1381,
+   "dbz": 47,
+   "max_dbz": 48,
+   "tope_km": 9.4
   }
  ],
- "cuencas": {},
- "localidades": {
-  "Malvinas Argentinas": {
-   "km": 1.4,
-   "max_dbz": 51,
-   "tope_km": 12.9,
-   "nivel": "intensa"
-  },
-  "Estación Juárez Celman": {
-   "km": 4.9,
-   "max_dbz": 52,
-   "tope_km": 14.7,
-   "nivel": "intensa"
-  },
-  "General Paz": {
-   "km": 4.1,
-   "max_dbz": 49,
-   "tope_km": 14.7,
-   "nivel": "intensa"
-  },
-  "El Gateado": {
-   "km": 3.7,
-   "max_dbz": 53,
-   "tope_km": 14.7,
-   "nivel": "intensa"
-  },
-  "Villa los Llanos Juarez Celman": {
-   "km": 3.4,
-   "max_dbz": 52,
-   "tope_km": 14.7,
-   "nivel": "intensa"
-  },
-  "Parque Norte": {
-   "km": 0.7,
-   "max_dbz": 52,
-   "tope_km": 14.7,
-   "nivel": "intensa"
+ "cuencas": {
+  "Capital": {
+   "nucleos": 2,
+   "max_dbz": 52
   }
  },
- "minutos": 10
+ "localidades": {},
+ "minutos": 16
 }
