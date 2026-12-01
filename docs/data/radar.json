@@ -1,143 +1,164 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-11-30 20:48",
+ "consultado": "2026-11-30 21:00",
  "radar": "RMA1",
- "observacion": "2026-11-30 20:32",
+ "observacion": "2026-11-30 20:41",
  "nucleos": [
   {
-   "lat": -31.5761,
-   "lon": -64.5685,
+   "lat": -31.5851,
+   "lon": -64.5362,
    "dbz": 54,
-   "max_dbz": 68,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -31.98,
-   "lon": -64.6438,
-   "dbz": 52,
-   "max_dbz": 59,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -32.5515,
-   "lon": -65.1709,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -32.9423,
-   "lon": -65.1171,
-   "dbz": 50,
-   "max_dbz": 59,
+   "max_dbz": 67,
    "tope_km": 13.5
   },
   {
-   "lat": -33.0308,
-   "lon": -65.5367,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 12.9
+   "lat": -32.2126,
+   "lon": -65.3753,
+   "dbz": 52,
+   "max_dbz": 58,
+   "tope_km": 14.7
   },
   {
-   "lat": -31.8814,
-   "lon": -64.633,
-   "dbz": 49,
-   "max_dbz": 53,
+   "lat": -32.5426,
+   "lon": -65.1279,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -31.9532,
+   "lon": -65.5259,
+   "dbz": 51,
+   "max_dbz": 60,
+   "tope_km": 15.2
+  },
+  {
+   "lat": -31.98,
+   "lon": -64.59,
+   "dbz": 51,
+   "max_dbz": 59,
    "tope_km": 14.1
   },
   {
-   "lat": -32.7648,
-   "lon": -65.257,
+   "lat": -31.9173,
+   "lon": -64.8589,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -32.9777,
+   "lon": -65.4506,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -31.8725,
+   "lon": -64.633,
    "dbz": 49,
    "max_dbz": 51,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -33.3225,
+   "lon": -65.0311,
+   "dbz": 47,
+   "max_dbz": 47,
    "tope_km": 12.9
   }
  ],
- "cuencas": {
-  "SanAntonio_CPaz": {
-   "nucleos": 1,
-   "max_dbz": 68
-  }
- },
+ "cuencas": {},
  "localidades": {
-  "Villa Carlos Paz": {
-   "km": 20.1,
-   "max_dbz": 68,
+  "Alta Gracia": {
+   "km": 14.2,
+   "max_dbz": 67,
+   "tope_km": 13.5,
+   "cuenca_de": "Arroyo Falda del Carmen",
+   "nivel": "muy intensa"
+  },
+  "Santa Rosa de Calamuchita": {
+   "km": 7.4,
+   "max_dbz": 59,
    "tope_km": 14.1,
-   "cuenca_de": "Rio San Antonio",
+   "cuenca_de": "Arroyo El Sauce",
+   "nivel": "muy intensa"
+  },
+  "Villa General Belgrano": {
+   "km": 3.5,
+   "max_dbz": 59,
+   "tope_km": 14.1,
    "nivel": "muy intensa"
   },
   "Los Reartes": {
-   "km": 2.6,
-   "max_dbz": 53,
-   "tope_km": 14.1,
-   "cuenca_de": "Río del Medio",
-   "nivel": "intensa"
-  },
-  "San Antonio de Arredondo": {
-   "km": 10.0,
-   "max_dbz": 68,
-   "tope_km": 14.1,
-   "cuenca_de": "Arroyo San Antonio",
+   "km": 26.6,
+   "max_dbz": 56,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio De Los Reartes",
    "nivel": "muy intensa"
   },
   "Tilisarao": {
-   "km": 25.0,
-   "max_dbz": 59,
-   "tope_km": 13.5,
+   "km": 29.5,
+   "max_dbz": 55,
+   "tope_km": 17.0,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
   "El Corcovado el Torreon": {
-   "km": 23.4,
-   "max_dbz": 59,
-   "tope_km": 14.1,
-   "cuenca_de": "Rio Santa Rosa",
-   "nivel": "muy intensa"
-  },
-  "Santa Mónica": {
-   "km": 7.3,
-   "max_dbz": 59,
-   "tope_km": 14.1,
-   "cuenca_de": "Río Santa Rosa",
-   "nivel": "muy intensa"
-  },
-  "El Corcovado": {
    "km": 21.1,
    "max_dbz": 59,
    "tope_km": 14.1,
    "cuenca_de": "Rio Santa Rosa",
    "nivel": "muy intensa"
   },
-  "El Tala": {
-   "km": 3.9,
-   "max_dbz": 59,
-   "tope_km": 13.5,
+  "Naschel": {
+   "km": 9.3,
+   "max_dbz": 55,
+   "tope_km": 17.0,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "La Boca del Río": {
-   "km": 21.1,
-   "max_dbz": 53,
+  "Intiyaco": {
+   "km": 14.0,
+   "max_dbz": 56,
+   "tope_km": 12.9,
+   "cuenca_de": "Río de los Reartes",
+   "nivel": "muy intensa"
+  },
+  "El Corcovado": {
+   "km": 18.5,
+   "max_dbz": 59,
    "tope_km": 14.1,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "Falda del Carmen": {
+   "km": 5.0,
+   "max_dbz": 67,
+   "tope_km": 13.5,
+   "nivel": "muy intensa"
+  },
+  "Capilla Vieja": {
+   "km": 24.1,
+   "max_dbz": 56,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio De Los Reartes",
+   "nivel": "muy intensa"
+  },
+  "La Boca del Río": {
+   "km": 42.9,
+   "max_dbz": 56,
+   "tope_km": 12.9,
    "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 14.3,
-   "max_dbz": 53,
-   "tope_km": 14.1,
+   "km": 35.5,
+   "max_dbz": 56,
+   "tope_km": 12.9,
    "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
-  },
-  "Las Jarillas": {
-   "km": 5.0,
-   "max_dbz": 68,
-   "tope_km": 14.1,
-   "cuenca_de": "Arroyo San Antonio",
    "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 20
 }
