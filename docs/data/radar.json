@@ -1,91 +1,99 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-02 00:15",
+ "consultado": "2026-12-02 00:30",
  "radar": "RMA1",
- "observacion": "2026-12-02 00:01",
+ "observacion": "2026-12-02 00:19",
  "nucleos": [
   {
-   "lat": -30.1804,
-   "lon": -65.4614,
-   "dbz": 52,
-   "max_dbz": 60,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -31.3509,
-   "lon": -64.3963,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -31.4861,
-   "lon": -64.3318,
+   "lat": -31.441,
+   "lon": -64.2672,
    "dbz": 50,
-   "max_dbz": 61,
+   "max_dbz": 50,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -31.2878,
+   "lon": -64.2565,
+   "dbz": 50,
+   "max_dbz": 54,
    "tope_km": 12.3
   },
   {
-   "lat": -30.3537,
-   "lon": -64.8589,
+   "lat": -31.3148,
+   "lon": -64.1489,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 14.1
+   "max_dbz": 52,
+   "tope_km": 12.3
   },
   {
-   "lat": -31.6031,
-   "lon": -64.4501,
-   "dbz": 48,
-   "max_dbz": 56,
-   "tope_km": 12.3
+   "lat": -31.2697,
+   "lon": -64.5039,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.2697,
+   "lon": -64.5792,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 12.9
   }
  ],
- "cuencas": {},
- "localidades": {
-  "Cordoba": {
-   "km": 6.0,
-   "max_dbz": 61,
-   "tope_km": 12.3,
-   "cuenca_de": "Arroyo La Cañada",
-   "nivel": "muy intensa"
+ "cuencas": {
+  "Cosquin": {
+   "nucleos": 2,
+   "max_dbz": 54
   },
-  "Alta Gracia": {
-   "km": 6.4,
-   "max_dbz": 56,
-   "tope_km": 12.3,
-   "cuenca_de": "Arroyo Falda del Carmen",
-   "nivel": "muy intensa"
-  },
-  "San Roque": {
-   "km": 4.8,
-   "max_dbz": 58,
-   "tope_km": 12.3,
-   "nivel": "muy intensa"
-  },
-  "Falda del Carmen": {
-   "km": 3.7,
-   "max_dbz": 56,
-   "tope_km": 12.3,
-   "nivel": "muy intensa"
-  },
-  "Las Palmas": {
-   "km": 4.6,
-   "max_dbz": 53,
-   "tope_km": 14.1,
-   "nivel": "intensa"
-  },
-  "La Perla": {
-   "km": 4.1,
-   "max_dbz": 61,
-   "tope_km": 12.3,
-   "nivel": "muy intensa"
-  },
-  "Malagueño": {
-   "km": 4.0,
-   "max_dbz": 61,
-   "tope_km": 12.3,
-   "nivel": "muy intensa"
+  "Capital": {
+   "nucleos": 1,
+   "max_dbz": 50
   }
  },
- "minutos": 14
+ "localidades": {
+  "Villa Allende": {
+   "km": 3.8,
+   "max_dbz": 54,
+   "tope_km": 12.3,
+   "nivel": "intensa"
+  },
+  "Mendiolaza": {
+   "km": 4.4,
+   "max_dbz": 54,
+   "tope_km": 12.3,
+   "nivel": "intensa"
+  },
+  "Santa María de Punilla": {
+   "km": 4.5,
+   "max_dbz": 54,
+   "tope_km": 12.9,
+   "nivel": "intensa"
+  },
+  "Estación Juárez Celman": {
+   "km": 4.9,
+   "max_dbz": 52,
+   "tope_km": 12.3,
+   "nivel": "intensa"
+  },
+  "San Roque": {
+   "km": 8.2,
+   "max_dbz": 54,
+   "tope_km": 12.9,
+   "cuenca_de": "Lago San Roque",
+   "nivel": "intensa"
+  },
+  "El Gateado": {
+   "km": 4.5,
+   "max_dbz": 52,
+   "tope_km": 12.3,
+   "nivel": "intensa"
+  },
+  "Parque Norte": {
+   "km": 3.2,
+   "max_dbz": 52,
+   "tope_km": 12.3,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 11
 }
