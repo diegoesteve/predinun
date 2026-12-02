@@ -1,71 +1,83 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-02 00:45",
+ "consultado": "2026-12-02 01:00",
  "radar": "RMA1",
- "observacion": "2026-12-02 00:28",
+ "observacion": "2026-12-02 00:37",
  "nucleos": [
   {
-   "lat": -31.414,
-   "lon": -64.2457,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -31.2517,
-   "lon": -64.2134,
+   "lat": -31.0619,
+   "lon": -64.1704,
    "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -31.1071,
-   "lon": -64.2565,
-   "dbz": 49,
-   "max_dbz": 54,
+   "max_dbz": 59,
    "tope_km": 12.9
   },
   {
-   "lat": -31.1794,
-   "lon": -64.2027,
+   "lat": -31.3599,
+   "lon": -64.1381,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -31.1161,
+   "lon": -64.7406,
+   "dbz": 49,
+   "max_dbz": 55,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.1342,
+   "lon": -64.59,
    "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.2155,
+   "lon": -64.009,
+   "dbz": 47,
    "max_dbz": 49,
    "tope_km": 12.3
   }
  ],
  "cuencas": {
+  "Cosquin": {
+   "nucleos": 1,
+   "max_dbz": 51
+  },
   "Capital": {
    "nucleos": 1,
-   "max_dbz": 56
+   "max_dbz": 49
   }
  },
  "localidades": {
-  "Salsipuedes": {
-   "km": 4.9,
-   "max_dbz": 54,
+  "Santa María de Punilla": {
+   "km": 19.0,
+   "max_dbz": 51,
    "tope_km": 12.9,
+   "cuenca_de": "Río Cosquín",
    "nivel": "intensa"
   },
-  "General Paz": {
-   "km": 11.2,
-   "max_dbz": 54,
+  "Casa Grande": {
+   "km": 10.7,
+   "max_dbz": 51,
    "tope_km": 12.9,
-   "cuenca_de": "sin nombre",
+   "cuenca_de": "Rio Grande De Punilla",
    "nivel": "intensa"
   },
-  "El Gateado": {
-   "km": 12.3,
-   "max_dbz": 54,
-   "tope_km": 11.7,
-   "cuenca_de": "sin nombre",
+  "San Roque": {
+   "km": 25.4,
+   "max_dbz": 51,
+   "tope_km": 12.9,
+   "cuenca_de": "Lago San Roque",
    "nivel": "intensa"
   },
-  "Villa los Llanos Juarez Celman": {
-   "km": 4.9,
-   "max_dbz": 54,
-   "tope_km": 11.7,
-   "nivel": "intensa"
+  "Characato": {
+   "km": 1.4,
+   "max_dbz": 55,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 23
 }
