@@ -1,83 +1,65 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-02 01:00",
+ "consultado": "2026-12-02 01:15",
  "radar": "RMA1",
- "observacion": "2026-12-02 00:37",
+ "observacion": "2026-12-02 01:05",
  "nucleos": [
   {
    "lat": -31.0619,
-   "lon": -64.1704,
-   "dbz": 50,
-   "max_dbz": 59,
-   "tope_km": 12.9
+   "lon": -63.9015,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 12.3
   },
   {
-   "lat": -31.3599,
-   "lon": -64.1381,
+   "lat": -30.8989,
+   "lon": -64.4501,
    "dbz": 49,
    "max_dbz": 49,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -31.1161,
-   "lon": -64.7406,
-   "dbz": 49,
-   "max_dbz": 55,
    "tope_km": 12.9
   },
   {
-   "lat": -31.1342,
-   "lon": -64.59,
+   "lat": -30.9442,
+   "lon": -64.0951,
    "dbz": 48,
    "max_dbz": 51,
    "tope_km": 12.9
-  },
-  {
-   "lat": -31.2155,
-   "lon": -64.009,
-   "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 12.3
   }
  ],
- "cuencas": {
-  "Cosquin": {
-   "nucleos": 1,
-   "max_dbz": 51
-  },
-  "Capital": {
-   "nucleos": 1,
-   "max_dbz": 49
-  }
- },
+ "cuencas": {},
  "localidades": {
-  "Santa María de Punilla": {
-   "km": 19.0,
-   "max_dbz": 51,
+  "San Marcos Sierras": {
+   "km": 21.8,
+   "max_dbz": 49,
    "tope_km": 12.9,
-   "cuenca_de": "Río Cosquín",
+   "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "intensa"
   },
-  "Casa Grande": {
-   "km": 10.7,
+  "Jesús María": {
+   "km": 3.8,
    "max_dbz": 51,
    "tope_km": 12.9,
-   "cuenca_de": "Rio Grande De Punilla",
    "nivel": "intensa"
   },
-  "San Roque": {
-   "km": 25.4,
+  "Capilla del Monte": {
+   "km": 6.4,
+   "max_dbz": 49,
+   "tope_km": 12.9,
+   "cuenca_de": "Río Calabalumba",
+   "nivel": "intensa"
+  },
+  "El Rincon": {
+   "km": 4.1,
+   "max_dbz": 49,
+   "tope_km": 12.9,
+   "nivel": "intensa"
+  },
+  "Sinsacate": {
+   "km": 1.1,
    "max_dbz": 51,
    "tope_km": 12.9,
-   "cuenca_de": "Lago San Roque",
    "nivel": "intensa"
-  },
-  "Characato": {
-   "km": 1.4,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
   }
  },
- "minutos": 23
+ "minutos": 11
 }
