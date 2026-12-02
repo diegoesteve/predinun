@@ -1,7 +1,111 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-01 22:15",
+ "consultado": "2026-12-01 22:30",
  "alertas": [
+  {
+   "id": "2026_12_02_0111_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS",
+   "desde": "2026-12-02T01:11:00-03:00",
+   "hasta": "2026-12-02T02:11:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON RAFAGAS",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "zona": "LA RIOJA: CHAMICAL - GRAL A.  V.  PENALOZA - GRAL BELGRANO - GRAL JUAN F.  QUIROGA - GRAL OCAMPO - INDEPENDENCIA - LA RIOJA. CORDOBA: CRUZ DEL EJE - MINAS.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_02_0111_cap_es.xml",
+   "desde_local": "02/12 01:11",
+   "hasta_local": "02/12 02:11",
+   "localidades": 15,
+   "poligonos": [
+    [
+     [
+      -66.97,
+      -30.85
+     ],
+     [
+      -65.06,
+      -31.17
+     ],
+     [
+      -65.01,
+      -30.85
+     ],
+     [
+      -65.1,
+      -30.21
+     ],
+     [
+      -66.42,
+      -30.01
+     ],
+     [
+      -67.32,
+      -30.03
+     ],
+     [
+      -67.47,
+      -30.39
+     ],
+     [
+      -66.97,
+      -30.85
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "2026_12_02_0113_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON RAFAGAS",
+   "desde": "2026-12-02T01:13:00-03:00",
+   "hasta": "2026-12-02T02:13:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON RAFAGAS",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrastrados por el viento. Cerrá y alejate de puertas y ventanas. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "zona": "CORDOBA: GRAL SAN MARTIN - JUAREZ CELMAN - MARCOS JUAREZ - RIO CUARTO - TERCERO ARRIBA - UNION.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_02_0113_cap_es.xml",
+   "desde_local": "02/12 01:13",
+   "hasta_local": "02/12 02:13",
+   "localidades": 9,
+   "poligonos": [
+    [
+     [
+      -64.79,
+      -32.75
+     ],
+     [
+      -64.54,
+      -33.43
+     ],
+     [
+      -64.02,
+      -33.71
+     ],
+     [
+      -63.18,
+      -33.78
+     ],
+     [
+      -62.57,
+      -33.87
+     ],
+     [
+      -62.08,
+      -33.15
+     ],
+     [
+      -63.25,
+      -32.75
+     ],
+     [
+      -64.79,
+      -32.75
+     ]
+    ]
+   ]
+  },
   {
    "id": "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_9",
    "tipo": "alerta",
@@ -7893,6 +7997,7 @@
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_38"
   ],
   "La Playa": [
+   "2026_12_02_0111_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_38",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_38"
   ],
@@ -7937,6 +8042,7 @@
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_38"
   ],
   "Guasapampa": [
+   "2026_12_02_0111_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_38",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_38"
   ],
@@ -7973,6 +8079,7 @@
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_38"
   ],
   "Cienaga del Coro": [
+   "2026_12_02_0111_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_38",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_38"
   ],
@@ -7985,6 +8092,7 @@
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_38"
   ],
   "Estancia de Guadalupe": [
+   "2026_12_02_0111_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_38",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_38"
   ],
@@ -7993,6 +8101,7 @@
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_38"
   ],
   "Tosno": [
+   "2026_12_02_0111_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_38",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_38"
   ],
@@ -8321,14 +8430,17 @@
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_46"
   ],
   "Rio Cuarto": [
+   "2026_12_02_0113_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_28",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
   "Santa Catalina": [
+   "2026_12_02_0113_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_28",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
   "Paso del Río Seco": [
+   "2026_12_02_0113_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_28",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
@@ -8337,6 +8449,7 @@
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
   "Santa Rita": [
+   "2026_12_02_0113_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_28",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
@@ -8345,6 +8458,7 @@
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
   "Alcira Gigena": [
+   "2026_12_02_0113_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_28",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
@@ -8353,10 +8467,12 @@
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
   "Chucul": [
+   "2026_12_02_0113_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_28",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
   "Coronel Baigorria": [
+   "2026_12_02_0113_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_28",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
@@ -8365,16 +8481,48 @@
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
   "Las Higueras": [
+   "2026_12_02_0113_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_28",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
   "Las Vertientes": [
+   "2026_12_02_0113_cap_es",
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_28",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
   ],
   "Las Peñas Sud": [
    "CAP_20261201211054_Tormenta_Llanura_alertas_alertas_28",
    "CAP_20261201211054_Tormenta_Patagonia_alertas_alertas_28"
+  ],
+  "Bañado de Soto": [
+   "2026_12_02_0111_cap_es"
+  ],
+  "Serrezuela": [
+   "2026_12_02_0111_cap_es"
+  ],
+  "Santa Ana": [
+   "2026_12_02_0111_cap_es"
+  ],
+  "La Higuera": [
+   "2026_12_02_0111_cap_es"
+  ],
+  "Agua de Crespin": [
+   "2026_12_02_0111_cap_es"
+  ],
+  "Tres Árboles": [
+   "2026_12_02_0111_cap_es"
+  ],
+  "Rumi Huasi": [
+   "2026_12_02_0111_cap_es"
+  ],
+  "Piedras Amontonadas": [
+   "2026_12_02_0111_cap_es"
+  ],
+  "Iglesia Vieja": [
+   "2026_12_02_0111_cap_es"
+  ],
+  "Tuclame": [
+   "2026_12_02_0111_cap_es"
   ]
  },
  "localidades_santafe": {

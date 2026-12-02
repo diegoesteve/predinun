@@ -1,53 +1,66 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 22:15",
+ "consultado": "2026-12-01 22:30",
  "radar": "RMA1",
- "observacion": "2026-12-01 22:03",
+ "observacion": "2026-12-01 22:12",
  "nucleos": [
   {
-   "lat": -31.0619,
-   "lon": -65.2893,
+   "lat": -31.0257,
+   "lon": -65.1817,
    "dbz": 50,
-   "max_dbz": 55,
+   "max_dbz": 58,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -30.9442,
+   "lon": -65.4937,
+   "dbz": 50,
+   "max_dbz": 56,
    "tope_km": 14.1
   },
   {
-   "lat": -30.9895,
-   "lon": -65.4183,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 14.1
+   "lat": -31.0257,
+   "lon": -65.2677,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 13.5
   },
   {
-   "lat": -30.9623,
-   "lon": -65.1709,
+   "lat": -32.8092,
+   "lon": -63.7831,
    "dbz": 48,
    "max_dbz": 50,
-   "tope_km": 12.9
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
   "Santa Ana": {
-   "km": 27.5,
-   "max_dbz": 55,
-   "tope_km": 14.1,
+   "km": 21.6,
+   "max_dbz": 58,
+   "tope_km": 13.5,
    "cuenca_de": "Arroyo Agua Blanca",
    "nivel": "muy intensa"
   },
+  "Rumi Huasi": {
+   "km": 4.4,
+   "max_dbz": 58,
+   "tope_km": 13.5,
+   "nivel": "muy intensa"
+  },
   "Piedras Amontonadas": {
-   "km": 21.1,
-   "max_dbz": 55,
-   "tope_km": 14.1,
+   "km": 16.1,
+   "max_dbz": 58,
+   "tope_km": 13.5,
    "cuenca_de": "Río Seco",
    "nivel": "muy intensa"
   },
   "Cienaga del Coro": {
-   "km": 2.7,
-   "max_dbz": 55,
-   "tope_km": 14.1,
-   "nivel": "muy intensa"
+   "km": 2.0,
+   "max_dbz": 49,
+   "tope_km": 13.5,
+   "nivel": "intensa"
   }
  },
- "minutos": 12
+ "minutos": 18
 }
