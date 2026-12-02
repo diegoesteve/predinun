@@ -1,39 +1,53 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 22:00",
+ "consultado": "2026-12-01 22:15",
  "radar": "RMA1",
- "observacion": "2026-12-01 21:45",
+ "observacion": "2026-12-01 22:03",
  "nucleos": [
   {
-   "lat": -30.3811,
-   "lon": -65.1494,
-   "dbz": 53,
-   "max_dbz": 59,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -31.1071,
-   "lon": -65.3753,
+   "lat": -31.0619,
+   "lon": -65.2893,
    "dbz": 50,
    "max_dbz": 55,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -30.9895,
+   "lon": -65.4183,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -30.9623,
+   "lon": -65.1709,
+   "dbz": 48,
+   "max_dbz": 50,
    "tope_km": 12.9
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Playa": {
-   "km": 10.9,
+  "Santa Ana": {
+   "km": 27.5,
    "max_dbz": 55,
-   "tope_km": 12.9,
-   "cuenca_de": "Rio Guasapampa",
+   "tope_km": 14.1,
+   "cuenca_de": "Arroyo Agua Blanca",
    "nivel": "muy intensa"
   },
-  "Guasapampa": {
-   "km": 4.7,
+  "Piedras Amontonadas": {
+   "km": 21.1,
    "max_dbz": 55,
-   "tope_km": 12.9,
+   "tope_km": 14.1,
+   "cuenca_de": "Río Seco",
+   "nivel": "muy intensa"
+  },
+  "Cienaga del Coro": {
+   "km": 2.7,
+   "max_dbz": 55,
+   "tope_km": 14.1,
    "nivel": "muy intensa"
   }
  },
- "minutos": 15
+ "minutos": 12
 }
