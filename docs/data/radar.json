@@ -1,18 +1,51 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-02 02:45",
- "radar": "RMA1",
- "observacion": "2026-12-02 02:08",
+ "consultado": "2026-12-02 03:00",
+ "radar": "RMA17",
+ "observacion": "2026-12-02 02:47",
  "nucleos": [
   {
-   "lat": -30.5085,
-   "lon": -63.8154,
-   "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 9.4
+   "lat": -31.9732,
+   "lon": -65.0117,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 15.8
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 37
+ "localidades": {
+  "Villa Dolores": {
+   "km": 19.3,
+   "max_dbz": 53,
+   "tope_km": 15.8,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "intensa"
+  },
+  "Chuchiras": {
+   "km": 6.5,
+   "max_dbz": 53,
+   "tope_km": 15.8,
+   "cuenca_de": "Arroyo Chuchiras",
+   "nivel": "intensa"
+  },
+  "Villa de las Rosas": {
+   "km": 3.9,
+   "max_dbz": 53,
+   "tope_km": 15.8,
+   "nivel": "intensa"
+  },
+  "Pueblito": {
+   "km": 4.2,
+   "max_dbz": 53,
+   "tope_km": 15.8,
+   "nivel": "intensa"
+  },
+  "San Javier": {
+   "km": 3.7,
+   "max_dbz": 53,
+   "tope_km": 15.8,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 13
 }
