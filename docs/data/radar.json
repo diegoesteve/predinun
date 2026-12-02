@@ -1,39 +1,60 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 23:00",
+ "consultado": "2026-12-01 23:15",
  "radar": "RMA1",
- "observacion": "2026-12-01 22:40",
+ "observacion": "2026-12-01 23:07",
  "nucleos": [
   {
-   "lat": -30.8445,
-   "lon": -65.0418,
-   "dbz": 51,
-   "max_dbz": 59,
+   "lat": -30.7175,
+   "lon": -65.3108,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -30.772,
+   "lon": -64.8482,
+   "dbz": 50,
+   "max_dbz": 52,
    "tope_km": 13.5
   },
   {
-   "lat": -30.3264,
-   "lon": -65.3646,
-   "dbz": 51,
-   "max_dbz": 54,
-   "tope_km": 14.1
+   "lat": -30.3173,
+   "lon": -65.4506,
+   "dbz": 50,
+   "max_dbz": 51,
+   "tope_km": 12.3
   },
   {
-   "lat": -30.8083,
-   "lon": -65.4076,
+   "lat": -30.7266,
+   "lon": -65.0418,
    "dbz": 49,
-   "max_dbz": 58,
-   "tope_km": 14.1
+   "max_dbz": 53,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -30.5994,
+   "lon": -65.2893,
+   "dbz": 48,
+   "max_dbz": 49,
+   "tope_km": 12.9
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa de Soto": {
-   "km": 4.5,
-   "max_dbz": 59,
-   "tope_km": 13.5,
+  "Serrezuela": {
+   "km": 7.0,
+   "max_dbz": 56,
+   "tope_km": 14.1,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Iglesia Vieja": {
+   "km": 2.4,
+   "max_dbz": 56,
+   "tope_km": 14.1,
    "nivel": "muy intensa"
   }
  },
- "minutos": 21
+ "minutos": 9
 }
