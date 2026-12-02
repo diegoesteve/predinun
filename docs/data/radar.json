@@ -1,18 +1,39 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 21:45",
+ "consultado": "2026-12-01 22:00",
  "radar": "RMA1",
- "observacion": "2026-12-01 21:27",
+ "observacion": "2026-12-01 21:45",
  "nucleos": [
   {
-   "lat": -31.0619,
-   "lon": -65.4399,
-   "dbz": 52,
-   "max_dbz": 63,
-   "tope_km": 17.0
+   "lat": -30.3811,
+   "lon": -65.1494,
+   "dbz": 53,
+   "max_dbz": 59,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -31.1071,
+   "lon": -65.3753,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 12.9
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 19
+ "localidades": {
+  "La Playa": {
+   "km": 10.9,
+   "max_dbz": 55,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Guasapampa",
+   "nivel": "muy intensa"
+  },
+  "Guasapampa": {
+   "km": 4.7,
+   "max_dbz": 55,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 15
 }
