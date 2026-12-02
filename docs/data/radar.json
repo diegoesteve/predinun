@@ -1,9 +1,46 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-02 12:15",
- "radar": null,
- "observacion": null,
- "nucleos": [],
+ "consultado": "2026-12-02 12:31",
+ "radar": "RMA1",
+ "observacion": "2026-12-02 12:20",
+ "nucleos": [
+  {
+   "lat": -31.1884,
+   "lon": -64.9557,
+   "dbz": 52,
+   "max_dbz": 55,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -31.1975,
+   "lon": -65.0311,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -31.1975,
+   "lon": -65.1602,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 7.6
+  }
+ ],
  "cuencas": {},
- "localidades": {}
+ "localidades": {
+  "San Carlos Minas": {
+   "km": 6.0,
+   "max_dbz": 59,
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo Los Barreales",
+   "nivel": "muy intensa"
+  },
+  "Piedras Anchas": {
+   "km": 1.4,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 11
 }
