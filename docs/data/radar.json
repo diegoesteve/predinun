@@ -1,60 +1,100 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-01 23:47",
+ "consultado": "2026-12-02 00:00",
  "radar": "RMA1",
- "observacion": "2026-12-01 23:25",
+ "observacion": "2026-12-01 23:43",
  "nucleos": [
   {
-   "lat": -30.4994,
-   "lon": -65.2032,
+   "lat": -31.5491,
+   "lon": -64.676,
    "dbz": 51,
    "max_dbz": 58,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -31.666,
+   "lon": -64.5147,
+   "dbz": 51,
+   "max_dbz": 60,
    "tope_km": 12.9
   },
   {
-   "lat": -30.3993,
-   "lon": -65.3108,
-   "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -30.5267,
-   "lon": -64.9773,
+   "lat": -30.2443,
+   "lon": -65.5797,
    "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -30.4357,
-   "lon": -65.2355,
-   "dbz": 49,
    "max_dbz": 53,
    "tope_km": 13.5
   },
   {
-   "lat": -30.5085,
-   "lon": -65.3,
+   "lat": -30.4084,
+   "lon": -65.0741,
    "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 13.5
+   "max_dbz": 57,
+   "tope_km": 15.2
+  },
+  {
+   "lat": -31.621,
+   "lon": -64.4071,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.2899,
+   "lon": -65.5044,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 12.9
   }
  ],
  "cuencas": {},
  "localidades": {
-  "San Antonio": {
-   "km": 15.2,
-   "max_dbz": 54,
-   "tope_km": 13.5,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "Alta Gracia": {
+   "km": 10.0,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "cuenca_de": "Arroyo Alta Gracia (Chicamtoltina)",
+   "nivel": "muy intensa"
   },
-  "Los Chañaritos": {
-   "km": 4.7,
-   "max_dbz": 54,
+  "Anisacate": {
+   "km": 31.0,
+   "max_dbz": 58,
    "tope_km": 13.5,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
+  },
+  "La Serranita": {
+   "km": 28.9,
+   "max_dbz": 58,
+   "tope_km": 13.5,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
+  },
+  "Pozo del Tala": {
+   "km": 3.7,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
+  },
+  "La Paisanita": {
+   "km": 26.5,
+   "max_dbz": 58,
+   "tope_km": 13.5,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
+  },
+  "San Antonio": {
+   "km": 1.0,
+   "max_dbz": 57,
+   "tope_km": 15.2,
+   "nivel": "muy intensa"
+  },
+  "Villa del Prado": {
+   "km": 2.0,
+   "max_dbz": 53,
+   "tope_km": 12.9,
    "nivel": "intensa"
   }
  },
- "minutos": 22
+ "minutos": 17
 }
