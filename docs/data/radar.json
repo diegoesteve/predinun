@@ -1,10 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-03 07:45",
+ "consultado": "2026-12-03 08:00",
  "radar": "RMA17",
- "observacion": "2026-12-03 07:13",
- "nucleos": [],
+ "observacion": "2026-12-03 07:38",
+ "nucleos": [
+  {
+   "lat": -32.1284,
+   "lon": -64.9897,
+   "dbz": 47,
+   "max_dbz": 49,
+   "tope_km": 17.0
+  }
+ ],
  "cuencas": {},
- "localidades": {},
- "minutos": 32
+ "localidades": {
+  "La Travesía": {
+   "km": 5.1,
+   "max_dbz": 49,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo de la Cal",
+   "nivel": "intensa"
+  },
+  "Los Romeros": {
+   "km": 21.8,
+   "max_dbz": 49,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 23
 }
