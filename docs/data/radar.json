@@ -1,67 +1,73 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-03 05:15",
+ "consultado": "2026-12-03 05:30",
  "radar": "RMA17",
- "observacion": "2026-12-03 05:03",
+ "observacion": "2026-12-03 05:19",
  "nucleos": [
   {
-   "lat": -32.0006,
-   "lon": -64.9897,
-   "dbz": 56,
-   "max_dbz": 64,
+   "lat": -31.9823,
+   "lon": -65.0007,
+   "dbz": 53,
+   "max_dbz": 59,
    "tope_km": 17.0
   },
   {
-   "lat": -32.1466,
-   "lon": -64.9897,
-   "dbz": 52,
-   "max_dbz": 55,
+   "lat": -32.3379,
+   "lon": -64.9457,
+   "dbz": 51,
+   "max_dbz": 53,
    "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 22.1,
-   "max_dbz": 64,
+   "km": 20.5,
+   "max_dbz": 59,
    "tope_km": 17.0,
    "cuenca_de": "Rio De Los Sauces",
    "nivel": "muy intensa"
   },
+  "Villa de Merlo": {
+   "km": 4.1,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "nivel": "intensa"
+  },
   "Chuchiras": {
-   "km": 9.0,
-   "max_dbz": 64,
+   "km": 7.6,
+   "max_dbz": 59,
    "tope_km": 17.0,
    "cuenca_de": "Arroyo Chuchiras",
    "nivel": "muy intensa"
   },
-  "Luyaba": {
-   "km": 6.2,
-   "max_dbz": 55,
-   "tope_km": 17.0,
-   "cuenca_de": "Acc Privado",
-   "nivel": "muy intensa"
-  },
-  "San Javier Y Yacanto": {
-   "km": 4.8,
-   "max_dbz": 64,
-   "tope_km": 17.0,
-   "nivel": "muy intensa"
-  },
-  "Los Romeros": {
-   "km": 21.9,
-   "max_dbz": 55,
+  "Cerro de Oro": {
+   "km": 5.2,
+   "max_dbz": 53,
    "tope_km": 17.0,
    "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Santa Rosa del Conlara": {
+   "km": 21.2,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Pueblito": {
+   "km": 5.0,
+   "max_dbz": 59,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo Hondo",
    "nivel": "muy intensa"
   },
   "San Javier": {
-   "km": 2.1,
-   "max_dbz": 64,
+   "km": 2.8,
+   "max_dbz": 59,
    "tope_km": 17.0,
-   "cuenca_de": "Arroyo Achiras",
    "nivel": "muy intensa"
   }
  },
- "minutos": 13
+ "minutos": 11
 }
