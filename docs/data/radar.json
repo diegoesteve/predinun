@@ -1,73 +1,95 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-03 05:30",
+ "consultado": "2026-12-03 05:45",
  "radar": "RMA17",
- "observacion": "2026-12-03 05:19",
+ "observacion": "2026-12-03 05:27",
  "nucleos": [
   {
-   "lat": -31.9823,
-   "lon": -65.0007,
+   "lat": -31.9915,
+   "lon": -64.9897,
    "dbz": 53,
-   "max_dbz": 59,
+   "max_dbz": 62,
    "tope_km": 17.0
   },
   {
-   "lat": -32.3379,
-   "lon": -64.9457,
+   "lat": -32.1922,
+   "lon": -64.9787,
    "dbz": 51,
-   "max_dbz": 53,
+   "max_dbz": 56,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.6467,
+   "lon": -64.8798,
+   "dbz": 50,
+   "max_dbz": 56,
    "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
+  "Alpa Corral": {
+   "km": 14.1,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio Barrancas",
+   "nivel": "muy intensa"
+  },
   "Villa Dolores": {
-   "km": 20.5,
-   "max_dbz": 59,
+   "km": 21.8,
+   "max_dbz": 62,
    "tope_km": 17.0,
    "cuenca_de": "Rio De Los Sauces",
    "nivel": "muy intensa"
   },
-  "Villa de Merlo": {
-   "km": 4.1,
-   "max_dbz": 53,
-   "tope_km": 17.0,
-   "nivel": "intensa"
-  },
   "Chuchiras": {
-   "km": 7.6,
-   "max_dbz": 59,
+   "km": 8.7,
+   "max_dbz": 62,
    "tope_km": 17.0,
    "cuenca_de": "Arroyo Chuchiras",
    "nivel": "muy intensa"
   },
-  "Cerro de Oro": {
-   "km": 5.2,
-   "max_dbz": 53,
+  "Paso del Río Seco": {
+   "km": 35.4,
+   "max_dbz": 56,
    "tope_km": 17.0,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+   "cuenca_de": "Río de las Barrancas",
+   "nivel": "muy intensa"
   },
-  "Santa Rosa del Conlara": {
-   "km": 21.2,
-   "max_dbz": 53,
+  "Luyaba": {
+   "km": 7.1,
+   "max_dbz": 56,
    "tope_km": 17.0,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+   "cuenca_de": "Arroyo Corralito",
+   "nivel": "muy intensa"
+  },
+  "Santa Rita": {
+   "km": 45.8,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "muy intensa"
+  },
+  "Unión de los Rios": {
+   "km": 11.1,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo El Talita",
+   "nivel": "muy intensa"
   },
   "Pueblito": {
-   "km": 5.0,
-   "max_dbz": 59,
+   "km": 6.1,
+   "max_dbz": 62,
    "tope_km": 17.0,
    "cuenca_de": "Arroyo Hondo",
    "nivel": "muy intensa"
   },
   "San Javier": {
-   "km": 2.8,
-   "max_dbz": 59,
+   "km": 2.6,
+   "max_dbz": 62,
    "tope_km": 17.0,
    "nivel": "muy intensa"
   }
  },
- "minutos": 11
+ "minutos": 18
 }
