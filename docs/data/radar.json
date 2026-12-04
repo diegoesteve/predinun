@@ -1,9 +1,32 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 02:45",
- "radar": null,
- "observacion": null,
- "nucleos": [],
+ "consultado": "2026-12-04 03:00",
+ "radar": "RMA17",
+ "observacion": "2026-12-04 02:42",
+ "nucleos": [
+  {
+   "lat": -32.0189,
+   "lon": -64.9787,
+   "dbz": 52,
+   "max_dbz": 59,
+   "tope_km": 17.0
+  }
+ ],
  "cuencas": {},
- "localidades": {}
+ "localidades": {
+  "San Javier Y Yacanto": {
+   "km": 3.0,
+   "max_dbz": 59,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo San Javier",
+   "nivel": "muy intensa"
+  },
+  "San Javier": {
+   "km": 3.3,
+   "max_dbz": 59,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 18
 }
