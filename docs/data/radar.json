@@ -1,110 +1,137 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 06:01",
+ "consultado": "2026-12-04 06:15",
  "radar": "RMA17",
- "observacion": "2026-12-04 05:42",
+ "observacion": "2026-12-04 05:58",
  "nucleos": [
   {
-   "lat": -32.2104,
-   "lon": -64.9457,
+   "lat": -32.2013,
+   "lon": -64.9787,
    "dbz": 51,
-   "max_dbz": 56,
+   "max_dbz": 58,
    "tope_km": 17.0
   },
   {
-   "lat": -32.4924,
-   "lon": -64.8248,
+   "lat": -32.6648,
+   "lon": -64.8908,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -32.0554,
+   "lon": -64.9127,
    "dbz": 50,
    "max_dbz": 57,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -32.0006,
-   "lon": -64.9127,
-   "dbz": 49,
-   "max_dbz": 55,
    "tope_km": 17.0
   },
   {
-   "lat": -31.8818,
-   "lon": -64.8248,
+   "lat": -32.1375,
+   "lon": -64.9567,
    "dbz": 49,
-   "max_dbz": 52,
+   "max_dbz": 53,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -31.891,
+   "lon": -64.8578,
+   "dbz": 49,
+   "max_dbz": 49,
    "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
   "Los Reartes": {
-   "km": 20.7,
-   "max_dbz": 52,
+   "km": 23.9,
+   "max_dbz": 49,
    "tope_km": 17.0,
    "cuenca_de": "Río del Medio",
    "nivel": "intensa"
   },
-  "Cañada del Sauce": {
-   "km": 21.4,
-   "max_dbz": 57,
-   "tope_km": 11.7,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "muy intensa"
-  },
-  "El Corcovado el Torreon": {
-   "km": 41.6,
+  "Alpa Corral": {
+   "km": 14.8,
    "max_dbz": 55,
-   "tope_km": 17.0,
-   "cuenca_de": "Rio Santa Rosa",
+   "tope_km": 14.1,
+   "cuenca_de": "Rio Barrancas",
    "nivel": "muy intensa"
   },
   "Villa Berna": {
-   "km": 9.6,
-   "max_dbz": 52,
+   "km": 12.7,
+   "max_dbz": 49,
    "tope_km": 17.0,
    "cuenca_de": "Río del Medio",
    "nivel": "intensa"
   },
-  "Santa Mónica": {
-   "km": 27.9,
-   "max_dbz": 55,
-   "tope_km": 17.0,
-   "cuenca_de": "Río Santa Rosa",
-   "nivel": "muy intensa"
-  },
   "La Cumbrecita": {
-   "km": 4.6,
-   "max_dbz": 52,
+   "km": 7.2,
+   "max_dbz": 49,
    "tope_km": 17.0,
    "cuenca_de": "Rio Del Medio",
    "nivel": "intensa"
   },
-  "Villa la Rivera": {
-   "km": 36.7,
-   "max_dbz": 57,
-   "tope_km": 11.7,
-   "cuenca_de": "Rio Quillinzo",
+  "Paso del Río Seco": {
+   "km": 35.2,
+   "max_dbz": 55,
+   "tope_km": 14.1,
+   "cuenca_de": "Río de las Barrancas",
    "nivel": "muy intensa"
   },
-  "El Corcovado": {
-   "km": 40.7,
-   "max_dbz": 55,
+  "Luyaba": {
+   "km": 7.4,
+   "max_dbz": 58,
    "tope_km": 17.0,
-   "cuenca_de": "Rio Santa Rosa",
+   "cuenca_de": "Arroyo Corralito",
+   "nivel": "muy intensa"
+  },
+  "El Durazno": {
+   "km": 16.4,
+   "max_dbz": 57,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo Sombra de Toro",
+   "nivel": "muy intensa"
+  },
+  "Los Romeros": {
+   "km": 24.9,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Santa Rita": {
+   "km": 45.3,
+   "max_dbz": 55,
+   "tope_km": 14.1,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
    "nivel": "muy intensa"
   },
   "La Boca del Río": {
-   "km": 39.1,
-   "max_dbz": 52,
+   "km": 42.3,
+   "max_dbz": 49,
    "tope_km": 17.0,
    "cuenca_de": "Río de los Molinos",
    "nivel": "intensa"
   },
   "Villa la Merced": {
-   "km": 31.2,
-   "max_dbz": 52,
+   "km": 34.5,
+   "max_dbz": 49,
    "tope_km": 17.0,
    "cuenca_de": "Río de los Molinos",
    "nivel": "intensa"
+  },
+  "Unión de los Rios": {
+   "km": 12.0,
+   "max_dbz": 55,
+   "tope_km": 14.1,
+   "cuenca_de": "Arroyo El Talita",
+   "nivel": "muy intensa"
+  },
+  "Loma Bola": {
+   "km": 4.8,
+   "max_dbz": 58,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 19
+ "minutos": 17
 }
