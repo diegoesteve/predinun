@@ -1,33 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 09:30",
+ "consultado": "2026-12-04 09:45",
  "radar": "RMA17",
- "observacion": "2026-12-04 09:08",
+ "observacion": "2026-12-04 09:24",
  "nucleos": [
   {
-   "lat": -32.1466,
-   "lon": -64.9787,
+   "lat": -32.1284,
+   "lon": -64.9677,
    "dbz": 53,
-   "max_dbz": 66,
+   "max_dbz": 64,
    "tope_km": 17.0
+  },
+  {
+   "lat": -32.5378,
+   "lon": -64.9018,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 15.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Luyaba": {
-   "km": 7.3,
-   "max_dbz": 66,
+  "La Travesía": {
+   "km": 7.0,
+   "max_dbz": 64,
    "tope_km": 17.0,
-   "cuenca_de": "Acc Privado",
+   "cuenca_de": "Arroyo de la Cal",
    "nivel": "muy intensa"
   },
+  "Villa Elena": {
+   "km": 6.0,
+   "max_dbz": 51,
+   "tope_km": 15.8,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
   "Los Romeros": {
-   "km": 22.9,
-   "max_dbz": 66,
+   "km": 23.9,
+   "max_dbz": 64,
    "tope_km": 17.0,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   }
  },
- "minutos": 22
+ "minutos": 21
 }
