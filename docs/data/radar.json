@@ -1,33 +1,80 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 10:00",
+ "consultado": "2026-12-04 10:15",
  "radar": "RMA17",
- "observacion": "2026-12-04 09:32",
+ "observacion": "2026-12-04 09:49",
  "nucleos": [
   {
-   "lat": -32.1557,
+   "lat": -32.2833,
    "lon": -64.9677,
    "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.5196,
+   "lon": -64.8908,
+   "dbz": 50,
    "max_dbz": 55,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.0736,
+   "lon": -64.9677,
+   "dbz": 49,
+   "max_dbz": 52,
    "tope_km": 17.0
+  },
+  {
+   "lat": -32.3652,
+   "lon": -64.9567,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 14.1
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Luyaba": {
-   "km": 8.3,
+  "Cañada del Sauce": {
+   "km": 28.2,
    "max_dbz": 55,
-   "tope_km": 17.0,
-   "cuenca_de": "Acc Privado",
+   "tope_km": 12.3,
+   "cuenca_de": "Rio Quillinzo",
    "nivel": "muy intensa"
   },
-  "Los Romeros": {
-   "km": 24.0,
+  "Villa de Merlo": {
+   "km": 4.4,
+   "max_dbz": 50,
+   "tope_km": 14.1,
+   "nivel": "intensa"
+  },
+  "La Ramada": {
+   "km": 5.4,
+   "max_dbz": 57,
+   "tope_km": 12.3,
+   "cuenca_de": "Arroyo Piedras Blancas",
+   "nivel": "muy intensa"
+  },
+  "Villa la Rivera": {
+   "km": 43.5,
    "max_dbz": 55,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
+  },
+  "Cerro de Oro": {
+   "km": 3.4,
+   "max_dbz": 50,
+   "tope_km": 14.1,
+   "nivel": "intensa"
+  },
+  "Los Romeros": {
+   "km": 24.9,
+   "max_dbz": 52,
    "tope_km": 17.0,
    "cuenca_de": "sin nombre",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   }
  },
- "minutos": 28
+ "minutos": 27
 }
