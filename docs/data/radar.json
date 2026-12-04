@@ -1,75 +1,166 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 07:00",
+ "consultado": "2026-12-04 07:15",
  "radar": "RMA17",
- "observacion": "2026-12-04 06:31",
+ "observacion": "2026-12-04 06:57",
  "nucleos": [
   {
-   "lat": -32.2195,
-   "lon": -64.9567,
+   "lat": -31.9823,
+   "lon": -64.8688,
+   "dbz": 55,
+   "max_dbz": 55,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.2104,
+   "lon": -64.9457,
+   "dbz": 54,
+   "max_dbz": 63,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.0371,
+   "lon": -64.9127,
    "dbz": 53,
-   "max_dbz": 65,
+   "max_dbz": 61,
    "tope_km": 17.0
   },
   {
-   "lat": -32.0828,
+   "lat": -32.5196,
+   "lon": -64.8688,
+   "dbz": 52,
+   "max_dbz": 63,
+   "tope_km": 16.4
+  },
+  {
+   "lat": -32.3197,
+   "lon": -64.9018,
+   "dbz": 52,
+   "max_dbz": 62,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -32.6195,
+   "lon": -64.8798,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.1375,
    "lon": -64.9567,
-   "dbz": 51,
-   "max_dbz": 58,
+   "dbz": 49,
+   "max_dbz": 49,
    "tope_km": 17.0
   },
   {
-   "lat": -32.4742,
-   "lon": -64.8578,
-   "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 15.8
-  },
-  {
-   "lat": -32.3288,
-   "lon": -64.9237,
+   "lat": -31.7629,
+   "lon": -64.7808,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -32.3924,
-   "lon": -64.8358,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 12.9
+   "max_dbz": 54,
+   "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Cañada del Sauce": {
-   "km": 18.0,
-   "max_dbz": 51,
-   "tope_km": 12.9,
-   "cuenca_de": "Rio Quillinzo",
+  "Alpa Corral": {
+   "km": 15.1,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio Barrancas",
+   "nivel": "muy intensa"
+  },
+  "Potrero de Garay": {
+   "km": 21.1,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio San Pedro",
    "nivel": "intensa"
+  },
+  "Cañada del Sauce": {
+   "km": 26.5,
+   "max_dbz": 63,
+   "tope_km": 16.4,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
+  },
+  "El Corcovado el Torreon": {
+   "km": 40.1,
+   "max_dbz": 61,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "Santa Mónica": {
+   "km": 27.5,
+   "max_dbz": 61,
+   "tope_km": 17.0,
+   "cuenca_de": "Río Santa Rosa",
+   "nivel": "muy intensa"
   },
   "Villa la Rivera": {
-   "km": 31.6,
-   "max_dbz": 51,
-   "tope_km": 12.9,
+   "km": 41.9,
+   "max_dbz": 63,
+   "tope_km": 16.4,
    "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
+  },
+  "Paso del Río Seco": {
+   "km": 37.1,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "cuenca_de": "Río de las Barrancas",
+   "nivel": "muy intensa"
+  },
+  "Luyaba": {
+   "km": 9.4,
+   "max_dbz": 49,
+   "tope_km": 17.0,
+   "cuenca_de": "Acc Privado",
    "nivel": "intensa"
   },
-  "Los Romeros": {
-   "km": 25.6,
-   "max_dbz": 58,
+  "El Corcovado": {
+   "km": 39.4,
+   "max_dbz": 61,
    "tope_km": 17.0,
-   "cuenca_de": "sin nombre",
+   "cuenca_de": "Rio Santa Rosa",
    "nivel": "muy intensa"
   },
-  "Loma Bola": {
-   "km": 6.7,
-   "max_dbz": 65,
+  "Los Romeros": {
+   "km": 24.9,
+   "max_dbz": 49,
    "tope_km": 17.0,
-   "cuenca_de": "Arroyo El Arenal",
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "San Miguel de los Ríos": {
+   "km": 10.4,
+   "max_dbz": 55,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo Las Socabonas (Las Mesillas)",
    "nivel": "muy intensa"
+  },
+  "Santa Rita": {
+   "km": 47.9,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "muy intensa"
+  },
+  "La Boca del Río": {
+   "km": 35.9,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "intensa"
+  },
+  "Villa la Merced": {
+   "km": 26.8,
+   "max_dbz": 54,
+   "tope_km": 17.0,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "intensa"
   }
  },
- "minutos": 29
+ "minutos": 18
 }
