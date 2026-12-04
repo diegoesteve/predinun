@@ -1,89 +1,137 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 05:30",
+ "consultado": "2026-12-04 05:45",
  "radar": "RMA17",
- "observacion": "2026-12-04 05:18",
+ "observacion": "2026-12-04 05:26",
  "nucleos": [
   {
-   "lat": -32.5832,
-   "lon": -64.8578,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 14.7
+   "lat": -32.101,
+   "lon": -64.9347,
+   "dbz": 54,
+   "max_dbz": 64,
+   "tope_km": 15.8
+  },
+  {
+   "lat": -32.1922,
+   "lon": -64.9347,
+   "dbz": 54,
+   "max_dbz": 60,
+   "tope_km": 15.8
+  },
+  {
+   "lat": -32.6467,
+   "lon": -64.8908,
+   "dbz": 53,
+   "max_dbz": 60,
+   "tope_km": 17.0
   },
   {
    "lat": -31.9184,
    "lon": -64.8688,
-   "dbz": 49,
-   "max_dbz": 55,
+   "dbz": 51,
+   "max_dbz": 54,
    "tope_km": 17.0
   },
   {
-   "lat": -32.1831,
-   "lon": -64.9457,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 17.0
+   "lat": -32.4015,
+   "lon": -64.8358,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 12.9
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Cruz": {
-   "km": 43.7,
-   "max_dbz": 56,
-   "tope_km": 14.7,
-   "cuenca_de": "Río de la Cruz",
-   "nivel": "muy intensa"
-  },
-  "Rio de los Sauces": {
-   "km": 25.2,
-   "max_dbz": 56,
-   "tope_km": 14.7,
-   "cuenca_de": "Rio De Los Sauces",
-   "nivel": "muy intensa"
-  },
   "Los Reartes": {
    "km": 27.5,
-   "max_dbz": 55,
+   "max_dbz": 54,
    "tope_km": 17.0,
    "cuenca_de": "Rio De Los Reartes",
+   "nivel": "intensa"
+  },
+  "Alpa Corral": {
+   "km": 15.1,
+   "max_dbz": 60,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio Barrancas",
    "nivel": "muy intensa"
   },
-  "Paso Cabral": {
-   "km": 38.5,
-   "max_dbz": 56,
-   "tope_km": 14.7,
-   "cuenca_de": "Río de la Cruz",
+  "Cañada del Sauce": {
+   "km": 18.1,
+   "max_dbz": 53,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "intensa"
+  },
+  "Villa la Rivera": {
+   "km": 32.1,
+   "max_dbz": 53,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "intensa"
+  },
+  "Paso del Río Seco": {
+   "km": 36.2,
+   "max_dbz": 60,
+   "tope_km": 17.0,
+   "cuenca_de": "Río de las Barrancas",
    "nivel": "muy intensa"
   },
   "Intiyaco": {
    "km": 14.8,
-   "max_dbz": 55,
+   "max_dbz": 54,
    "tope_km": 17.0,
    "cuenca_de": "Río de los Reartes",
+   "nivel": "intensa"
+  },
+  "El Durazno": {
+   "km": 15.4,
+   "max_dbz": 64,
+   "tope_km": 15.8,
+   "cuenca_de": "Arroyo Sombra de Toro",
    "nivel": "muy intensa"
   },
   "Capilla Vieja": {
    "km": 25.1,
-   "max_dbz": 55,
+   "max_dbz": 54,
    "tope_km": 17.0,
    "cuenca_de": "Rio De Los Reartes",
+   "nivel": "intensa"
+  },
+  "Santa Rita": {
+   "km": 46.6,
+   "max_dbz": 60,
+   "tope_km": 17.0,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
    "nivel": "muy intensa"
   },
   "La Boca del Río": {
    "km": 43.8,
-   "max_dbz": 55,
+   "max_dbz": 54,
    "tope_km": 17.0,
    "cuenca_de": "Río de los Molinos",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
   "Villa la Merced": {
    "km": 36.4,
-   "max_dbz": 55,
+   "max_dbz": 54,
    "tope_km": 17.0,
    "cuenca_de": "Río de los Molinos",
+   "nivel": "intensa"
+  },
+  "Unión de los Rios": {
+   "km": 12.1,
+   "max_dbz": 60,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo El Talita",
    "nivel": "muy intensa"
+  },
+  "Pueblo Escondido": {
+   "km": 4.4,
+   "max_dbz": 53,
+   "tope_km": 12.9,
+   "nivel": "intensa"
   }
  },
- "minutos": 13
+ "minutos": 20
 }
