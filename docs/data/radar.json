@@ -1,103 +1,129 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-04 07:45",
+ "consultado": "2026-12-04 08:00",
  "radar": "RMA17",
- "observacion": "2026-12-04 07:30",
+ "observacion": "2026-12-04 07:46",
  "nucleos": [
   {
-   "lat": -32.0828,
-   "lon": -64.8908,
-   "dbz": 54,
-   "max_dbz": 54,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -32.4742,
-   "lon": -64.8578,
-   "dbz": 54,
+   "lat": -32.6285,
+   "lon": -64.9237,
+   "dbz": 52,
    "max_dbz": 59,
-   "tope_km": 17.0
+   "tope_km": 15.2
   },
   {
    "lat": -32.3379,
    "lon": -64.9127,
-   "dbz": 53,
+   "dbz": 51,
    "max_dbz": 59,
    "tope_km": 13.5
   },
   {
-   "lat": -32.6467,
-   "lon": -64.8798,
-   "dbz": 52,
-   "max_dbz": 52,
+   "lat": -32.1648,
+   "lon": -64.9018,
+   "dbz": 50,
+   "max_dbz": 50,
    "tope_km": 17.0
   },
   {
-   "lat": -32.2013,
-   "lon": -64.9347,
+   "lat": -31.9915,
+   "lon": -65.0007,
    "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 16.4
+   "max_dbz": 51,
+   "tope_km": 17.0
   },
   {
-   "lat": -32.3833,
-   "lon": -64.8468,
+   "lat": -32.1375,
+   "lon": -64.9897,
    "dbz": 49,
    "max_dbz": 52,
-   "tope_km": 12.9
+   "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
   "Alpa Corral": {
-   "km": 14.1,
-   "max_dbz": 52,
-   "tope_km": 17.0,
+   "km": 18.6,
+   "max_dbz": 59,
+   "tope_km": 15.2,
    "cuenca_de": "Rio Barrancas",
+   "nivel": "muy intensa"
+  },
+  "Villa Dolores": {
+   "km": 20.8,
+   "max_dbz": 51,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio De Los Sauces",
    "nivel": "intensa"
   },
-  "Cañada del Sauce": {
-   "km": 22.8,
-   "max_dbz": 59,
+  "Chuchiras": {
+   "km": 7.7,
+   "max_dbz": 51,
    "tope_km": 17.0,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "muy intensa"
+   "cuenca_de": "Arroyo Chuchiras",
+   "nivel": "intensa"
   },
-  "Villa la Rivera": {
-   "km": 38.0,
-   "max_dbz": 59,
-   "tope_km": 17.0,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "muy intensa"
-  },
-  "Paso del Río Seco": {
-   "km": 35.4,
+  "La Travesía": {
+   "km": 5.5,
    "max_dbz": 52,
    "tope_km": 17.0,
+   "cuenca_de": "Arroyo de la Cal",
+   "nivel": "intensa"
+  },
+  "Paso del Río Seco": {
+   "km": 39.9,
+   "max_dbz": 59,
+   "tope_km": 15.2,
    "cuenca_de": "Río de las Barrancas",
+   "nivel": "muy intensa"
+  },
+  "San Javier Y Yacanto": {
+   "km": 4.9,
+   "max_dbz": 51,
+   "tope_km": 17.0,
    "nivel": "intensa"
   },
   "El Durazno": {
-   "km": 12.9,
-   "max_dbz": 54,
+   "km": 11.2,
+   "max_dbz": 50,
    "tope_km": 17.0,
    "cuenca_de": "Arroyo Sombra de Toro",
    "nivel": "intensa"
   },
-  "Santa Rita": {
-   "km": 45.8,
+  "Los Romeros": {
+   "km": 21.8,
    "max_dbz": 52,
    "tope_km": 17.0,
-   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
+  "Santa Rita": {
+   "km": 50.2,
+   "max_dbz": 59,
+   "tope_km": 15.2,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "muy intensa"
+  },
   "Unión de los Rios": {
-   "km": 11.1,
-   "max_dbz": 52,
-   "tope_km": 17.0,
+   "km": 15.6,
+   "max_dbz": 59,
+   "tope_km": 15.2,
    "cuenca_de": "Arroyo El Talita",
+   "nivel": "muy intensa"
+  },
+  "Pueblito": {
+   "km": 5.0,
+   "max_dbz": 51,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo Hondo",
+   "nivel": "intensa"
+  },
+  "San Javier": {
+   "km": 1.9,
+   "max_dbz": 51,
+   "tope_km": 17.0,
    "nivel": "intensa"
   }
  },
- "minutos": 15
+ "minutos": 14
 }
