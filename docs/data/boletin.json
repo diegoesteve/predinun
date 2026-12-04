@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-04 04:00",
+ "generado": "2026-12-04 09:00",
  "horas": 48,
- "smap_atraso_dias": 3.4,
+ "smap_atraso_dias": 3.6,
  "cuencas": [
   {
    "cuenca": "SierrasChicas",
@@ -14,10 +14,10 @@
      "cuando": null
     },
     "ICON": {
-     "max_3h_mm": 0.2,
+     "max_3h_mm": 0.0,
      "umbral_mm": 14.0,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-05 13:00"
+     "cuando": null
     },
     "ECMWF": {
      "max_3h_mm": 1.7,
@@ -27,8 +27,8 @@
     }
    },
    "ensambles": {
-    "ECMWF ENS": 0.02,
-    "GFS ENS": 0.0,
+    "ECMWF ENS": 0.0,
+    "GFS ENS": 0.03,
     "ICON EPS": 0.0
    },
    "nivel": "verde",
@@ -68,10 +68,10 @@
      "cuando": "2026-12-05 21:00"
     },
     "ICON": {
-     "max_3h_mm": 0.3,
+     "max_3h_mm": 0.0,
      "umbral_mm": 12.3,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-05 12:00"
+     "cuando": "2026-12-05 19:00"
     },
     "ECMWF": {
      "max_3h_mm": 0.5,
@@ -91,9 +91,9 @@
     "smap_m3m3": 0.123,
     "smap_percentil": 71,
     "smap_fecha": "2026-11-30 22:30 UTC",
-    "estimado_hoy_m3m3": 0.122,
-    "estimado_hoy_percentil": 68,
-    "percentil": 68,
+    "estimado_hoy_m3m3": 0.121,
+    "estimado_hoy_percentil": 67,
+    "percentil": 67,
     "es_estimado": true,
     "estado": "normal"
    },
@@ -119,13 +119,13 @@
      "max_3h_mm": 0.2,
      "umbral_mm": 10.1,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-05 19:00"
+     "cuando": "2026-12-06 05:00"
     },
     "ICON": {
-     "max_3h_mm": 0.1,
+     "max_3h_mm": 0.3,
      "umbral_mm": 9.7,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-05 12:00"
+     "cuando": "2026-12-05 13:00"
     },
     "ECMWF": {
      "max_3h_mm": 0.5,
@@ -136,7 +136,7 @@
    },
    "ensambles": {
     "ECMWF ENS": 0.0,
-    "GFS ENS": 0.0,
+    "GFS ENS": 0.03,
     "ICON EPS": 0.0
    },
    "nivel": "verde",
@@ -145,9 +145,9 @@
     "smap_m3m3": 0.149,
     "smap_percentil": 75,
     "smap_fecha": "2026-11-30 22:30 UTC",
-    "estimado_hoy_m3m3": 0.149,
-    "estimado_hoy_percentil": 75,
-    "percentil": 75,
+    "estimado_hoy_m3m3": 0.148,
+    "estimado_hoy_percentil": 72,
+    "percentil": 72,
     "es_estimado": true,
     "estado": "normal"
    },
@@ -173,13 +173,13 @@
      "max_3h_mm": 0.0,
      "umbral_mm": 7.7,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-06 02:00"
+     "cuando": "2026-12-05 04:00"
     },
     "ICON": {
-     "max_3h_mm": 0.2,
+     "max_3h_mm": 0.0,
      "umbral_mm": 11.4,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-05 13:00"
+     "cuando": null
     },
     "ECMWF": {
      "max_3h_mm": 0.1,
@@ -190,7 +190,7 @@
    },
    "ensambles": {
     "ECMWF ENS": 0.0,
-    "GFS ENS": 0.0,
+    "GFS ENS": 0.03,
     "ICON EPS": 0.0
    },
    "nivel": "verde",
@@ -199,9 +199,9 @@
     "smap_m3m3": 0.171,
     "smap_percentil": 68,
     "smap_fecha": "2026-11-30 22:30 UTC",
-    "estimado_hoy_m3m3": 0.172,
-    "estimado_hoy_percentil": 69,
-    "percentil": 69,
+    "estimado_hoy_m3m3": 0.171,
+    "estimado_hoy_percentil": 68,
+    "percentil": 68,
     "es_estimado": true,
     "estado": "normal"
    },
@@ -242,24 +242,24 @@
      0.0,
      0.02,
      0.03,
-     0.17,
-     0.02,
+     0.19,
      0.03,
-     0.08,
+     0.05,
+     0.04,
      0.02,
-     0.03
+     0.05
     ],
     "mm": [
      0.0,
-     0.2,
-     1.8,
-     10.6,
-     14.8,
-     4.7,
-     7.0,
-     6.3,
-     1.8,
-     3.3
+     0.1,
+     1.4,
+     7.5,
+     14.7,
+     5.3,
+     5.8,
+     6.0,
+     2.1,
+     2.5
     ]
    },
    "Cosquin": {
@@ -270,24 +270,24 @@
      0.0,
      0.0,
      0.03,
-     0.13,
-     0.04,
-     0.06,
-     0.05,
+     0.17,
+     0.03,
      0.01,
-     0.02
+     0.04,
+     0.0,
+     0.03
     ],
     "mm": [
      0.0,
-     0.6,
-     1.5,
+     0.5,
+     1.2,
+     6.9,
+     14.6,
+     5.4,
+     6.1,
      8.7,
-     14.0,
-     5.8,
-     10.6,
-     7.3,
-     3.4,
-     4.9
+     4.8,
+     4.7
     ]
    },
    "SanAntonio_CPaz": {
@@ -297,25 +297,25 @@
      0.0,
      0.0,
      0.01,
-     0.05,
-     0.18,
-     0.1,
-     0.05,
-     0.08,
+     0.03,
+     0.22,
+     0.06,
+     0.06,
+     0.06,
      0.02,
-     0.03
+     0.04
     ],
     "mm": [
      0.0,
-     0.5,
-     2.7,
-     11.1,
-     14.2,
-     7.3,
-     10.8,
-     8.4,
-     4.7,
-     5.6
+     0.6,
+     2.5,
+     8.2,
+     15.4,
+     6.1,
+     8.3,
+     9.7,
+     6.2,
+     6.1
     ]
    },
    "Capital": {
@@ -325,25 +325,25 @@
      0.0,
      0.0,
      0.01,
-     0.08,
-     0.17,
+     0.02,
+     0.23,
      0.05,
-     0.07,
-     0.05,
-     0.01,
+     0.06,
+     0.06,
+     0.03,
      0.03
     ],
     "mm": [
      0.0,
-     0.1,
-     0.7,
-     6.5,
-     10.7,
-     4.6,
-     6.4,
-     5.5,
-     2.2,
-     3.9
+     0.0,
+     0.6,
+     5.0,
+     12.2,
+     3.9,
+     3.2,
+     5.1,
+     4.0,
+     3.1
     ]
    }
   }
