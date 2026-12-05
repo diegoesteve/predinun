@@ -1,26 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-05 00:30",
+ "consultado": "2026-12-05 00:45",
  "radar": "RMA17",
- "observacion": "2026-12-04 23:59",
+ "observacion": "2026-12-05 00:23",
  "nucleos": [
   {
-   "lat": -32.2104,
-   "lon": -64.9677,
-   "dbz": 49,
-   "max_dbz": 53,
+   "lat": -32.1922,
+   "lon": -64.9787,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.0463,
+   "lon": -64.9457,
+   "dbz": 50,
+   "max_dbz": 52,
    "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Loma Bola": {
-   "km": 5.7,
-   "max_dbz": 53,
+  "Luyaba": {
+   "km": 7.1,
+   "max_dbz": 51,
    "tope_km": 17.0,
-   "cuenca_de": "Arroyo El Arenal",
+   "cuenca_de": "Arroyo Corralito",
+   "nivel": "intensa"
+  },
+  "San Javier Y Yacanto": {
+   "km": 6.7,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo El Molle",
+   "nivel": "intensa"
+  },
+  "Conlara": {
+   "km": 27.8,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   }
  },
- "minutos": 32
+ "minutos": 22
 }
