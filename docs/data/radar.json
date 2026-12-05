@@ -1,40 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-05 05:30",
+ "consultado": "2026-12-05 05:45",
  "radar": "RMA17",
- "observacion": "2026-12-05 05:20",
+ "observacion": "2026-12-05 05:28",
  "nucleos": [
   {
-   "lat": -32.6104,
+   "lat": -32.5015,
    "lon": -64.7808,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 12.9
+   "dbz": 52,
+   "max_dbz": 58,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -32.9725,
+   "lon": -65.0117,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 13.5
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Alpa Corral": {
-   "km": 8.5,
-   "max_dbz": 49,
-   "tope_km": 12.9,
-   "cuenca_de": "Rio Barrancas",
-   "nivel": "intensa"
+  "Cañada del Sauce": {
+   "km": 19.0,
+   "max_dbz": 58,
+   "tope_km": 11.7,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
   },
-  "Paso del Río Seco": {
-   "km": 30.9,
-   "max_dbz": 49,
-   "tope_km": 12.9,
-   "cuenca_de": "Río de las Barrancas",
-   "nivel": "intensa"
+  "Villa la Rivera": {
+   "km": 34.4,
+   "max_dbz": 58,
+   "tope_km": 11.7,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
   },
   "Santa Rita": {
-   "km": 42.6,
-   "max_dbz": 49,
-   "tope_km": 12.9,
+   "km": 47.0,
+   "max_dbz": 50,
+   "tope_km": 13.5,
    "cuenca_de": "Río Cuarto (Chocancharava)",
    "nivel": "intensa"
   }
  },
- "minutos": 11
+ "minutos": 17
 }
