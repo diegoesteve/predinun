@@ -1,33 +1,39 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-05 05:00",
+ "consultado": "2026-12-05 05:15",
  "radar": "RMA17",
- "observacion": "2026-12-05 04:39",
+ "observacion": "2026-12-05 04:55",
  "nucleos": [
   {
-   "lat": -32.0645,
-   "lon": -64.9787,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 17.0
+   "lat": -32.3924,
+   "lon": -64.8468,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 12.9
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Los Romeros": {
-   "km": 24.2,
-   "max_dbz": 49,
-   "tope_km": 17.0,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "Cañada del Sauce": {
+   "km": 19.0,
+   "max_dbz": 55,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
   },
-  "La Poblacion": {
-   "km": 1.8,
-   "max_dbz": 49,
-   "tope_km": 17.0,
-   "cuenca_de": "Arroyo Cruz Del Quebracho",
-   "nivel": "intensa"
+  "Villa la Rivera": {
+   "km": 32.6,
+   "max_dbz": 55,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
+  },
+  "Pueblo Escondido": {
+   "km": 4.4,
+   "max_dbz": 55,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 21
+ "minutos": 20
 }
