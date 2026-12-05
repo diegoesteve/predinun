@@ -1,9 +1,26 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-05 00:00",
- "radar": null,
- "observacion": null,
- "nucleos": [],
+ "consultado": "2026-12-05 00:16",
+ "radar": "RMA17",
+ "observacion": "2026-12-04 23:59",
+ "nucleos": [
+  {
+   "lat": -32.2104,
+   "lon": -64.9677,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 17.0
+  }
+ ],
  "cuencas": {},
- "localidades": {}
+ "localidades": {
+  "Loma Bola": {
+   "km": 5.7,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo El Arenal",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 17
 }
