@@ -1,68 +1,60 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-05 01:45",
+ "consultado": "2026-12-05 02:00",
  "radar": "RMA17",
- "observacion": "2026-12-05 01:29",
+ "observacion": "2026-12-05 01:45",
  "nucleos": [
   {
-   "lat": -32.4924,
-   "lon": -64.8688,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 12.3
+   "lat": -32.5378,
+   "lon": -64.9018,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 15.2
   },
   {
-   "lat": -32.101,
-   "lon": -64.9457,
+   "lat": -31.9915,
+   "lon": -64.9897,
    "dbz": 49,
    "max_dbz": 49,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -32.2833,
-   "lon": -64.9567,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 14.7
+   "tope_km": 14.1
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Cañada del Sauce": {
-   "km": 24.8,
-   "max_dbz": 57,
-   "tope_km": 12.3,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "muy intensa"
-  },
-  "La Ramada": {
-   "km": 6.2,
+  "Villa Dolores": {
+   "km": 21.8,
    "max_dbz": 49,
-   "tope_km": 14.7,
-   "cuenca_de": "Arroyo Piedras Blancas",
+   "tope_km": 14.1,
+   "cuenca_de": "Rio De Los Sauces",
    "nivel": "intensa"
   },
-  "Villa la Rivera": {
-   "km": 40.0,
-   "max_dbz": 57,
-   "tope_km": 12.3,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "muy intensa"
-  },
-  "Los Romeros": {
-   "km": 26.3,
+  "Chuchiras": {
+   "km": 8.7,
    "max_dbz": 49,
-   "tope_km": 17.0,
-   "cuenca_de": "sin nombre",
+   "tope_km": 14.1,
+   "cuenca_de": "Arroyo Chuchiras",
    "nivel": "intensa"
   },
-  "La Poblacion": {
-   "km": 7.2,
-   "max_dbz": 49,
-   "tope_km": 17.0,
+  "Villa Elena": {
+   "km": 6.0,
+   "max_dbz": 55,
+   "tope_km": 15.2,
    "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Pueblito": {
+   "km": 6.1,
+   "max_dbz": 49,
+   "tope_km": 14.1,
+   "cuenca_de": "Arroyo Hondo",
+   "nivel": "intensa"
+  },
+  "San Javier": {
+   "km": 2.6,
+   "max_dbz": 49,
+   "tope_km": 14.1,
    "nivel": "intensa"
   }
  },
- "minutos": 17
+ "minutos": 15
 }
