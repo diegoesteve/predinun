@@ -1,47 +1,54 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 01:30",
+ "consultado": "2026-12-06 01:45",
  "radar": "RMA1",
- "observacion": "2026-12-06 01:13",
+ "observacion": "2026-12-06 01:32",
  "nucleos": [
   {
-   "lat": -32.9777,
-   "lon": -65.0848,
+   "lat": -33.3842,
+   "lon": -63.9015,
+   "dbz": 52,
+   "max_dbz": 56,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -33.0308,
+   "lon": -64.7621,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -33.3666,
+   "lon": -64.2027,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 14.1
+   "max_dbz": 50,
+   "tope_km": 12.9
   },
   {
-   "lat": -33.3931,
-   "lon": -63.9983,
+   "lat": -33.4195,
+   "lon": -64.1274,
    "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 13.5
+   "max_dbz": 49,
+   "tope_km": 12.9
   },
   {
-   "lat": -32.9068,
-   "lon": -65.3,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 13.5
+   "lat": -33.2342,
+   "lon": -64.321,
+   "dbz": 46,
+   "max_dbz": 46,
+   "tope_km": 9.4
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Tilisarao": {
-   "km": 29.9,
-   "max_dbz": 53,
-   "tope_km": 14.1,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "El Tala": {
-   "km": 8.2,
-   "max_dbz": 53,
-   "tope_km": 14.1,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "Santa Catalina": {
+   "km": 35.7,
+   "max_dbz": 55,
+   "tope_km": 13.5,
+   "cuenca_de": "Arroyo Santa Catalina",
+   "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 14
 }
