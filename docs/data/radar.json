@@ -1,33 +1,61 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 15:45",
+ "consultado": "2026-12-06 16:00",
  "radar": "RMA1",
- "observacion": "2026-12-06 15:20",
+ "observacion": "2026-12-06 15:47",
  "nucleos": [
   {
-   "lat": -31.7468,
-   "lon": -64.9235,
-   "dbz": 52,
-   "max_dbz": 61,
-   "tope_km": 11.7
+   "lat": -31.7379,
+   "lon": -64.8804,
+   "dbz": 49,
+   "max_dbz": 55,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -31.657,
+   "lon": -64.7621,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 12.9
   }
  ],
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 28.4,
-   "max_dbz": 61,
-   "tope_km": 11.7,
+   "km": 32.1,
+   "max_dbz": 55,
+   "tope_km": 11.1,
    "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
+  "Anisacate": {
+   "km": 33.3,
+   "max_dbz": 52,
+   "tope_km": 12.9,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
   "Mina Clavero": {
-   "km": 5.6,
-   "max_dbz": 61,
-   "tope_km": 11.7,
+   "km": 8.8,
+   "max_dbz": 55,
+   "tope_km": 11.1,
    "cuenca_de": "Mina Clavero",
    "nivel": "muy intensa"
+  },
+  "La Serranita": {
+   "km": 30.0,
+   "max_dbz": 52,
+   "tope_km": 12.9,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "La Paisanita": {
+   "km": 27.3,
+   "max_dbz": 52,
+   "tope_km": 12.9,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
   }
  },
- "minutos": 26
+ "minutos": 14
 }
