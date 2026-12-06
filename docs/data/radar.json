@@ -1,18 +1,32 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 15:15",
- "radar": "RMA16",
- "observacion": "2026-12-06 14:45",
+ "consultado": "2026-12-06 15:30",
+ "radar": "RMA1",
+ "observacion": "2026-12-06 15:11",
  "nucleos": [
   {
-   "lat": -33.2219,
-   "lon": -65.0553,
+   "lat": -31.7558,
+   "lon": -64.9665,
    "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 7.6
+   "max_dbz": 59,
+   "tope_km": 12.9
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 30
+ "localidades": {
+  "Villa Dolores": {
+   "km": 24.8,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "cuenca_de": "Arroyo De Las Tapias",
+   "nivel": "muy intensa"
+  },
+  "Mina Clavero": {
+   "km": 4.7,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 20
 }
