@@ -1,39 +1,123 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 09:00",
+ "consultado": "2026-12-06 09:15",
  "radar": "RMA17",
- "observacion": "2026-12-06 08:41",
+ "observacion": "2026-12-06 08:58",
  "nucleos": [
   {
-   "lat": -32.8007,
-   "lon": -63.8575,
-   "dbz": 56,
-   "max_dbz": 69,
+   "lat": -32.7916,
+   "lon": -64.9018,
+   "dbz": 53,
+   "max_dbz": 62,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -32.3379,
+   "lon": -64.9018,
+   "dbz": 53,
+   "max_dbz": 60,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -32.7101,
+   "lon": -64.8248,
+   "dbz": 53,
+   "max_dbz": 57,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -32.6104,
+   "lon": -64.8138,
+   "dbz": 53,
+   "max_dbz": 62,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -32.2013,
+   "lon": -64.9787,
+   "dbz": 52,
+   "max_dbz": 64,
    "tope_km": 17.0
   },
   {
-   "lat": -32.7554,
-   "lon": -63.7915,
-   "dbz": 55,
-   "max_dbz": 55,
-   "tope_km": 12.9
+   "lat": -31.7629,
+   "lon": -64.7808,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 14.1
   },
   {
    "lat": -32.6467,
-   "lon": -63.9234,
-   "dbz": 51,
-   "max_dbz": 65,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -32.9273,
-   "lon": -64.1213,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 13.5
+   "lon": -64.8908,
+   "dbz": 47,
+   "max_dbz": 49,
+   "tope_km": 17.0
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 19
+ "localidades": {
+  "Alpa Corral": {
+   "km": 10.5,
+   "max_dbz": 62,
+   "tope_km": 14.1,
+   "cuenca_de": "Rio Barrancas",
+   "nivel": "muy intensa"
+  },
+  "Potrero de Garay": {
+   "km": 21.1,
+   "max_dbz": 57,
+   "tope_km": 14.1,
+   "cuenca_de": "Rio San Pedro",
+   "nivel": "muy intensa"
+  },
+  "Paso del Río Seco": {
+   "km": 33.0,
+   "max_dbz": 62,
+   "tope_km": 14.1,
+   "cuenca_de": "Río de las Barrancas",
+   "nivel": "muy intensa"
+  },
+  "Luyaba": {
+   "km": 7.4,
+   "max_dbz": 64,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo Corralito",
+   "nivel": "muy intensa"
+  },
+  "Santa Rita": {
+   "km": 39.0,
+   "max_dbz": 62,
+   "tope_km": 13.5,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "muy intensa"
+  },
+  "La Boca del Río": {
+   "km": 35.9,
+   "max_dbz": 57,
+   "tope_km": 14.1,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "muy intensa"
+  },
+  "Villa la Merced": {
+   "km": 26.8,
+   "max_dbz": 57,
+   "tope_km": 14.1,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "muy intensa"
+  },
+  "Unión de los Rios": {
+   "km": 12.1,
+   "max_dbz": 49,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo El Talita",
+   "nivel": "intensa"
+  },
+  "Loma Bola": {
+   "km": 4.8,
+   "max_dbz": 64,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 17
 }
