@@ -1,25 +1,32 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 03:30",
+ "consultado": "2026-12-06 03:45",
  "radar": "RMA1",
- "observacion": "2026-12-06 03:12",
+ "observacion": "2026-12-06 03:31",
  "nucleos": [
   {
    "lat": -32.4357,
-   "lon": -64.3425,
-   "dbz": 48,
-   "max_dbz": 51,
+   "lon": -64.0951,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -32.6316,
+   "lon": -64.3533,
+   "dbz": 49,
+   "max_dbz": 49,
    "tope_km": 11.7
+  },
+  {
+   "lat": -32.8181,
+   "lon": -64.4071,
+   "dbz": 48,
+   "max_dbz": 49,
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
- "localidades": {
-  "Berrotaran": {
-   "km": 3.9,
-   "max_dbz": 51,
-   "tope_km": 11.7,
-   "nivel": "intensa"
-  }
- },
- "minutos": 18
+ "localidades": {},
+ "minutos": 15
 }
