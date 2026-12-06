@@ -1,73 +1,61 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 16:45",
+ "consultado": "2026-12-06 17:00",
  "radar": "RMA1",
- "observacion": "2026-12-06 16:32",
+ "observacion": "2026-12-06 16:50",
  "nucleos": [
   {
-   "lat": -31.423,
-   "lon": -64.7406,
+   "lat": -31.3779,
+   "lon": -64.676,
    "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 11.1
+   "max_dbz": 60,
+   "tope_km": 9.4
   },
   {
-   "lat": -31.7109,
-   "lon": -64.8912,
-   "dbz": 52,
-   "max_dbz": 56,
-   "tope_km": 12.9
+   "lat": -31.675,
+   "lon": -64.7944,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 17.0
   }
  ],
- "cuencas": {
-  "SanAntonio_CPaz": {
-   "nucleos": 1,
-   "max_dbz": 58
-  }
- },
+ "cuencas": {},
  "localidades": {
-  "Villa Carlos Paz": {
-   "km": 23.4,
-   "max_dbz": 58,
-   "tope_km": 11.1,
-   "cuenca_de": "Rio San Antonio",
+  "Cabalango": {
+   "km": 10.3,
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "cuenca_de": "Río Los Chorrillos",
    "nivel": "muy intensa"
   },
-  "Cuesta Blanca": {
-   "km": 15.7,
-   "max_dbz": 58,
-   "tope_km": 11.1,
-   "cuenca_de": "Rio San Antonio",
+  "Anisacate": {
+   "km": 36.0,
+   "max_dbz": 51,
+   "tope_km": 17.0,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "La Serranita": {
+   "km": 32.5,
+   "max_dbz": 51,
+   "tope_km": 17.0,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "Estancia Vieja": {
+   "km": 13.5,
+   "max_dbz": 60,
+   "tope_km": 9.4,
+   "cuenca_de": "Rio Los Chorrillos",
    "nivel": "muy intensa"
   },
-  "Villa Dolores": {
-   "km": 33.3,
-   "max_dbz": 56,
-   "tope_km": 12.9,
-   "cuenca_de": "Arroyo De Las Tapias",
-   "nivel": "muy intensa"
-  },
-  "Mayu Sumaj": {
-   "km": 18.8,
-   "max_dbz": 58,
-   "tope_km": 11.1,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
-  },
-  "Mina Clavero": {
-   "km": 7.4,
-   "max_dbz": 56,
-   "tope_km": 12.9,
-   "cuenca_de": "Mina Clavero",
-   "nivel": "muy intensa"
-  },
-  "Tala Huasi": {
-   "km": 17.1,
-   "max_dbz": 58,
-   "tope_km": 11.1,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
+  "La Paisanita": {
+   "km": 29.9,
+   "max_dbz": 51,
+   "tope_km": 17.0,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
   }
  },
- "minutos": 14
+ "minutos": 11
 }
