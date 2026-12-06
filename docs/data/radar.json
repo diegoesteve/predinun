@@ -1,33 +1,73 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 16:30",
+ "consultado": "2026-12-06 16:45",
  "radar": "RMA1",
- "observacion": "2026-12-06 16:14",
+ "observacion": "2026-12-06 16:32",
  "nucleos": [
   {
-   "lat": -31.7199,
-   "lon": -64.945,
+   "lat": -31.423,
+   "lon": -64.7406,
    "dbz": 52,
-   "max_dbz": 63,
-   "tope_km": 14.7
+   "max_dbz": 58,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -31.7109,
+   "lon": -64.8912,
+   "dbz": 52,
+   "max_dbz": 56,
+   "tope_km": 12.9
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "SanAntonio_CPaz": {
+   "nucleos": 1,
+   "max_dbz": 58
+  }
+ },
  "localidades": {
+  "Villa Carlos Paz": {
+   "km": 23.4,
+   "max_dbz": 58,
+   "tope_km": 11.1,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
+  "Cuesta Blanca": {
+   "km": 15.7,
+   "max_dbz": 58,
+   "tope_km": 11.1,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
   "Villa Dolores": {
-   "km": 29.2,
-   "max_dbz": 63,
-   "tope_km": 14.7,
+   "km": 33.3,
+   "max_dbz": 56,
+   "tope_km": 12.9,
    "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
+  "Mayu Sumaj": {
+   "km": 18.8,
+   "max_dbz": 58,
+   "tope_km": 11.1,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
   "Mina Clavero": {
-   "km": 2.3,
-   "max_dbz": 63,
-   "tope_km": 14.7,
+   "km": 7.4,
+   "max_dbz": 56,
+   "tope_km": 12.9,
    "cuenca_de": "Mina Clavero",
+   "nivel": "muy intensa"
+  },
+  "Tala Huasi": {
+   "km": 17.1,
+   "max_dbz": 58,
+   "tope_km": 11.1,
+   "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 14
 }
