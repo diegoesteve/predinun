@@ -1,54 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-06 01:00",
+ "consultado": "2026-12-06 01:15",
  "radar": "RMA1",
- "observacion": "2026-12-06 00:46",
+ "observacion": "2026-12-06 00:55",
  "nucleos": [
   {
-   "lat": -33.4019,
-   "lon": -64.1704,
+   "lat": -33.3754,
+   "lon": -64.1274,
+   "dbz": 52,
+   "max_dbz": 62,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -33.2077,
+   "lon": -64.8374,
    "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 13.5
+   "max_dbz": 55,
+   "tope_km": 11.7
   },
   {
-   "lat": -33.4548,
-   "lon": -64.2457,
+   "lat": -32.9423,
+   "lon": -65.257,
    "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -32.9866,
-   "lon": -65.3108,
-   "dbz": 48,
-   "max_dbz": 49,
-   "tope_km": 14.1
+   "max_dbz": 52,
+   "tope_km": 11.1
   },
   {
    "lat": -33.022,
-   "lon": -65.2462,
+   "lon": -65.1924,
    "dbz": 48,
-   "max_dbz": 49,
+   "max_dbz": 50,
    "tope_km": 14.1
-  },
-  {
-   "lat": -32.96,
-   "lon": -65.5044,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 12.3
   }
  ],
  "cuencas": {},
  "localidades": {
   "Tilisarao": {
-   "km": 25.9,
-   "max_dbz": 49,
-   "tope_km": 14.1,
+   "km": 20.6,
+   "max_dbz": 52,
+   "tope_km": 11.1,
    "cuenca_de": "sin nombre",
    "nivel": "intensa"
   }
  },
- "minutos": 15
+ "minutos": 20
 }
