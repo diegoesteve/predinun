@@ -1,135 +1,148 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 16:00",
+ "consultado": "2026-12-07 16:34",
  "radar": "RMA1",
- "observacion": "2026-12-07 15:45",
+ "observacion": "2026-12-07 16:21",
  "nucleos": [
   {
-   "lat": -32.5604,
-   "lon": -63.9983,
+   "lat": -32.7826,
+   "lon": -63.7078,
    "dbz": 53,
+   "max_dbz": 65,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.5426,
+   "lon": -63.8799,
+   "dbz": 52,
    "max_dbz": 61,
-   "tope_km": 17.0
+   "tope_km": 11.1
   },
   {
-   "lat": -32.2394,
-   "lon": -64.8804,
+   "lat": -31.7109,
+   "lon": -65.1171,
    "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -31.9083,
-   "lon": -65.0848,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -32.8181,
-   "lon": -63.8154,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -32.3555,
-   "lon": -64.5792,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -31.7019,
-   "lon": -64.9342,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -33.2519,
-   "lon": -63.9875,
-   "dbz": 49,
-   "max_dbz": 49,
+   "max_dbz": 57,
    "tope_km": 14.7
   },
   {
-   "lat": -32.5159,
-   "lon": -64.2242,
-   "dbz": 48,
-   "max_dbz": 51,
+   "lat": -32.3733,
+   "lon": -64.4501,
+   "dbz": 51,
+   "max_dbz": 60,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -31.7019,
+   "lon": -65.257,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.648,
+   "lon": -65.0203,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -32.2483,
+   "lon": -64.7836,
+   "dbz": 49,
+   "max_dbz": 49,
    "tope_km": 11.7
   },
   {
-   "lat": -32.4357,
-   "lon": -64.5792,
+   "lat": -32.0785,
+   "lon": -64.4501,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -31.9263,
+   "lon": -65.2785,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -32.4268,
+   "lon": -64.6007,
    "dbz": 48,
    "max_dbz": 50,
-   "tope_km": 12.3
+   "tope_km": 12.9
   },
   {
-   "lat": -31.684,
-   "lon": -65.0311,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 11.7
+   "lat": -32.7471,
+   "lon": -64.3425,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
   "La Cruz": {
-   "km": 13.2,
+   "km": 13.9,
    "max_dbz": 50,
-   "tope_km": 12.3,
+   "tope_km": 12.9,
    "cuenca_de": "Río de la Cruz",
    "nivel": "intensa"
   },
   "Villa Dolores": {
-   "km": 5.5,
-   "max_dbz": 55,
-   "tope_km": 17.0,
+   "km": 32.7,
+   "max_dbz": 53,
+   "tope_km": 13.5,
    "cuenca_de": "Arroyo De Las Tapias",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
   "San Lorenzo": {
-   "km": 2.5,
-   "max_dbz": 47,
-   "tope_km": 11.7,
+   "km": 1.9,
+   "max_dbz": 53,
+   "tope_km": 13.5,
    "nivel": "intensa"
   },
   "Mina Clavero": {
-   "km": 3.6,
-   "max_dbz": 54,
-   "tope_km": 12.3,
-   "cuenca_de": "Mina Clavero",
+   "km": 9.7,
+   "max_dbz": 53,
+   "tope_km": 13.5,
+   "cuenca_de": "Panaholma",
    "nivel": "intensa"
   },
   "Paso Cabral": {
-   "km": 7.8,
+   "km": 9.5,
    "max_dbz": 50,
-   "tope_km": 12.3,
+   "tope_km": 12.9,
    "cuenca_de": "Río de la Cruz",
    "nivel": "intensa"
   },
-  "Villa la Rivera": {
-   "km": 9.9,
-   "max_dbz": 56,
-   "tope_km": 11.7,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "muy intensa"
-  },
-  "Quebrada de los Pozos": {
-   "km": 4.6,
-   "max_dbz": 55,
+  "Las Bajadas": {
+   "km": 9.1,
+   "max_dbz": 53,
    "tope_km": 17.0,
-   "nivel": "muy intensa"
+   "cuenca_de": "Arroyo Soconcho",
+   "nivel": "intensa"
   },
-  "Villa Cura Brochero": {
-   "km": 3.1,
-   "max_dbz": 47,
-   "tope_km": 11.7,
+  "Villa Benegas": {
+   "km": 2.6,
+   "max_dbz": 53,
+   "tope_km": 13.5,
+   "nivel": "intensa"
+  },
+  "Alcira Gigena": {
+   "km": 2.1,
+   "max_dbz": 51,
+   "tope_km": 17.0,
+   "nivel": "intensa"
+  },
+  "Los Callejones": {
+   "km": 4.8,
+   "max_dbz": 52,
+   "tope_km": 12.9,
    "nivel": "intensa"
   }
  },
- "minutos": 15
+ "minutos": 12
 }
