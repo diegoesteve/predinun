@@ -1,73 +1,95 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 08:30",
+ "consultado": "2026-12-07 08:45",
  "radar": "RMA17",
- "observacion": "2026-12-07 08:14",
+ "observacion": "2026-12-07 08:30",
  "nucleos": [
   {
-   "lat": -32.6376,
-   "lon": -64.9457,
-   "dbz": 51,
+   "lat": -32.0828,
+   "lon": -64.9677,
+   "dbz": 54,
    "max_dbz": 57,
-   "tope_km": 15.2
+   "tope_km": 17.0
   },
   {
-   "lat": -32.3561,
+   "lat": -32.4742,
+   "lon": -64.8688,
+   "dbz": 52,
+   "max_dbz": 52,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.9458,
    "lon": -64.9567,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 17.0
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 13.5
   },
   {
    "lat": -32.2013,
    "lon": -64.9787,
-   "dbz": 48,
-   "max_dbz": 53,
+   "dbz": 50,
+   "max_dbz": 54,
    "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa de Merlo": {
-   "km": 3.7,
-   "max_dbz": 53,
-   "tope_km": 17.0,
+  "Villa Dolores": {
+   "km": 17.8,
+   "max_dbz": 56,
+   "tope_km": 13.5,
+   "cuenca_de": "Canal De Riego",
+   "nivel": "muy intensa"
+  },
+  "Cañada del Sauce": {
+   "km": 23.7,
+   "max_dbz": 52,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Quillinzo",
    "nivel": "intensa"
   },
-  "Villa Larca": {
-   "km": 4.0,
-   "max_dbz": 57,
-   "tope_km": 15.2,
-   "cuenca_de": "sin nombre",
+  "Villa la Rivera": {
+   "km": 38.8,
+   "max_dbz": 52,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "intensa"
+  },
+  "Las Tapias": {
+   "km": 13.2,
+   "max_dbz": 56,
+   "tope_km": 13.5,
+   "cuenca_de": "Rio De Los Sauces",
    "nivel": "muy intensa"
   },
   "Luyaba": {
    "km": 7.4,
-   "max_dbz": 53,
+   "max_dbz": 54,
    "tope_km": 17.0,
    "cuenca_de": "Arroyo Corralito",
    "nivel": "intensa"
   },
-  "Cerro de Oro": {
-   "km": 3.5,
-   "max_dbz": 53,
-   "tope_km": 17.0,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "Villa de las Rosas": {
+   "km": 3.9,
+   "max_dbz": 56,
+   "tope_km": 13.5,
+   "cuenca_de": "Arroyo Las Chacras",
+   "nivel": "muy intensa"
   },
-  "Santa Rosa del Conlara": {
-   "km": 20.3,
-   "max_dbz": 53,
+  "Los Romeros": {
+   "km": 24.6,
+   "max_dbz": 57,
    "tope_km": 17.0,
    "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Loma Bola": {
    "km": 4.8,
-   "max_dbz": 53,
+   "max_dbz": 54,
    "tope_km": 17.0,
    "nivel": "intensa"
   }
  },
- "minutos": 17
+ "minutos": 15
 }
