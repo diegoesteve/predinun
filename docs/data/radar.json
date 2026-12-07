@@ -1,94 +1,155 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 18:00",
+ "consultado": "2026-12-07 18:15",
  "radar": "RMA1",
- "observacion": "2026-12-07 17:42",
+ "observacion": "2026-12-07 18:00",
  "nucleos": [
   {
-   "lat": -30.7175,
-   "lon": -65.1924,
+   "lat": -30.6721,
+   "lon": -65.0203,
    "dbz": 54,
-   "max_dbz": 63,
+   "max_dbz": 68,
    "tope_km": 17.0
   },
   {
-   "lat": -31.8276,
-   "lon": -65.5905,
+   "lat": -31.5671,
+   "lon": -64.7406,
    "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 14.7
+   "max_dbz": 60,
+   "tope_km": 13.5
   },
   {
-   "lat": -32.1769,
-   "lon": -64.1812,
-   "dbz": 49,
-   "max_dbz": 56,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -32.3198,
+   "lat": -32.1501,
    "lon": -64.009,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.8545,
+   "lon": -64.4394,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -31.8097,
+   "lon": -64.676,
    "dbz": 49,
    "max_dbz": 53,
    "tope_km": 17.0
   },
   {
-   "lat": -32.2841,
-   "lon": -64.0736,
+   "lat": -32.293,
+   "lon": -63.9015,
    "dbz": 49,
-   "max_dbz": 49,
+   "max_dbz": 54,
    "tope_km": 12.9
   },
   {
-   "lat": -31.8814,
-   "lon": -65.4183,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.8994,
-   "lon": -64.5254,
+   "lat": -31.8097,
+   "lon": -65.4291,
    "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 12.3
+   "max_dbz": 52,
+   "tope_km": 13.5
   },
   {
-   "lat": -32.4981,
-   "lon": -64.0198,
-   "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 13.5
+   "lat": -32.4,
+   "lon": -63.8261,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.9621,
+   "lon": -64.5469,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 12.3
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "SanAntonio_CPaz": {
+   "nucleos": 1,
+   "max_dbz": 60
+  }
+ },
  "localidades": {
-  "Los Reartes": {
-   "km": 4.8,
-   "max_dbz": 50,
+  "Villa Carlos Paz": {
+   "km": 29.3,
+   "max_dbz": 60,
+   "tope_km": 13.5,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
+  "Cuesta Blanca": {
+   "km": 17.4,
+   "max_dbz": 60,
+   "tope_km": 13.5,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
+  "Santa Rosa de Calamuchita": {
+   "km": 8.9,
+   "max_dbz": 51,
    "tope_km": 12.3,
+   "cuenca_de": "Arroyo El Sauce",
+   "nivel": "intensa"
+  },
+  "Villa General Belgrano": {
+   "km": 2.0,
+   "max_dbz": 51,
+   "tope_km": 12.3,
+   "nivel": "intensa"
+  },
+  "Potrero de Garay": {
+   "km": 10.1,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio San Pedro",
+   "nivel": "intensa"
+  },
+  "El Corcovado el Torreon": {
+   "km": 22.0,
+   "max_dbz": 51,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "intensa"
+  },
+  "Mayu Sumaj": {
+   "km": 21.8,
+   "max_dbz": 60,
+   "tope_km": 13.5,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
+  "Tala Huasi": {
+   "km": 19.2,
+   "max_dbz": 60,
+   "tope_km": 13.5,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
+  "El Corcovado": {
+   "km": 19.2,
+   "max_dbz": 51,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio Santa Rosa",
    "nivel": "intensa"
   },
   "La Boca del Río": {
-   "km": 12.2,
-   "max_dbz": 50,
+   "km": 1.6,
+   "max_dbz": 54,
    "tope_km": 12.3,
-   "cuenca_de": "Río de los Molinos",
    "nivel": "intensa"
   },
   "Villa la Merced": {
-   "km": 9.6,
-   "max_dbz": 50,
-   "tope_km": 12.3,
+   "km": 16.3,
+   "max_dbz": 53,
+   "tope_km": 17.0,
    "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
-  },
-  "Villa Ciudad Parque los Reartes": {
-   "km": 2.4,
-   "max_dbz": 50,
-   "tope_km": 12.3,
    "nivel": "intensa"
   }
  },
- "minutos": 18
+ "minutos": 15
 }
