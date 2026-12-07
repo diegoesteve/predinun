@@ -1,88 +1,142 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 17:00",
+ "consultado": "2026-12-07 17:15",
  "radar": "RMA1",
- "observacion": "2026-12-07 16:48",
+ "observacion": "2026-12-07 16:57",
  "nucleos": [
   {
-   "lat": -30.7266,
-   "lon": -65.5259,
-   "dbz": 53,
-   "max_dbz": 62,
+   "lat": -30.7448,
+   "lon": -65.5152,
+   "dbz": 52,
+   "max_dbz": 61,
    "tope_km": 17.0
   },
   {
-   "lat": -31.684,
-   "lon": -65.3323,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 16.4
-  },
-  {
-   "lat": -32.3733,
-   "lon": -64.3963,
+   "lat": -31.7468,
+   "lon": -65.2785,
    "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 14.1
+   "max_dbz": 50,
+   "tope_km": 17.0
   },
   {
-   "lat": -32.4268,
+   "lat": -32.6138,
+   "lon": -64.0951,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 15.8
+  },
+  {
+   "lat": -32.3287,
+   "lon": -64.2887,
+   "dbz": 50,
+   "max_dbz": 59,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.4535,
    "lon": -64.1919,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 14.1
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 17.0
   },
   {
-   "lat": -31.7917,
-   "lon": -65.4614,
+   "lat": -32.1769,
+   "lon": -64.3318,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -32.4981,
+   "lon": -64.3856,
    "dbz": 48,
-   "max_dbz": 54,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -32.4892,
-   "lon": -64.4178,
-   "dbz": 47,
-   "max_dbz": 48,
+   "max_dbz": 50,
    "tope_km": 12.9
   },
   {
    "lat": -31.675,
-   "lon": -65.1386,
-   "dbz": 47,
-   "max_dbz": 47,
+   "lon": -65.4399,
+   "dbz": 48,
+   "max_dbz": 54,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -31.7468,
+   "lon": -65.0418,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -31.7199,
+   "lon": -65.1171,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -30.6358,
+   "lon": -65.4291,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -32.5248,
+   "lon": -64.2027,
+   "dbz": 48,
+   "max_dbz": 48,
    "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa Dolores": {
-   "km": 27.7,
-   "max_dbz": 47,
+  "Almafuerte": {
+   "km": 14.3,
+   "max_dbz": 59,
    "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Villa Dolores": {
+   "km": 21.8,
+   "max_dbz": 50,
+   "tope_km": 13.5,
    "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "intensa"
   },
-  "San Lorenzo": {
-   "km": 10.1,
-   "max_dbz": 47,
-   "tope_km": 17.0,
-   "cuenca_de": "Río Panaholma",
+  "Serrezuela": {
+   "km": 4.0,
+   "max_dbz": 50,
+   "tope_km": 14.7,
    "nivel": "intensa"
   },
   "Mina Clavero": {
-   "km": 12.6,
-   "max_dbz": 47,
-   "tope_km": 17.0,
+   "km": 2.0,
+   "max_dbz": 50,
+   "tope_km": 13.5,
    "cuenca_de": "Panaholma",
    "nivel": "intensa"
   },
   "La Cortadera": {
-   "km": 4.5,
-   "max_dbz": 56,
-   "tope_km": 16.4,
+   "km": 10.0,
+   "max_dbz": 50,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Los Condores": {
+   "km": 1.1,
+   "max_dbz": 59,
+   "tope_km": 17.0,
    "nivel": "muy intensa"
+  },
+  "Villa Cura Brochero": {
+   "km": 4.5,
+   "max_dbz": 50,
+   "tope_km": 13.5,
+   "nivel": "intensa"
   }
  },
- "minutos": 12
+ "minutos": 18
 }
