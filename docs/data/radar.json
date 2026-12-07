@@ -1,54 +1,40 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 19:00",
+ "consultado": "2026-12-07 19:15",
  "radar": "RMA1",
- "observacion": "2026-12-07 18:45",
+ "observacion": "2026-12-07 19:03",
  "nucleos": [
   {
-   "lat": -30.5176,
-   "lon": -64.7191,
-   "dbz": 53,
-   "max_dbz": 65,
+   "lat": -30.4994,
+   "lon": -64.5469,
+   "dbz": 54,
+   "max_dbz": 68,
    "tope_km": 17.0
   },
   {
-   "lat": -31.8725,
-   "lon": -64.1274,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -31.2336,
-   "lon": -65.257,
+   "lat": -31.3058,
+   "lon": -65.1386,
    "dbz": 51,
-   "max_dbz": 59,
+   "max_dbz": 57,
    "tope_km": 14.1
   },
   {
-   "lat": -32.0069,
-   "lon": -63.966,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.8007,
-   "lon": -64.3533,
-   "dbz": 49,
+   "lat": -31.9442,
+   "lon": -63.7939,
+   "dbz": 50,
    "max_dbz": 55,
-   "tope_km": 13.5
+   "tope_km": 11.7
   },
   {
-   "lat": -31.648,
-   "lon": -64.4931,
+   "lat": -31.9263,
+   "lon": -64.0843,
    "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 13.5
+   "max_dbz": 53,
+   "tope_km": 14.1
   },
   {
-   "lat": -31.7199,
-   "lon": -64.4071,
+   "lat": -31.7019,
+   "lon": -64.4501,
    "dbz": 48,
    "max_dbz": 52,
    "tope_km": 13.5
@@ -56,17 +42,24 @@
  ],
  "cuencas": {},
  "localidades": {
-  "Alta Gracia": {
-   "km": 8.7,
-   "max_dbz": 52,
-   "tope_km": 13.5,
-   "cuenca_de": "Arroyo Alta Gracia (Chicamtoltina)",
-   "nivel": "intensa"
+  "San Carlos Minas": {
+   "km": 12.7,
+   "max_dbz": 57,
+   "tope_km": 14.1,
+   "cuenca_de": "Jaime",
+   "nivel": "muy intensa"
+  },
+  "Salsacate": {
+   "km": 5.0,
+   "max_dbz": 57,
+   "tope_km": 14.1,
+   "nivel": "muy intensa"
   },
   "Anisacate": {
-   "km": 1.0,
+   "km": 3.7,
    "max_dbz": 52,
    "tope_km": 13.5,
+   "cuenca_de": "Río Anizacate",
    "nivel": "intensa"
   },
   "Villa los Aromos": {
@@ -76,42 +69,17 @@
    "nivel": "intensa"
   },
   "La Serranita": {
-   "km": 5.0,
+   "km": 3.3,
    "max_dbz": 52,
    "tope_km": 13.5,
    "nivel": "intensa"
   },
-  "Las Palmas": {
-   "km": 20.8,
-   "max_dbz": 65,
-   "tope_km": 17.0,
-   "cuenca_de": "sin nombre",
-   "nivel": "muy intensa"
-  },
-  "Pozo del Tala": {
-   "km": 0.9,
-   "max_dbz": 52,
-   "tope_km": 13.5,
-   "nivel": "intensa"
-  },
-  "Villa San Isidro": {
-   "km": 3.6,
-   "max_dbz": 55,
-   "tope_km": 13.5,
-   "nivel": "muy intensa"
-  },
-  "La Argentina": {
-   "km": 4.2,
-   "max_dbz": 59,
-   "tope_km": 14.1,
-   "nivel": "muy intensa"
-  },
-  "Costa Azul": {
-   "km": 1.5,
+  "La Paisanita": {
+   "km": 3.9,
    "max_dbz": 52,
    "tope_km": 13.5,
    "nivel": "intensa"
   }
  },
- "minutos": 15
+ "minutos": 12
 }
