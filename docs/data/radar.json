@@ -1,33 +1,46 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 02:45",
+ "consultado": "2026-12-07 03:00",
  "radar": "RMA17",
- "observacion": "2026-12-07 02:24",
+ "observacion": "2026-12-07 02:40",
  "nucleos": [
   {
-   "lat": -32.1284,
+   "lat": -32.0006,
    "lon": -64.9897,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 17.0
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 14.1
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Travesía": {
-   "km": 5.1,
-   "max_dbz": 54,
-   "tope_km": 17.0,
-   "cuenca_de": "Arroyo de la Cal",
+  "Villa Dolores": {
+   "km": 22.1,
+   "max_dbz": 53,
+   "tope_km": 14.1,
+   "cuenca_de": "Rio De Los Sauces",
    "nivel": "intensa"
   },
-  "Los Romeros": {
-   "km": 21.8,
-   "max_dbz": 54,
-   "tope_km": 17.0,
-   "cuenca_de": "sin nombre",
+  "Chuchiras": {
+   "km": 9.0,
+   "max_dbz": 53,
+   "tope_km": 14.1,
+   "cuenca_de": "Arroyo Chuchiras",
+   "nivel": "intensa"
+  },
+  "San Javier Y Yacanto": {
+   "km": 4.8,
+   "max_dbz": 53,
+   "tope_km": 14.1,
+   "nivel": "intensa"
+  },
+  "San Javier": {
+   "km": 2.1,
+   "max_dbz": 53,
+   "tope_km": 14.1,
+   "cuenca_de": "Arroyo Achiras",
    "nivel": "intensa"
   }
  },
- "minutos": 21
+ "minutos": 20
 }
