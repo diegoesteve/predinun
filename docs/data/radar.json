@@ -1,147 +1,173 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 18:30",
+ "consultado": "2026-12-07 18:45",
  "radar": "RMA1",
- "observacion": "2026-12-07 18:09",
+ "observacion": "2026-12-07 18:27",
  "nucleos": [
   {
-   "lat": -30.6721,
-   "lon": -64.988,
-   "dbz": 56,
-   "max_dbz": 68,
-   "tope_km": 17.0
+   "lat": -30.5994,
+   "lon": -64.8374,
+   "dbz": 55,
+   "max_dbz": 66,
+   "tope_km": 12.3
   },
   {
-   "lat": -31.5131,
-   "lon": -64.7944,
+   "lat": -31.7468,
+   "lon": -64.4286,
    "dbz": 52,
+   "max_dbz": 59,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.5941,
+   "lon": -64.6976,
+   "dbz": 51,
    "max_dbz": 59,
    "tope_km": 14.1
   },
   {
-   "lat": -32.1411,
-   "lon": -63.9337,
+   "lat": -31.7199,
+   "lon": -65.4614,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -31.648,
+   "lon": -64.5685,
    "dbz": 50,
    "max_dbz": 56,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -32.159,
+   "lon": -63.7939,
+   "dbz": 50,
+   "max_dbz": 57,
    "tope_km": 14.1
   },
   {
-   "lat": -31.7199,
-   "lon": -64.3425,
+   "lat": -31.2607,
+   "lon": -65.4399,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.9711,
+   "lon": -63.9875,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.8994,
+   "lon": -64.3318,
    "dbz": 49,
    "max_dbz": 55,
    "tope_km": 12.9
   },
   {
-   "lat": -31.5851,
-   "lon": -64.6868,
+   "lat": -32.2662,
+   "lon": -63.7616,
    "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.2787,
+   "lon": -65.5905,
+   "dbz": 48,
    "max_dbz": 54,
    "tope_km": 13.5
   },
   {
-   "lat": -31.98,
-   "lon": -64.1381,
-   "dbz": 49,
-   "max_dbz": 56,
-   "tope_km": 13.5
+   "lat": -31.5851,
+   "lon": -64.4824,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 12.9
   },
   {
-   "lat": -31.7199,
-   "lon": -65.4506,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.989,
-   "lon": -64.3533,
+   "lat": -31.1975,
+   "lon": -65.5044,
    "dbz": 48,
    "max_dbz": 48,
-   "tope_km": 17.0
+   "tope_km": 13.5
   },
   {
-   "lat": -31.4681,
-   "lon": -65.5474,
+   "lat": -31.1613,
+   "lon": -65.569,
    "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 14.1
+   "max_dbz": 48,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.9442,
+   "lon": -64.0951,
+   "dbz": 47,
+   "max_dbz": 48,
+   "tope_km": 12.3
   }
  ],
- "cuencas": {
-  "SanAntonio_CPaz": {
-   "nucleos": 1,
-   "max_dbz": 59
-  }
- },
+ "cuencas": {},
  "localidades": {
-  "Villa Carlos Paz": {
-   "km": 30.8,
-   "max_dbz": 59,
-   "tope_km": 14.1,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
-  },
-  "Cuesta Blanca": {
-   "km": 19.9,
-   "max_dbz": 59,
-   "tope_km": 14.1,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
-  },
-  "San Agustin": {
-   "km": 2.4,
-   "max_dbz": 48,
-   "tope_km": 17.0,
+  "Alta Gracia": {
+   "km": 10.0,
+   "max_dbz": 52,
+   "tope_km": 12.9,
+   "cuenca_de": "Arroyo Falda del Carmen",
    "nivel": "intensa"
   },
   "Anisacate": {
-   "km": 29.6,
-   "max_dbz": 54,
-   "tope_km": 13.5,
-   "cuenca_de": "Río Anizacate",
-   "nivel": "intensa"
-  },
-  "Mayu Sumaj": {
-   "km": 24.1,
+   "km": 3.1,
    "max_dbz": 59,
-   "tope_km": 14.1,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
-  },
-  "Tala Huasi": {
-   "km": 21.7,
-   "max_dbz": 59,
-   "tope_km": 14.1,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
-  },
-  "La Serranita": {
-   "km": 27.1,
-   "max_dbz": 54,
-   "tope_km": 13.5,
-   "cuenca_de": "Río Anizacate",
-   "nivel": "intensa"
-  },
-  "Dique Chico": {
-   "km": 2.6,
-   "max_dbz": 55,
    "tope_km": 12.9,
    "nivel": "muy intensa"
   },
-  "La Paisanita": {
-   "km": 24.5,
-   "max_dbz": 54,
-   "tope_km": 13.5,
-   "cuenca_de": "Río Anizacate",
+  "Villa los Aromos": {
+   "km": 1.8,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
+  },
+  "La Serranita": {
+   "km": 3.3,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
+  },
+  "Falda del Carmen": {
+   "km": 0.1,
+   "max_dbz": 52,
+   "tope_km": 12.9,
    "nivel": "intensa"
   },
+  "Olivares de San Nicolás": {
+   "km": 1.9,
+   "max_dbz": 66,
+   "tope_km": 12.3,
+   "nivel": "muy intensa"
+  },
+  "La Paisanita": {
+   "km": 24.8,
+   "max_dbz": 59,
+   "tope_km": 14.1,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
+  },
+  "Villa la Rancherita": {
+   "km": 3.1,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
+  },
   "Costa Azul": {
-   "km": 4.9,
-   "max_dbz": 55,
+   "km": 4.0,
+   "max_dbz": 59,
    "tope_km": 12.9,
    "nivel": "muy intensa"
   }
  },
- "minutos": 21
+ "minutos": 18
 }
