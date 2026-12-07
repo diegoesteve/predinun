@@ -1,25 +1,40 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 14:15",
+ "consultado": "2026-12-07 14:30",
  "radar": "RMA1",
- "observacion": "2026-12-07 13:57",
+ "observacion": "2026-12-07 14:15",
  "nucleos": [
   {
-   "lat": -32.5871,
-   "lon": -64.3748,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 13.5
+   "lat": -31.7917,
+   "lon": -65.2893,
+   "dbz": 52,
+   "max_dbz": 62,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -32.8359,
+   "lon": -64.1166,
+   "dbz": 49,
+   "max_dbz": 57,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.7915,
+   "lon": -64.0628,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 11.1
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Elena": {
-   "km": 2.3,
-   "max_dbz": 55,
-   "tope_km": 13.5,
+  "La Cortadera": {
+   "km": 13.0,
+   "max_dbz": 62,
+   "tope_km": 14.7,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 15
 }
