@@ -1,74 +1,107 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 17:30",
+ "consultado": "2026-12-07 17:45",
  "radar": "RMA1",
- "observacion": "2026-12-07 17:15",
+ "observacion": "2026-12-07 17:33",
  "nucleos": [
   {
-   "lat": -30.6721,
-   "lon": -65.3323,
-   "dbz": 55,
-   "max_dbz": 64,
+   "lat": -30.7085,
+   "lon": -65.2462,
+   "dbz": 53,
+   "max_dbz": 63,
    "tope_km": 17.0
   },
   {
-   "lat": -31.7828,
-   "lon": -65.3968,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 15.8
+   "lat": -31.8366,
+   "lon": -65.569,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 15.2
   },
   {
-   "lat": -32.1501,
-   "lon": -65.5367,
-   "dbz": 51,
+   "lat": -32.1858,
+   "lon": -64.1489,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -32.5159,
+   "lon": -64.0413,
+   "dbz": 49,
+   "max_dbz": 58,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -31.8456,
+   "lon": -65.4076,
+   "dbz": 49,
+   "max_dbz": 56,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -32.2841,
+   "lon": -63.9983,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -31.684,
+   "lon": -64.9557,
+   "dbz": 48,
    "max_dbz": 54,
    "tope_km": 12.9
   },
   {
-   "lat": -32.3644,
-   "lon": -64.2565,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -32.2126,
-   "lon": -64.3103,
+   "lat": -32.1858,
+   "lon": -64.235,
    "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -32.5604,
-   "lon": -64.0521,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -32.4446,
-   "lon": -64.2134,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -31.7109,
-   "lon": -65.1279,
-   "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 13.5
+   "max_dbz": 53,
+   "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Las Peñas Sud": {
-   "km": 1.7,
-   "max_dbz": 50,
-   "tope_km": 13.5,
+  "Almafuerte": {
+   "km": 1.8,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
+  },
+  "Rio Tercero": {
+   "km": 3.0,
+   "max_dbz": 55,
+   "tope_km": 14.1,
+   "nivel": "muy intensa"
+  },
+  "Villa Dolores": {
+   "km": 31.8,
+   "max_dbz": 54,
+   "tope_km": 12.9,
+   "cuenca_de": "Arroyo De Las Tapias",
+   "nivel": "intensa"
+  },
+  "Mina Clavero": {
+   "km": 3.6,
+   "max_dbz": 54,
+   "tope_km": 12.9,
+   "cuenca_de": "Mina Clavero",
+   "nivel": "intensa"
+  },
+  "Iglesia Vieja": {
+   "km": 4.3,
+   "max_dbz": 63,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
+  },
+  "Tuclame": {
+   "km": 4.6,
+   "max_dbz": 63,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 15
+ "minutos": 12
 }
