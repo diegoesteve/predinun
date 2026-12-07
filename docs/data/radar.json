@@ -1,54 +1,67 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 15:00",
+ "consultado": "2026-12-07 15:15",
  "radar": "RMA1",
- "observacion": "2026-12-07 14:42",
+ "observacion": "2026-12-07 14:51",
  "nucleos": [
   {
-   "lat": -32.8181,
-   "lon": -64.2887,
+   "lat": -32.0427,
+   "lon": -65.4399,
    "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": 17.0
+   "max_dbz": 59,
+   "tope_km": 14.7
   },
   {
-   "lat": -31.8456,
-   "lon": -65.0956,
+   "lat": -31.8635,
+   "lon": -65.0526,
    "dbz": 51,
-   "max_dbz": 61,
+   "max_dbz": 59,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -32.8359,
+   "lon": -64.235,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.0785,
+   "lon": -65.2139,
+   "dbz": 49,
+   "max_dbz": 53,
    "tope_km": 13.5
   },
   {
-   "lat": -32.0517,
-   "lon": -65.3538,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 14.1
+   "lat": -31.7738,
+   "lon": -64.9665,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 13.5
   }
  ],
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 14.9,
-   "max_dbz": 61,
-   "tope_km": 13.5,
-   "cuenca_de": "Rio De Los Sauces",
+   "km": 10.6,
+   "max_dbz": 59,
+   "tope_km": 12.9,
+   "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Sauce Arriba": {
-   "km": 9.9,
-   "max_dbz": 61,
+  "Nono": {
+   "km": 2.8,
+   "max_dbz": 49,
    "tope_km": 13.5,
-   "cuenca_de": "sin nombre",
-   "nivel": "muy intensa"
+   "cuenca_de": "Arroyo de los Sanjuaninos",
+   "nivel": "intensa"
   },
-  "Los Cajones": {
-   "km": 2.5,
-   "max_dbz": 56,
-   "tope_km": 14.1,
-   "cuenca_de": "sin nombre",
-   "nivel": "muy intensa"
+  "Conlara": {
+   "km": 3.5,
+   "max_dbz": 53,
+   "tope_km": 13.5,
+   "nivel": "intensa"
   }
  },
- "minutos": 18
+ "minutos": 24
 }
