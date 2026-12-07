@@ -1,102 +1,127 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 19:30",
+ "consultado": "2026-12-07 19:45",
  "radar": "RMA1",
- "observacion": "2026-12-07 19:12",
+ "observacion": "2026-12-07 19:30",
  "nucleos": [
   {
-   "lat": -30.463,
-   "lon": -64.5254,
-   "dbz": 53,
+   "lat": -30.4084,
+   "lon": -64.1919,
+   "dbz": 54,
    "max_dbz": 66,
    "tope_km": 17.0
   },
   {
-   "lat": -31.7379,
-   "lon": -64.4394,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.1342,
-   "lon": -65.5152,
-   "dbz": 49,
-   "max_dbz": 56,
+   "lat": -30.9714,
+   "lon": -65.343,
+   "dbz": 52,
+   "max_dbz": 63,
    "tope_km": 17.0
   },
   {
-   "lat": -31.2336,
-   "lon": -65.1494,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 12.9
+   "lat": -31.7738,
+   "lon": -64.3641,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 12.3
   },
   {
-   "lat": -31.8994,
-   "lon": -63.9445,
-   "dbz": 49,
-   "max_dbz": 54,
+   "lat": -30.4448,
+   "lon": -64.4286,
+   "dbz": 50,
+   "max_dbz": 55,
    "tope_km": 11.7
   },
   {
-   "lat": -31.7379,
-   "lon": -64.5254,
+   "lat": -31.3599,
+   "lon": -64.902,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -31.2607,
+   "lon": -65.0095,
    "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 12.9
+   "max_dbz": 53,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -31.0709,
+   "lon": -65.5474,
+   "dbz": 47,
+   "max_dbz": 50,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -30.9714,
+   "lon": -65.4721,
+   "dbz": 47,
+   "max_dbz": 50,
+   "tope_km": 14.1
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Anisacate": {
-   "km": 2.8,
+  "Villa de Soto": {
+   "km": 56.7,
    "max_dbz": 55,
-   "tope_km": 12.9,
+   "tope_km": 13.5,
+   "cuenca_de": "Río Soto",
    "nivel": "muy intensa"
   },
-  "Villa los Aromos": {
-   "km": 0.5,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
-  },
-  "La Serranita": {
-   "km": 1.9,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
-  },
-  "La Paisanita": {
-   "km": 4.6,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
-  },
-  "Villa la Rancherita": {
-   "km": 2.7,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
-  },
-  "Piedras Anchas": {
-   "km": 3.3,
-   "max_dbz": 54,
-   "tope_km": 12.9,
+  "San Carlos Minas": {
+   "km": 12.0,
+   "max_dbz": 53,
+   "tope_km": 13.5,
+   "cuenca_de": "Noguinet",
    "nivel": "intensa"
   },
-  "Talaini": {
-   "km": 2.9,
-   "max_dbz": 54,
-   "tope_km": 12.9,
+  "Cruz de Caña": {
+   "km": 31.3,
+   "max_dbz": 55,
+   "tope_km": 13.5,
+   "cuenca_de": "Río San Guillermo",
+   "nivel": "muy intensa"
+  },
+  "Bañado de Soto": {
+   "km": 61.4,
+   "max_dbz": 55,
+   "tope_km": 13.5,
+   "cuenca_de": "San Guillermo De Soto",
+   "nivel": "muy intensa"
+  },
+  "La Playa": {
+   "km": 4.7,
+   "max_dbz": 63,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
+  },
+  "Sauce de los Quevedos": {
+   "km": 1.6,
+   "max_dbz": 53,
+   "tope_km": 13.5,
+   "cuenca_de": "Arroyo Sauce de los Quevedos",
    "nivel": "intensa"
   },
-  "Costa Azul": {
-   "km": 4.5,
+  "San Geronimo": {
+   "km": 3.8,
    "max_dbz": 55,
-   "tope_km": 12.9,
+   "tope_km": 13.5,
+   "nivel": "muy intensa"
+  },
+  "San Pedro de Toyos": {
+   "km": 2.2,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
+  },
+  "Tosno": {
+   "km": 3.0,
+   "max_dbz": 63,
+   "tope_km": 17.0,
    "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 15
 }
