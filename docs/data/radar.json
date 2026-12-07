@@ -1,10 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 00:00",
+ "consultado": "2026-12-07 00:15",
  "radar": "RMA17",
- "observacion": "2026-12-06 23:40",
- "nucleos": [],
+ "observacion": "2026-12-06 23:57",
+ "nucleos": [
+  {
+   "lat": -32.0645,
+   "lon": -64.9457,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 10.6
+  }
+ ],
  "cuencas": {},
- "localidades": {},
- "minutos": 20
+ "localidades": {
+  "Los Romeros": {
+   "km": 27.2,
+   "max_dbz": 50,
+   "tope_km": 10.6,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "La Poblacion": {
+   "km": 4.9,
+   "max_dbz": 50,
+   "tope_km": 10.6,
+   "cuenca_de": "Arroyo Cruz Del Quebracho",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 18
 }
