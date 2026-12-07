@@ -1,148 +1,88 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 16:45",
+ "consultado": "2026-12-07 17:00",
  "radar": "RMA1",
- "observacion": "2026-12-07 16:21",
+ "observacion": "2026-12-07 16:48",
  "nucleos": [
   {
-   "lat": -32.7826,
-   "lon": -63.7078,
+   "lat": -30.7266,
+   "lon": -65.5259,
    "dbz": 53,
-   "max_dbz": 65,
+   "max_dbz": 62,
    "tope_km": 17.0
   },
   {
-   "lat": -32.5426,
-   "lon": -63.8799,
-   "dbz": 52,
-   "max_dbz": 61,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -31.7109,
-   "lon": -65.1171,
+   "lat": -31.684,
+   "lon": -65.3323,
    "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 14.7
+   "max_dbz": 56,
+   "tope_km": 16.4
   },
   {
    "lat": -32.3733,
-   "lon": -64.4501,
-   "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -31.7019,
-   "lon": -65.257,
+   "lon": -64.3963,
    "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.648,
-   "lon": -65.0203,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -32.2483,
-   "lon": -64.7836,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -32.0785,
-   "lon": -64.4501,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -31.9263,
-   "lon": -65.2785,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 12.9
+   "max_dbz": 58,
+   "tope_km": 14.1
   },
   {
    "lat": -32.4268,
-   "lon": -64.6007,
+   "lon": -64.1919,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.7917,
+   "lon": -65.4614,
    "dbz": 48,
-   "max_dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -32.4892,
+   "lon": -64.4178,
+   "dbz": 47,
+   "max_dbz": 48,
    "tope_km": 12.9
   },
   {
-   "lat": -32.7471,
-   "lon": -64.3425,
-   "dbz": 48,
-   "max_dbz": 51,
+   "lat": -31.675,
+   "lon": -65.1386,
+   "dbz": 47,
+   "max_dbz": 47,
    "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Cruz": {
-   "km": 13.9,
-   "max_dbz": 50,
-   "tope_km": 12.9,
-   "cuenca_de": "Río de la Cruz",
-   "nivel": "intensa"
-  },
   "Villa Dolores": {
-   "km": 32.7,
-   "max_dbz": 53,
-   "tope_km": 13.5,
+   "km": 27.7,
+   "max_dbz": 47,
+   "tope_km": 17.0,
    "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "intensa"
   },
   "San Lorenzo": {
-   "km": 1.9,
-   "max_dbz": 53,
-   "tope_km": 13.5,
+   "km": 10.1,
+   "max_dbz": 47,
+   "tope_km": 17.0,
+   "cuenca_de": "Río Panaholma",
    "nivel": "intensa"
   },
   "Mina Clavero": {
-   "km": 9.7,
-   "max_dbz": 53,
-   "tope_km": 13.5,
+   "km": 12.6,
+   "max_dbz": 47,
+   "tope_km": 17.0,
    "cuenca_de": "Panaholma",
    "nivel": "intensa"
   },
-  "Paso Cabral": {
-   "km": 9.5,
-   "max_dbz": 50,
-   "tope_km": 12.9,
-   "cuenca_de": "Río de la Cruz",
-   "nivel": "intensa"
-  },
-  "Las Bajadas": {
-   "km": 9.1,
-   "max_dbz": 53,
-   "tope_km": 17.0,
-   "cuenca_de": "Arroyo Soconcho",
-   "nivel": "intensa"
-  },
-  "Villa Benegas": {
-   "km": 2.6,
-   "max_dbz": 53,
-   "tope_km": 13.5,
-   "nivel": "intensa"
-  },
-  "Alcira Gigena": {
-   "km": 2.1,
-   "max_dbz": 51,
-   "tope_km": 17.0,
-   "nivel": "intensa"
-  },
-  "Los Callejones": {
-   "km": 4.8,
-   "max_dbz": 52,
-   "tope_km": 12.9,
-   "nivel": "intensa"
+  "La Cortadera": {
+   "km": 4.5,
+   "max_dbz": 56,
+   "tope_km": 16.4,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 24
+ "minutos": 12
 }
