@@ -1,173 +1,117 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 18:45",
+ "consultado": "2026-12-07 19:00",
  "radar": "RMA1",
- "observacion": "2026-12-07 18:27",
+ "observacion": "2026-12-07 18:45",
  "nucleos": [
   {
-   "lat": -30.5994,
-   "lon": -64.8374,
-   "dbz": 55,
-   "max_dbz": 66,
+   "lat": -30.5176,
+   "lon": -64.7191,
+   "dbz": 53,
+   "max_dbz": 65,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -31.8725,
+   "lon": -64.1274,
+   "dbz": 52,
+   "max_dbz": 58,
    "tope_km": 12.3
   },
   {
-   "lat": -31.7468,
-   "lon": -64.4286,
-   "dbz": 52,
-   "max_dbz": 59,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.5941,
-   "lon": -64.6976,
+   "lat": -31.2336,
+   "lon": -65.257,
    "dbz": 51,
    "max_dbz": 59,
    "tope_km": 14.1
   },
   {
-   "lat": -31.7199,
-   "lon": -65.4614,
-   "dbz": 51,
-   "max_dbz": 56,
+   "lat": -32.0069,
+   "lon": -63.966,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -31.8007,
+   "lon": -64.3533,
+   "dbz": 49,
+   "max_dbz": 55,
    "tope_km": 13.5
   },
   {
    "lat": -31.648,
-   "lon": -64.5685,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -32.159,
-   "lon": -63.7939,
-   "dbz": 50,
-   "max_dbz": 57,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -31.2607,
-   "lon": -65.4399,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.9711,
-   "lon": -63.9875,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -31.8994,
-   "lon": -64.3318,
-   "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -32.2662,
-   "lon": -63.7616,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -31.2787,
-   "lon": -65.5905,
-   "dbz": 48,
-   "max_dbz": 54,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.5851,
-   "lon": -64.4824,
+   "lon": -64.4931,
    "dbz": 48,
    "max_dbz": 52,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.1975,
-   "lon": -65.5044,
-   "dbz": 48,
-   "max_dbz": 48,
    "tope_km": 13.5
   },
   {
-   "lat": -31.1613,
-   "lon": -65.569,
-   "dbz": 47,
-   "max_dbz": 48,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -31.9442,
-   "lon": -64.0951,
-   "dbz": 47,
-   "max_dbz": 48,
-   "tope_km": 12.3
+   "lat": -31.7199,
+   "lon": -64.4071,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 13.5
   }
  ],
  "cuencas": {},
  "localidades": {
   "Alta Gracia": {
-   "km": 10.0,
+   "km": 8.7,
    "max_dbz": 52,
-   "tope_km": 12.9,
-   "cuenca_de": "Arroyo Falda del Carmen",
+   "tope_km": 13.5,
+   "cuenca_de": "Arroyo Alta Gracia (Chicamtoltina)",
    "nivel": "intensa"
   },
   "Anisacate": {
-   "km": 3.1,
-   "max_dbz": 59,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
-  },
-  "Villa los Aromos": {
-   "km": 1.8,
-   "max_dbz": 59,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
-  },
-  "La Serranita": {
-   "km": 3.3,
-   "max_dbz": 59,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
-  },
-  "Falda del Carmen": {
-   "km": 0.1,
+   "km": 1.0,
    "max_dbz": 52,
-   "tope_km": 12.9,
+   "tope_km": 13.5,
    "nivel": "intensa"
   },
-  "Olivares de San Nicolás": {
-   "km": 1.9,
-   "max_dbz": 66,
-   "tope_km": 12.3,
+  "Villa los Aromos": {
+   "km": 4.1,
+   "max_dbz": 52,
+   "tope_km": 13.5,
+   "nivel": "intensa"
+  },
+  "La Serranita": {
+   "km": 5.0,
+   "max_dbz": 52,
+   "tope_km": 13.5,
+   "nivel": "intensa"
+  },
+  "Las Palmas": {
+   "km": 20.8,
+   "max_dbz": 65,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "La Paisanita": {
-   "km": 24.8,
+  "Pozo del Tala": {
+   "km": 0.9,
+   "max_dbz": 52,
+   "tope_km": 13.5,
+   "nivel": "intensa"
+  },
+  "Villa San Isidro": {
+   "km": 3.6,
+   "max_dbz": 55,
+   "tope_km": 13.5,
+   "nivel": "muy intensa"
+  },
+  "La Argentina": {
+   "km": 4.2,
    "max_dbz": 59,
    "tope_km": 14.1,
-   "cuenca_de": "Río Anizacate",
-   "nivel": "muy intensa"
-  },
-  "Villa la Rancherita": {
-   "km": 3.1,
-   "max_dbz": 59,
-   "tope_km": 12.9,
    "nivel": "muy intensa"
   },
   "Costa Azul": {
-   "km": 4.0,
-   "max_dbz": 59,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
+   "km": 1.5,
+   "max_dbz": 52,
+   "tope_km": 13.5,
+   "nivel": "intensa"
   }
  },
- "minutos": 18
+ "minutos": 15
 }
