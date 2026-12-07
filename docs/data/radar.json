@@ -1,26 +1,73 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 08:15",
+ "consultado": "2026-12-07 08:30",
  "radar": "RMA17",
- "observacion": "2026-12-07 07:57",
+ "observacion": "2026-12-07 08:14",
  "nucleos": [
   {
-   "lat": -32.0828,
-   "lon": -64.9677,
+   "lat": -32.6376,
+   "lon": -64.9457,
    "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 12.9
+   "max_dbz": 57,
+   "tope_km": 15.2
+  },
+  {
+   "lat": -32.3561,
+   "lon": -64.9567,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.2013,
+   "lon": -64.9787,
+   "dbz": 48,
+   "max_dbz": 53,
+   "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Los Romeros": {
-   "km": 24.6,
-   "max_dbz": 55,
-   "tope_km": 12.9,
+  "Villa de Merlo": {
+   "km": 3.7,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "nivel": "intensa"
+  },
+  "Villa Larca": {
+   "km": 4.0,
+   "max_dbz": 57,
+   "tope_km": 15.2,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
+  },
+  "Luyaba": {
+   "km": 7.4,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo Corralito",
+   "nivel": "intensa"
+  },
+  "Cerro de Oro": {
+   "km": 3.5,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Santa Rosa del Conlara": {
+   "km": 20.3,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Loma Bola": {
+   "km": 4.8,
+   "max_dbz": 53,
+   "tope_km": 17.0,
+   "nivel": "intensa"
   }
  },
- "minutos": 18
+ "minutos": 17
 }
