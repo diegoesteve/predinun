@@ -1,33 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-08 07:00",
+ "consultado": "2026-12-08 07:15",
  "radar": "RMA17",
- "observacion": "2026-12-08 06:43",
+ "observacion": "2026-12-08 06:51",
  "nucleos": [
   {
-   "lat": -32.101,
-   "lon": -64.9567,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 10.6
+   "lat": -32.7645,
+   "lon": -64.9237,
+   "dbz": 52,
+   "max_dbz": 52,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.1192,
+   "lon": -64.9787,
+   "dbz": 50,
+   "max_dbz": 61,
+   "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Los Romeros": {
-   "km": 25.2,
-   "max_dbz": 49,
-   "tope_km": 10.6,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "La Travesía": {
+   "km": 5.8,
+   "max_dbz": 61,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo de la Cal",
+   "nivel": "muy intensa"
   },
-  "La Poblacion": {
-   "km": 6.2,
-   "max_dbz": 49,
-   "tope_km": 10.6,
+  "Los Romeros": {
+   "km": 22.9,
+   "max_dbz": 61,
+   "tope_km": 17.0,
    "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Santa Rita": {
+   "km": 42.1,
+   "max_dbz": 52,
+   "tope_km": 17.0,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
    "nivel": "intensa"
   }
  },
- "minutos": 18
+ "minutos": 25
 }
