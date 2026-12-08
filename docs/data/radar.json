@@ -1,33 +1,82 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-08 04:15",
+ "consultado": "2026-12-08 04:30",
  "radar": "RMA17",
- "observacion": "2026-12-08 03:59",
+ "observacion": "2026-12-08 04:07",
  "nucleos": [
   {
-   "lat": -32.0645,
+   "lat": -32.0554,
    "lon": -64.9787,
-   "dbz": 50,
+   "dbz": 53,
+   "max_dbz": 57,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.1192,
+   "lon": -64.9787,
+   "dbz": 52,
+   "max_dbz": 56,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.6376,
+   "lon": -64.9457,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 15.8
+  },
+  {
+   "lat": -32.5378,
+   "lon": -64.8908,
+   "dbz": 48,
    "max_dbz": 50,
-   "tope_km": 12.9
+   "tope_km": 15.2
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Los Romeros": {
-   "km": 24.2,
+  "Cañada del Sauce": {
+   "km": 29.4,
    "max_dbz": 50,
-   "tope_km": 12.9,
-   "cuenca_de": "sin nombre",
+   "tope_km": 15.2,
+   "cuenca_de": "Rio Quillinzo",
    "nivel": "intensa"
+  },
+  "Villa Larca": {
+   "km": 4.0,
+   "max_dbz": 56,
+   "tope_km": 15.8,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "La Travesía": {
+   "km": 5.8,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo de la Cal",
+   "nivel": "muy intensa"
+  },
+  "Villa la Rivera": {
+   "km": 44.8,
+   "max_dbz": 50,
+   "tope_km": 15.2,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "intensa"
+  },
+  "Los Romeros": {
+   "km": 24.6,
+   "max_dbz": 57,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
   },
   "La Poblacion": {
    "km": 1.8,
-   "max_dbz": 50,
-   "tope_km": 12.9,
+   "max_dbz": 57,
+   "tope_km": 17.0,
    "cuenca_de": "Arroyo Cruz Del Quebracho",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   }
  },
- "minutos": 16
+ "minutos": 23
 }
