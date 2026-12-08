@@ -1,33 +1,64 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-08 08:15",
+ "consultado": "2026-12-08 08:30",
  "radar": "RMA17",
- "observacion": "2026-12-08 08:04",
+ "observacion": "2026-12-08 08:12",
  "nucleos": [
   {
-   "lat": -32.1192,
-   "lon": -64.9677,
+   "lat": -32.2924,
+   "lon": -65.0007,
    "dbz": 49,
    "max_dbz": 52,
-   "tope_km": 10.6
+   "tope_km": 13.5
+  },
+  {
+   "lat": -31.9915,
+   "lon": -65.0117,
+   "dbz": 49,
+   "max_dbz": 59,
+   "tope_km": 13.5
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Travesía": {
-   "km": 6.9,
+  "Villa Dolores": {
+   "km": 19.8,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "muy intensa"
+  },
+  "Chuchiras": {
+   "km": 6.7,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "cuenca_de": "Arroyo Chuchiras",
+   "nivel": "muy intensa"
+  },
+  "La Ramada": {
+   "km": 2.6,
    "max_dbz": 52,
-   "tope_km": 10.6,
-   "cuenca_de": "Arroyo de la Cal",
+   "tope_km": 13.5,
    "nivel": "intensa"
   },
-  "Los Romeros": {
-   "km": 24.0,
-   "max_dbz": 52,
-   "tope_km": 10.6,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "San Javier Y Yacanto": {
+   "km": 4.5,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "nivel": "muy intensa"
+  },
+  "Pueblito": {
+   "km": 4.0,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "nivel": "muy intensa"
+  },
+  "San Javier": {
+   "km": 1.6,
+   "max_dbz": 59,
+   "tope_km": 13.5,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 11
+ "minutos": 18
 }
