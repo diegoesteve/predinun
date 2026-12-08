@@ -1,67 +1,72 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 21:45",
+ "consultado": "2026-12-07 22:00",
  "radar": "RMA1",
- "observacion": "2026-12-07 21:28",
+ "observacion": "2026-12-07 21:46",
  "nucleos": [
   {
-   "lat": -30.2352,
-   "lon": -65.1709,
-   "dbz": 53,
-   "max_dbz": 63,
+   "lat": -30.1165,
+   "lon": -65.0311,
+   "dbz": 52,
+   "max_dbz": 61,
    "tope_km": 14.7
   },
   {
-   "lat": -30.0069,
-   "lon": -65.3323,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -30.4721,
-   "lon": -64.3318,
+   "lat": -30.2443,
+   "lon": -64.4501,
    "dbz": 51,
    "max_dbz": 62,
-   "tope_km": 14.7
+   "tope_km": 12.3
   },
   {
-   "lat": -30.5813,
-   "lon": -64.1274,
+   "lat": -29.8604,
+   "lon": -65.2462,
    "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 13.5
+   "max_dbz": 54,
+   "tope_km": 14.7
   },
   {
-   "lat": -30.3811,
-   "lon": -64.5362,
+   "lat": -31.5041,
+   "lon": -64.1812,
    "dbz": 48,
-   "max_dbz": 62,
-   "tope_km": 12.9
+   "max_dbz": 55,
+   "tope_km": 8.8
   },
   {
-   "lat": -31.8187,
-   "lon": -63.7293,
+   "lat": -30.3355,
+   "lon": -64.7621,
    "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 11.1
+   "max_dbz": 50,
+   "tope_km": 11.7
   },
   {
-   "lat": -30.4357,
-   "lon": -64.8374,
+   "lat": -30.4994,
+   "lon": -64.321,
    "dbz": 47,
    "max_dbz": 49,
-   "tope_km": 14.1
+   "tope_km": 13.5
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "Capital": {
+   "nucleos": 1,
+   "max_dbz": 55
+  }
+ },
  "localidades": {
-  "Jaime Peter": {
-   "km": 4.1,
+  "Quilino": {
+   "km": 3.6,
    "max_dbz": 62,
-   "tope_km": 12.9,
+   "tope_km": 12.3,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Villa Quilino": {
+   "km": 3.5,
+   "max_dbz": 62,
+   "tope_km": 12.3,
    "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 14
 }
