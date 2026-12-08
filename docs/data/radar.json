@@ -1,153 +1,128 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 20:45",
+ "consultado": "2026-12-07 21:00",
  "radar": "RMA1",
- "observacion": "2026-12-07 20:24",
+ "observacion": "2026-12-07 20:51",
  "nucleos": [
   {
-   "lat": -30.7175,
-   "lon": -64.8589,
-   "dbz": 53,
+   "lat": -30.5994,
+   "lon": -64.6115,
+   "dbz": 52,
    "max_dbz": 63,
    "tope_km": 17.0
   },
   {
-   "lat": -31.089,
-   "lon": -65.4183,
+   "lat": -30.3264,
+   "lon": -65.3538,
    "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 13.5
+   "max_dbz": 58,
+   "tope_km": 14.7
   },
   {
-   "lat": -31.1794,
-   "lon": -65.4399,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.387,
-   "lon": -64.7406,
-   "dbz": 49,
+   "lat": -31.2878,
+   "lon": -64.7083,
+   "dbz": 50,
    "max_dbz": 54,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.3058,
-   "lon": -64.7729,
-   "dbz": 49,
-   "max_dbz": 57,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.666,
-   "lon": -64.6545,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.4771,
-   "lon": -64.7944,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -30.3902,
-   "lon": -65.5367,
-   "dbz": 48,
-   "max_dbz": 51,
    "tope_km": 12.3
   },
   {
-   "lat": -30.908,
-   "lon": -64.7621,
+   "lat": -30.8627,
+   "lon": -64.5577,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.8725,
+   "lon": -63.923,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.5941,
+   "lon": -64.59,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.8187,
+   "lon": -64.1489,
    "dbz": 48,
    "max_dbz": 53,
-   "tope_km": 14.7
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.3993,
+   "lon": -64.6976,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 13.5
   }
  ],
  "cuencas": {
   "Cosquin": {
    "nucleos": 1,
    "max_dbz": 54
-  },
-  "SanAntonio_CPaz": {
-   "nucleos": 1,
-   "max_dbz": 53
   }
  },
  "localidades": {
-  "Villa Carlos Paz": {
-   "km": 29.5,
-   "max_dbz": 53,
-   "tope_km": 13.5,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "intensa"
-  },
-  "Cuesta Blanca": {
-   "km": 19.5,
-   "max_dbz": 53,
-   "tope_km": 13.5,
-   "cuenca_de": "Rio San Antonio",
+  "San Marcos Sierras": {
+   "km": 11.6,
+   "max_dbz": 54,
+   "tope_km": 14.1,
+   "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "intensa"
   },
   "Santa María de Punilla": {
-   "km": 30.3,
+   "km": 24.1,
    "max_dbz": 54,
-   "tope_km": 13.5,
+   "tope_km": 12.3,
    "cuenca_de": "Río Cosquín",
    "nivel": "intensa"
   },
-  "Anisacate": {
-   "km": 23.2,
+  "Capilla del Monte": {
+   "km": 2.9,
    "max_dbz": 54,
+   "tope_km": 14.1,
+   "nivel": "intensa"
+  },
+  "Anisacate": {
+   "km": 21.5,
+   "max_dbz": 51,
    "tope_km": 12.9,
    "cuenca_de": "Río Anizacate",
    "nivel": "intensa"
   },
-  "Mayu Sumaj": {
-   "km": 23.5,
-   "max_dbz": 53,
-   "tope_km": 13.5,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "intensa"
-  },
-  "Tala Huasi": {
-   "km": 21.3,
-   "max_dbz": 53,
-   "tope_km": 13.5,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "intensa"
-  },
   "La Serranita": {
-   "km": 20.0,
-   "max_dbz": 54,
+   "km": 19.7,
+   "max_dbz": 51,
    "tope_km": 12.9,
    "cuenca_de": "Río Anizacate",
    "nivel": "intensa"
   },
   "San Roque": {
-   "km": 26.9,
+   "km": 23.8,
    "max_dbz": 54,
-   "tope_km": 13.5,
+   "tope_km": 12.3,
    "cuenca_de": "Lago San Roque",
    "nivel": "intensa"
   },
+  "Las Palmas": {
+   "km": 34.6,
+   "max_dbz": 63,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
   "La Paisanita": {
-   "km": 17.3,
-   "max_dbz": 54,
+   "km": 17.4,
+   "max_dbz": 51,
    "tope_km": 12.9,
    "cuenca_de": "Río Anizacate",
    "nivel": "intensa"
-  },
-  "Las Playas": {
-   "km": 2.4,
-   "max_dbz": 63,
-   "tope_km": 17.0,
-   "nivel": "muy intensa"
   }
  },
- "minutos": 21
+ "minutos": 9
 }
