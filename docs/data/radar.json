@@ -1,65 +1,100 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-07 22:15",
+ "consultado": "2026-12-07 22:30",
  "radar": "RMA1",
- "observacion": "2026-12-07 22:04",
+ "observacion": "2026-12-07 22:13",
  "nucleos": [
   {
-   "lat": -30.2443,
-   "lon": -64.2995,
-   "dbz": 52,
+   "lat": -30.1804,
+   "lon": -64.278,
+   "dbz": 51,
    "max_dbz": 61,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -29.9977,
+   "lon": -64.7836,
+   "dbz": 51,
+   "max_dbz": 57,
+   "tope_km": 15.2
+  },
+  {
+   "lat": -31.405,
+   "lon": -64.0628,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -30.2717,
+   "lon": -63.9983,
+   "dbz": 48,
+   "max_dbz": 51,
    "tope_km": 14.1
   },
   {
-   "lat": -30.0251,
-   "lon": -64.8374,
-   "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -31.3779,
-   "lon": -64.2134,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -30.463,
-   "lon": -64.0628,
+   "lat": -30.3173,
+   "lon": -64.0843,
    "dbz": 48,
    "max_dbz": 48,
-   "tope_km": 13.5
+   "tope_km": 14.1
   },
   {
-   "lat": -30.4539,
-   "lon": -64.1812,
+   "lat": -30.3811,
+   "lon": -64.1274,
+   "dbz": 48,
+   "max_dbz": 49,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.2968,
+   "lon": -64.3533,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.0347,
+   "lon": -64.1059,
    "dbz": 47,
    "max_dbz": 48,
    "tope_km": 13.5
+  },
+  {
+   "lat": -29.8879,
+   "lon": -64.8159,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 13.5
   }
  ],
- "cuencas": {
-  "Capital": {
-   "nucleos": 1,
-   "max_dbz": 54
-  }
- },
+ "cuencas": {},
  "localidades": {
-  "Cordoba": {
-   "km": 3.2,
-   "max_dbz": 54,
-   "tope_km": 9.4,
+  "La Calera": {
+   "km": 2.1,
+   "max_dbz": 50,
+   "tope_km": 11.7,
+   "cuenca_de": "Arroyo Mal Paso",
    "nivel": "intensa"
   },
-  "Villa Quilino": {
-   "km": 15.7,
-   "max_dbz": 61,
-   "tope_km": 14.1,
-   "cuenca_de": "Arroyo Las Chacras",
+  "Malvinas Argentinas": {
+   "km": 3.1,
+   "max_dbz": 55,
+   "tope_km": 11.7,
    "nivel": "muy intensa"
+  },
+  "Colonia Caroya": {
+   "km": 3.8,
+   "max_dbz": 48,
+   "tope_km": 13.5,
+   "nivel": "intensa"
+  },
+  "Villa Tulumba": {
+   "km": 2.0,
+   "max_dbz": 49,
+   "tope_km": 14.1,
+   "nivel": "intensa"
   }
  },
- "minutos": 11
+ "minutos": 17
 }
