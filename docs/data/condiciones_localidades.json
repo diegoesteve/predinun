@@ -1,432 +1,96 @@
 {
- "generado": "2026-12-08 09:00",
+ "generado": "2026-12-08 15:00",
  "horas": 72,
  "localidades": {
-  "La Ramada": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.1,
-   "cuando": "2026-12-09 08:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (18 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 17.8,
+  "Cordoba": {
+   "condicion": "atención",
+   "ahora": "atención",
+   "max_3h_mm": 8.4,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 10.0,
+   "suelo_humedo": true,
+   "suelo": "muy húmedo (percentil 87 de humedad, cuenca Capital (experimental))",
+   "lluvia_7d_mm": 8.6,
    "dias": {
     "2026-12-08": [
-     1.2,
-     2.2
+     0.1,
+     0.1
     ],
     "2026-12-09": [
-     6.1,
-     12.0
+     8.4,
+     17.4
     ],
     "2026-12-10": [
-     3.5,
-     5.1
+     0.0,
+     0.0
     ]
    }
   },
-  "Las Rabonas": {
-   "condicion": "atención",
+  "Rio Ceballos": {
+   "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 10.7,
+   "max_3h_mm": 9.9,
    "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.2,
+   "suelo": "normal (percentil 54 de humedad, cuenca Sierras Chicas)",
+   "lluvia_7d_mm": 12.2,
    "dias": {
     "2026-12-08": [
-     3.0,
-     4.4
+     0.7,
+     0.7
     ],
     "2026-12-09": [
-     10.7,
-     18.8
-    ],
-    "2026-12-10": [
-     4.7,
-     6.2
-    ]
-   }
-  },
-  "Mina Clavero": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 13.3,
-   "cuando": "2026-12-09 09:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.3,
-   "dias": {
-    "2026-12-08": [
-     2.5,
-     4.0
-    ],
-    "2026-12-09": [
-     13.3,
-     22.6
-    ],
-    "2026-12-10": [
-     3.4,
-     4.4
-    ]
-   }
-  },
-  "Villa Larca": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 8.0,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.9,
-   "dias": {
-    "2026-12-08": [
-     3.0,
-     3.5
-    ],
-    "2026-12-09": [
-     8.0,
-     10.5
-    ],
-    "2026-12-10": [
-     2.1,
-     3.7
-    ]
-   }
-  },
-  "La Cumbrecita": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 11.0,
-   "cuando": "2026-12-08 19:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.5,
-   "dias": {
-    "2026-12-08": [
-     11.0,
-     15.7
-    ],
-    "2026-12-09": [
-     6.1,
-     12.1
-    ],
-    "2026-12-10": [
-     7.5,
-     11.6
-    ]
-   }
-  },
-  "Estación Juárez Celman": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 11.4,
-   "cuando": "2026-12-09 03:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (7 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 7.4,
-   "dias": {
-    "2026-12-08": [
-     4.3,
-     5.4
-    ],
-    "2026-12-09": [
-     11.4,
-     16.8
-    ],
-    "2026-12-10": [
-     0.6,
-     0.6
-    ]
-   }
-  },
-  "Tala Huasi": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 8.8,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (percentil 55 de humedad, cuenca San Antonio / Carlos Paz)",
-   "lluvia_7d_mm": 8.1,
-   "dias": {
-    "2026-12-08": [
-     1.9,
-     2.9
-    ],
-    "2026-12-09": [
-     8.8,
-     16.0
-    ],
-    "2026-12-10": [
-     3.4,
-     4.3
-    ]
-   }
-  },
-  "La Serranita": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 3.8,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (9 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 9.3,
-   "dias": {
-    "2026-12-08": [
-     2.4,
-     2.7
-    ],
-    "2026-12-09": [
-     3.8,
-     7.5
-    ],
-    "2026-12-10": [
-     1.8,
-     2.0
-    ]
-   }
-  },
-  "Santa Ana": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 14.9,
-   "cuando": "2026-12-09 07:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.7,
-   "dias": {
-    "2026-12-08": [
-     1.7,
-     2.3
-    ],
-    "2026-12-09": [
-     14.9,
-     23.0
-    ],
-    "2026-12-10": [
-     1.6,
-     2.3
-    ]
-   }
-  },
-  "Las Calles": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 10.7,
-   "cuando": "2026-12-09 09:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.2,
-   "dias": {
-    "2026-12-08": [
-     3.0,
-     4.4
-    ],
-    "2026-12-09": [
-     10.7,
-     18.8
-    ],
-    "2026-12-10": [
-     4.7,
-     6.2
-    ]
-   }
-  },
-  "Paso Cabral": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 3.0,
-   "cuando": "2026-12-09 09:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (8 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 7.8,
-   "dias": {
-    "2026-12-08": [
-     1.3,
-     2.0
-    ],
-    "2026-12-09": [
-     3.0,
-     4.5
-    ],
-    "2026-12-10": [
-     0.9,
-     1.1
-    ]
-   }
-  },
-  "Papagayos": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 5.7,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.7,
-   "dias": {
-    "2026-12-08": [
-     0.9,
-     1.3
-    ],
-    "2026-12-09": [
-     5.7,
-     7.6
-    ],
-    "2026-12-10": [
-     2.2,
-     3.3
-    ]
-   }
-  },
-  "La Travesía": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 5.8,
-   "cuando": "2026-12-09 08:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (20 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.6,
-   "dias": {
-    "2026-12-08": [
-     0.5,
-     0.8
-    ],
-    "2026-12-09": [
-     5.8,
-     9.6
-    ],
-    "2026-12-10": [
-     3.9,
-     4.6
-    ]
-   }
-  },
-  "Villa la Rivera": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 2.7,
-   "cuando": "2026-12-09 09:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.7,
-   "dias": {
-    "2026-12-08": [
-     1.5,
-     2.1
-    ],
-    "2026-12-09": [
-     2.7,
-     3.7
-    ],
-    "2026-12-10": [
-     1.0,
-     1.8
-    ]
-   }
-  },
-  "San Esteban": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 11.6,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (13 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 13.0,
-   "dias": {
-    "2026-12-08": [
-     1.1,
-     1.6
-    ],
-    "2026-12-09": [
-     11.6,
+     9.9,
      18.7
     ],
     "2026-12-10": [
-     0.6,
-     0.8
+     0.2,
+     0.2
     ]
    }
   },
-  "Villa Elena": {
+  "Villa Carlos Paz": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 9.2,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 8.5,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.3,
+   "suelo": "normal (percentil 47 de humedad, cuenca San Antonio / Carlos Paz)",
+   "lluvia_7d_mm": 10.9,
    "dias": {
     "2026-12-08": [
-     1.1,
-     1.3
+     1.4,
+     1.5
     ],
     "2026-12-09": [
-     9.2,
+     8.5,
      13.0
     ],
     "2026-12-10": [
-     1.6,
-     3.0
+     3.4,
+     3.7
     ]
    }
   },
-  "La Higuera": {
+  "Saldan": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 5.8,
-   "cuando": "2026-12-09 07:00",
+   "max_3h_mm": 8.6,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.1,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.4,
    "dias": {
     "2026-12-08": [
-     2.0,
-     2.1
+     0.1,
+     0.1
     ],
     "2026-12-09": [
-     5.8,
-     8.2
-    ],
-    "2026-12-10": [
-     2.3,
-     2.8
-    ]
-   }
-  },
-  "Colonia Hogar": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 7.9,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.3,
-   "dias": {
-    "2026-12-08": [
-     1.2,
-     1.8
-    ],
-    "2026-12-09": [
-     7.9,
-     14.1
+     8.6,
+     18.1
     ],
     "2026-12-10": [
      0.1,
@@ -434,55 +98,391 @@
     ]
    }
   },
-  "El Sauce": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.4,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (11 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.7,
-   "dias": {
-    "2026-12-08": [
-     0.8,
-     1.7
-    ],
-    "2026-12-09": [
-     6.4,
-     14.2
-    ],
-    "2026-12-10": [
-     0.6,
-     0.8
-    ]
-   }
-  },
-  "Las Tapias": {
+  "Cosquin": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 14.0,
-   "cuando": "2026-12-09 08:00",
+   "max_3h_mm": 11.1,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 18.9,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 16.2,
    "dias": {
     "2026-12-08": [
      1.1,
-     2.1
+     1.1
     ],
     "2026-12-09": [
-     14.0,
-     23.9
+     11.1,
+     19.3
     ],
     "2026-12-10": [
-     2.3,
-     2.7
+     0.3,
+     0.3
     ]
    }
   },
-  "Los Sauces": {
+  "Villa Allende": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.6,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 54 de humedad, cuenca Sierras Chicas)",
+   "lluvia_7d_mm": 10.4,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     8.6,
+     18.1
+    ],
+    "2026-12-10": [
+     0.1,
+     0.1
+    ]
+   }
+  },
+  "Unquillo": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.2,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 54 de humedad, cuenca Sierras Chicas)",
+   "lluvia_7d_mm": 12.9,
+   "dias": {
+    "2026-12-08": [
+     0.2,
+     0.2
+    ],
+    "2026-12-09": [
+     7.2,
+     16.3
+    ],
+    "2026-12-10": [
+     0.1,
+     0.1
+    ]
+   }
+  },
+  "Cuesta Blanca": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 5.5,
+   "cuando": "2026-12-09 05:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 47 de humedad, cuenca San Antonio / Carlos Paz)",
+   "lluvia_7d_mm": 7.3,
+   "dias": {
+    "2026-12-08": [
+     0.6,
+     0.6
+    ],
+    "2026-12-09": [
+     5.5,
+     13.9
+    ],
+    "2026-12-10": [
+     1.8,
+     1.9
+    ]
+   }
+  },
+  "Mendiolaza": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.2,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 54 de humedad, cuenca Sierras Chicas)",
+   "lluvia_7d_mm": 12.9,
+   "dias": {
+    "2026-12-08": [
+     0.2,
+     0.2
+    ],
+    "2026-12-09": [
+     7.2,
+     16.3
+    ],
+    "2026-12-10": [
+     0.1,
+     0.1
+    ]
+   }
+  },
+  "La Calera": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 6.4,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.2,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     6.4,
+     14.4
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "La Granja": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.4,
+   "cuando": "2026-12-09 05:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.7,
+   "dias": {
+    "2026-12-08": [
+     1.6,
+     1.7
+    ],
+    "2026-12-09": [
+     11.4,
+     26.8
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Salsipuedes": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.9,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.2,
+   "dias": {
+    "2026-12-08": [
+     0.7,
+     0.7
+    ],
+    "2026-12-09": [
+     9.9,
+     18.7
+    ],
+    "2026-12-10": [
+     0.2,
+     0.2
+    ]
+   }
+  },
+  "La Cruz": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.2,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.4,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.3
+    ],
+    "2026-12-09": [
+     9.2,
+     21.7
+    ],
+    "2026-12-10": [
+     0.8,
+     1.0
+    ]
+   }
+  },
+  "Villa de Soto": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.0,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.2,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     8.0,
+     19.4
+    ],
+    "2026-12-10": [
+     3.8,
+     3.9
+    ]
+   }
+  },
+  "Ascochinga": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.1,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.2,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.6
+    ],
+    "2026-12-09": [
+     14.1,
+     32.4
+    ],
+    "2026-12-10": [
+     0.2,
+     0.2
+    ]
+   }
+  },
+  "San Carlos Minas": {
+   "condicion": "atención",
+   "ahora": "atención",
+   "max_3h_mm": 18.5,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (6 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 6.4,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.2
+    ],
+    "2026-12-09": [
+     18.5,
+     25.8
+    ],
+    "2026-12-10": [
+     3.3,
+     3.7
+    ]
+   }
+  },
+  "San Marcos Sierras": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.1,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.2,
+   "dias": {
+    "2026-12-08": [
+     0.8,
+     0.8
+    ],
+    "2026-12-09": [
+     8.1,
+     19.8
+    ],
+    "2026-12-10": [
+     0.1,
+     0.1
+    ]
+   }
+  },
+  "Rio de los Sauces": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 4.2,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (7 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 6.7,
+   "dias": {
+    "2026-12-08": [
+     2.5,
+     2.6
+    ],
+    "2026-12-09": [
+     4.2,
+     8.2
+    ],
+    "2026-12-10": [
+     1.0,
+     1.3
+    ]
+   }
+  },
+  "Cañada de Rio Pinto": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.0,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.0,
+   "dias": {
+    "2026-12-08": [
+     0.2,
+     0.0
+    ],
+    "2026-12-09": [
+     14.0,
+     24.4
+    ],
+    "2026-12-10": [
+     0.4,
+     0.4
+    ]
+   }
+  },
+  "Alta Gracia": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.0,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.9,
+   "dias": {
+    "2026-12-08": [
+     1.1,
+     1.1
+    ],
+    "2026-12-09": [
+     8.0,
+     15.8
+    ],
+    "2026-12-10": [
+     0.6,
+     0.7
+    ]
+   }
+  },
+  "Salsacate": {
    "condicion": "atención",
    "ahora": "normal",
    "max_3h_mm": 11.1,
@@ -493,108 +493,108 @@
    "lluvia_7d_mm": 14.8,
    "dias": {
     "2026-12-08": [
-     1.2,
-     1.6
+     0.5,
+     0.5
     ],
     "2026-12-09": [
      11.1,
-     21.3
+     17.8
     ],
     "2026-12-10": [
-     0.6,
-     0.6
+     3.8,
+     4.6
     ]
    }
   },
-  "Los Molinos": {
+  "Cabalango": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 3.5,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.0,
-   "dias": {
-    "2026-12-08": [
-     1.0,
-     1.1
-    ],
-    "2026-12-09": [
-     3.5,
-     8.3
-    ],
-    "2026-12-10": [
-     1.1,
-     1.3
-    ]
-   }
-  },
-  "Tala Cañada": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 8.6,
-   "cuando": "2026-12-10 17:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.0,
-   "dias": {
-    "2026-12-08": [
-     4.6,
-     7.3
-    ],
-    "2026-12-09": [
-     6.5,
-     12.8
-    ],
-    "2026-12-10": [
-     8.6,
-     9.2
-    ]
-   }
-  },
-  "Las Chacras Norte": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 8.1,
+   "max_3h_mm": 8.5,
    "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.7,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.9,
    "dias": {
     "2026-12-08": [
-     1.0,
+     1.4,
      1.5
     ],
     "2026-12-09": [
-     8.1,
-     13.5
+     8.5,
+     13.0
     ],
     "2026-12-10": [
-     2.4,
+     3.4,
+     3.7
+    ]
+   }
+  },
+  "Tanti": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.8,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 14.2,
+   "dias": {
+    "2026-12-08": [
+     1.3,
+     1.3
+    ],
+    "2026-12-09": [
+     9.8,
+     14.2
+    ],
+    "2026-12-10": [
+     3.5,
      4.1
     ]
    }
   },
-  "Paso del Río Seco": {
+  "Santa Rosa de Calamuchita": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 7.3,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 9.9,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (4 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 4.4,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 8.1,
    "dias": {
     "2026-12-08": [
-     1.0,
-     2.0
+     3.4,
+     3.7
     ],
     "2026-12-09": [
-     7.3,
-     7.8
+     9.9,
+     20.5
+    ],
+    "2026-12-10": [
+     0.9,
+     1.0
+    ]
+   }
+  },
+  "La Falda": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 12.9,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 14.2,
+   "dias": {
+    "2026-12-08": [
+     0.9,
+     1.0
+    ],
+    "2026-12-09": [
+     12.9,
+     23.0
     ],
     "2026-12-10": [
      0.6,
@@ -602,311 +602,887 @@
     ]
    }
   },
-  "Santa Isabel": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 11.5,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.8,
-   "dias": {
-    "2026-12-08": [
-     1.2,
-     1.5
-    ],
-    "2026-12-09": [
-     11.5,
-     19.1
-    ],
-    "2026-12-10": [
-     0.4,
-     0.7
-    ]
-   }
-  },
-  "San Roque": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 15.6,
-   "cuando": "2026-12-09 04:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (percentil 77 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 13.4,
-   "dias": {
-    "2026-12-08": [
-     2.0,
-     3.7
-    ],
-    "2026-12-09": [
-     15.6,
-     24.0
-    ],
-    "2026-12-10": [
-     2.1,
-     3.0
-    ]
-   }
-  },
-  "Luyaba": {
+  "Villa General Belgrano": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 5.8,
-   "cuando": "2026-12-09 08:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (20 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.6,
-   "dias": {
-    "2026-12-08": [
-     0.5,
-     0.8
-    ],
-    "2026-12-09": [
-     5.8,
-     9.6
-    ],
-    "2026-12-10": [
-     3.9,
-     4.6
-    ]
-   }
-  },
-  "Intiyaco": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.9,
+   "max_3h_mm": 6.2,
    "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.4,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.8,
    "dias": {
     "2026-12-08": [
-     4.1,
-     8.3
+     1.0,
+     1.1
     ],
     "2026-12-09": [
-     6.9,
-     11.3
+     6.2,
+     14.2
     ],
     "2026-12-10": [
-     4.1,
-     6.6
+     0.9,
+     1.2
     ]
    }
   },
-  "Altautina": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 18.0,
-   "cuando": "2026-12-09 08:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.2,
-   "dias": {
-    "2026-12-08": [
-     1.4,
-     1.9
-    ],
-    "2026-12-09": [
-     18.0,
-     30.8
-    ],
-    "2026-12-10": [
-     3.4,
-     3.9
-    ]
-   }
-  },
-  "Dique Chico": {
+  "Los Reartes": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 3.0,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 8.2,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (9 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 8.8,
+   "suelo": "normal (7 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 6.8,
    "dias": {
     "2026-12-08": [
-     2.6,
-     2.9
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     3.0,
-     7.0
+     8.2,
+     17.7
     ],
     "2026-12-10": [
-     1.3,
+     0.9,
      1.3
     ]
    }
   },
-  "El Corcovado": {
+  "Alpa Corral": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 13.0,
+   "cuando": "2026-12-10 23:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (7 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.0,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.7
+    ],
+    "2026-12-09": [
+     5.4,
+     7.6
+    ],
+    "2026-12-10": [
+     13.0,
+     14.5
+    ]
+   }
+  },
+  "Villa Giardino": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.0,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 11.5,
+   "dias": {
+    "2026-12-08": [
+     0.9,
+     0.6
+    ],
+    "2026-12-09": [
+     10.0,
+     18.8
+    ],
+    "2026-12-10": [
+     7.4,
+     8.5
+    ]
+   }
+  },
+  "San Antonio de Arredondo": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 2.9,
+   "max_3h_mm": 4.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 47 de humedad, cuenca San Antonio / Carlos Paz)",
+   "lluvia_7d_mm": 8.7,
+   "dias": {
+    "2026-12-08": [
+     1.0,
+     1.1
+    ],
+    "2026-12-09": [
+     4.3,
+     9.0
+    ],
+    "2026-12-10": [
+     2.0,
+     2.0
+    ]
+   }
+  },
+  "Santa María de Punilla": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.3,
    "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 16.1,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.6
+    ],
+    "2026-12-09": [
+     10.3,
+     14.8
+    ],
+    "2026-12-10": [
+     0.9,
+     1.0
+    ]
+   }
+  },
+  "Cruz de Caña": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.9,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (20 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 20.4,
+   "dias": {
+    "2026-12-08": [
+     0.6,
+     0.6
+    ],
+    "2026-12-09": [
+     14.9,
+     22.9
+    ],
+    "2026-12-10": [
+     2.9,
+     3.9
+    ]
+   }
+  },
+  "Jesús María": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 16.3,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (12 mm en los últimos 7 días)",
    "lluvia_7d_mm": 11.9,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.8
+     1.2,
+     0.5
     ],
     "2026-12-09": [
-     2.9,
-     4.4
+     16.3,
+     39.2
     ],
     "2026-12-10": [
-     1.4,
-     2.9
+     0.4,
+     0.4
     ]
    }
   },
-  "Taninga": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 9.2,
-   "cuando": "2026-12-09 08:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 17.3,
-   "dias": {
-    "2026-12-08": [
-     2.1,
-     3.0
-    ],
-    "2026-12-09": [
-     9.2,
-     18.6
-    ],
-    "2026-12-10": [
-     5.4,
-     5.7
-    ]
-   }
-  },
-  "El Tala": {
+  "Villa Cerro Azul": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 12.9,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.9,
-   "dias": {
-    "2026-12-08": [
-     2.8,
-     3.0
-    ],
-    "2026-12-09": [
-     12.9,
-     16.2
-    ],
-    "2026-12-10": [
-     2.1,
-     2.2
-    ]
-   }
-  },
-  "Paso de la Pampa": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 4.9,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (6 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 5.8,
-   "dias": {
-    "2026-12-08": [
-     2.2,
-     3.8
-    ],
-    "2026-12-09": [
-     4.9,
-     10.6
-    ],
-    "2026-12-10": [
-     3.2,
-     4.0
-    ]
-   }
-  },
-  "Villa San Antonio": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 5.6,
+   "max_3h_mm": 14.7,
    "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.1,
+   "dias": {
+    "2026-12-08": [
+     0.8,
+     0.9
+    ],
+    "2026-12-09": [
+     14.7,
+     25.7
+    ],
+    "2026-12-10": [
+     0.1,
+     0.2
+    ]
+   }
+  },
+  "Almafuerte": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.3,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (8 mm en los últimos 7 días)",
    "lluvia_7d_mm": 8.3,
    "dias": {
     "2026-12-08": [
-     1.5,
-     2.2
+     0.2,
+     0.3
     ],
     "2026-12-09": [
-     5.6,
-     6.6
+     9.3,
+     20.1
     ],
     "2026-12-10": [
-     1.4,
-     2.5
+     0.8,
+     0.9
     ]
    }
   },
-  "Las Cañadas": {
-   "condicion": "normal",
+  "Huerta Grande": {
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 5.3,
-   "cuando": "2026-12-09 08:00",
+   "max_3h_mm": 12.9,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (18 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 17.6,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 14.2,
    "dias": {
     "2026-12-08": [
-     0.7,
+     0.9,
+     1.0
+    ],
+    "2026-12-09": [
+     12.9,
+     23.0
+    ],
+    "2026-12-10": [
+     0.6,
+     1.0
+    ]
+   }
+  },
+  "Valle Hermoso": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 13.2,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 13.7,
+   "dias": {
+    "2026-12-08": [
+     1.6,
+     1.7
+    ],
+    "2026-12-09": [
+     13.2,
+     23.7
+    ],
+    "2026-12-10": [
+     0.5,
+     0.8
+    ]
+   }
+  },
+  "Agua de Oro": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.4,
+   "cuando": "2026-12-09 05:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.7,
+   "dias": {
+    "2026-12-08": [
+     1.6,
+     1.7
+    ],
+    "2026-12-09": [
+     11.4,
+     26.8
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Embalse": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.3,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (7 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.0,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     8.3,
+     19.4
+    ],
+    "2026-12-10": [
+     0.4,
+     0.6
+    ]
+   }
+  },
+  "Malvinas Argentinas": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.3,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.6,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     11.3,
+     21.7
+    ],
+    "2026-12-10": [
+     0.3,
+     0.3
+    ]
+   }
+  },
+  "Rio Cuarto": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 4.6,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.7,
+   "dias": {
+    "2026-12-08": [
+     0.6,
      0.6
     ],
     "2026-12-09": [
-     5.3,
-     9.9
+     4.6,
+     8.5
     ],
     "2026-12-10": [
-     1.1,
-     1.6
+     0.2,
+     0.2
     ]
    }
   },
-  "Paraje San Pellegrino": {
+  "Rio Tercero": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.5,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.7,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.0
+    ],
+    "2026-12-09": [
+     14.5,
+     28.5
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Villa del Dique": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 7.9,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 8.5,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.5,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     8.5,
+     19.4
+    ],
+    "2026-12-10": [
+     0.4,
+     0.4
+    ]
+   }
+  },
+  "Villa Quillinzo": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.4,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.2,
+   "dias": {
+    "2026-12-08": [
+     0.9,
+     0.9
+    ],
+    "2026-12-09": [
+     7.4,
+     18.2
+    ],
+    "2026-12-10": [
+     1.1,
+     1.1
+    ]
+   }
+  },
+  "Villa Dolores": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (20 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 20.3,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.5
+    ],
+    "2026-12-09": [
+     11.3,
+     20.2
+    ],
+    "2026-12-10": [
+     1.0,
+     1.1
+    ]
+   }
+  },
+  "San Agustin": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.9,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.3,
+   "lluvia_7d_mm": 18.8,
    "dias": {
     "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     10.9,
+     20.8
+    ],
+    "2026-12-10": [
+     0.6,
+     0.9
+    ]
+   }
+  },
+  "Cruz del Eje": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.2,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.1,
+   "dias": {
+    "2026-12-08": [
+     4.2,
+     4.2
+    ],
+    "2026-12-09": [
+     11.2,
+     24.0
+    ],
+    "2026-12-10": [
+     0.8,
+     0.8
+    ]
+   }
+  },
+  "San José de las Salinas": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.9,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (20 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.5,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     10.9,
+     21.3
+    ],
+    "2026-12-10": [
+     0.9,
+     1.0
+    ]
+   }
+  },
+  "Capilla del Monte": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.6,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.2,
+   "dias": {
+    "2026-12-08": [
+     1.3,
+     1.4
+    ],
+    "2026-12-09": [
+     11.6,
+     23.0
+    ],
+    "2026-12-10": [
+     0.2,
+     0.2
+    ]
+   }
+  },
+  "Potrero de Garay": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 6.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (4 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 4.4,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.0
+    ],
+    "2026-12-09": [
+     6.3,
+     17.5
+    ],
+    "2026-12-10": [
      1.2,
-     1.8
+     2.0
+    ]
+   }
+  },
+  "San Lorenzo": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.0,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.5
+    ],
+    "2026-12-09": [
+     14.3,
+     23.4
+    ],
+    "2026-12-10": [
+     3.5,
+     5.4
+    ]
+   }
+  },
+  "Carpintería": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 6.9,
+   "cuando": "2026-12-11 00:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.4,
+   "dias": {
+    "2026-12-08": [
+     2.1,
+     2.6
+    ],
+    "2026-12-09": [
+     6.7,
+     11.9
+    ],
+    "2026-12-10": [
+     5.8,
+     7.2
+    ]
+   }
+  },
+  "Tilisarao": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.4,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (25 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 25.2,
+   "dias": {
+    "2026-12-08": [
+     2.0,
+     2.5
+    ],
+    "2026-12-09": [
+     8.4,
+     12.5
+    ],
+    "2026-12-10": [
+     4.1,
+     4.2
+    ]
+   }
+  },
+  "Barrio Sierras de Oro": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 5.6,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.0,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.4
+    ],
+    "2026-12-09": [
+     5.6,
+     11.1
+    ],
+    "2026-12-10": [
+     0.6,
+     0.6
+    ]
+   }
+  },
+  "Anisacate": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.1,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.3
     ],
     "2026-12-09": [
      7.9,
-     14.1
+     16.3
+    ],
+    "2026-12-10": [
+     0.4,
+     0.5
+    ]
+   }
+  },
+  "Panaholma": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.5,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.9,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.6
+    ],
+    "2026-12-09": [
+     11.5,
+     21.8
+    ],
+    "2026-12-10": [
+     4.9,
+     6.6
+    ]
+   }
+  },
+  "Quilino": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 13.9,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.3,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     13.9,
+     30.5
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Bañado de Soto": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.0,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.7,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     7.0,
+     18.1
+    ],
+    "2026-12-10": [
+     5.4,
+     5.5
+    ]
+   }
+  },
+  "Los Molles": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 6.9,
+   "cuando": "2026-12-11 00:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.4,
+   "dias": {
+    "2026-12-08": [
+     2.1,
+     2.6
+    ],
+    "2026-12-09": [
+     6.7,
+     11.9
+    ],
+    "2026-12-10": [
+     5.8,
+     7.2
+    ]
+   }
+  },
+  "Colonia Caroya": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.8,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.2,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     14.8,
+     36.8
+    ],
+    "2026-12-10": [
+     0.2,
+     0.2
+    ]
+   }
+  },
+  "La Paz": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.2,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.2,
+   "dias": {
+    "2026-12-08": [
+     2.3,
+     2.4
+    ],
+    "2026-12-09": [
+     10.2,
+     19.9
+    ],
+    "2026-12-10": [
+     0.9,
+     0.9
+    ]
+   }
+  },
+  "Villa del Totoral": {
+   "condicion": "lluvia fuerte",
+   "ahora": "atención",
+   "max_3h_mm": 20.6,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.2,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.1
+    ],
+    "2026-12-09": [
+     20.6,
+     39.2
     ],
     "2026-12-10": [
      0.1,
@@ -914,23 +1490,1367 @@
     ]
    }
   },
-  "La Carolina el Potosí": {
+  "Sauce Arriba": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 10.0,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 11.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (20 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 20.3,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.5
+    ],
+    "2026-12-09": [
+     11.3,
+     20.2
+    ],
+    "2026-12-10": [
+     1.0,
+     1.1
+    ]
+   }
+  },
+  "Casa Grande": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 13.2,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 13.7,
+   "dias": {
+    "2026-12-08": [
+     1.6,
+     1.7
+    ],
+    "2026-12-09": [
+     13.2,
+     23.7
+    ],
+    "2026-12-10": [
+     0.5,
+     0.8
+    ]
+   }
+  },
+  "Cortaderas": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.3,
+   "cuando": "2026-12-11 00:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.3,
+   "lluvia_7d_mm": 15.4,
    "dias": {
     "2026-12-08": [
      1.4,
-     2.8
+     2.0
     ],
     "2026-12-09": [
-     10.0,
-     11.6
+     7.1,
+     11.2
+    ],
+    "2026-12-10": [
+     6.9,
+     8.4
+    ]
+   }
+  },
+  "Cañada del Sauce": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.1,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (6 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 5.6,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     8.1,
+     15.5
+    ],
+    "2026-12-10": [
+     0.7,
+     0.9
+    ]
+   }
+  },
+  "Amboy": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.7,
+   "dias": {
+    "2026-12-08": [
+     1.4,
+     1.8
+    ],
+    "2026-12-09": [
+     9.9,
+     18.5
+    ],
+    "2026-12-10": [
+     1.2,
+     1.2
+    ]
+   }
+  },
+  "El Corcovado el Torreon": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.7,
+   "dias": {
+    "2026-12-08": [
+     1.4,
+     1.8
+    ],
+    "2026-12-09": [
+     9.9,
+     18.5
+    ],
+    "2026-12-10": [
+     1.2,
+     1.2
+    ]
+   }
+  },
+  "Villa Berna": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 5.8,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (21 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.0,
+   "dias": {
+    "2026-12-08": [
+     1.7,
+     0.7
+    ],
+    "2026-12-09": [
+     5.8,
+     12.2
+    ],
+    "2026-12-10": [
+     2.3,
+     3.4
+    ]
+   }
+  },
+  "Naschel": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.6,
+   "cuando": "2026-12-11 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (27 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 26.7,
+   "dias": {
+    "2026-12-08": [
+     4.4,
+     4.9
+    ],
+    "2026-12-09": [
+     5.7,
+     10.0
+    ],
+    "2026-12-10": [
+     2.1,
+     2.4
+    ]
+   }
+  },
+  "Ambul": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.4,
+   "dias": {
+    "2026-12-08": [
+     1.7,
+     1.8
+    ],
+    "2026-12-09": [
+     10.3,
+     15.4
+    ],
+    "2026-12-10": [
+     4.7,
+     5.0
+    ]
+   }
+  },
+  "Serrezuela": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 17.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (6 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 6.4,
+   "dias": {
+    "2026-12-08": [
+     0.2,
+     0.0
+    ],
+    "2026-12-09": [
+     17.3,
+     33.2
+    ],
+    "2026-12-10": [
+     1.2,
+     1.5
+    ]
+   }
+  },
+  "Villa los Aromos": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.1,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.3
+    ],
+    "2026-12-09": [
+     7.9,
+     16.3
+    ],
+    "2026-12-10": [
+     0.4,
+     0.5
+    ]
+   }
+  },
+  "Villa Quilino": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 12.7,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 16.3,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.3
+    ],
+    "2026-12-09": [
+     12.7,
+     31.0
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Nono": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.6,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.7
+    ],
+    "2026-12-09": [
+     9.1,
+     14.6
+    ],
+    "2026-12-10": [
+     2.4,
+     3.9
+    ]
+   }
+  },
+  "Villa de Merlo": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.0,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.2,
+   "dias": {
+    "2026-12-08": [
+     2.8,
+     3.5
+    ],
+    "2026-12-09": [
+     9.0,
+     18.9
+    ],
+    "2026-12-10": [
+     1.1,
+     1.9
+    ]
+   }
+  },
+  "Mayu Sumaj": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 4.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 47 de humedad, cuenca San Antonio / Carlos Paz)",
+   "lluvia_7d_mm": 8.7,
+   "dias": {
+    "2026-12-08": [
+     1.0,
+     1.1
+    ],
+    "2026-12-09": [
+     4.3,
+     9.0
+    ],
+    "2026-12-10": [
+     2.0,
+     2.0
+    ]
+   }
+  },
+  "Santa Mónica": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 6.2,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.8,
+   "dias": {
+    "2026-12-08": [
+     1.0,
+     1.1
+    ],
+    "2026-12-09": [
+     6.2,
+     14.2
+    ],
+    "2026-12-10": [
+     0.9,
+     1.2
+    ]
+   }
+  },
+  "Santa Catalina": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.5,
+   "cuando": "2026-12-09 06:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.6,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.4
+    ],
+    "2026-12-09": [
+     11.5,
+     14.6
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Chuchiras": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.2,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (21 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.4,
+   "dias": {
+    "2026-12-08": [
+     1.4,
+     1.4
+    ],
+    "2026-12-09": [
+     11.2,
+     21.0
+    ],
+    "2026-12-10": [
+     0.9,
+     0.9
+    ]
+   }
+  },
+  "La Ramada": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.0,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.2,
+   "dias": {
+    "2026-12-08": [
+     2.8,
+     3.5
+    ],
+    "2026-12-09": [
+     9.0,
+     18.9
+    ],
+    "2026-12-10": [
+     1.1,
+     1.9
+    ]
+   }
+  },
+  "Las Rabonas": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.6,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.7
+    ],
+    "2026-12-09": [
+     9.1,
+     14.6
+    ],
+    "2026-12-10": [
+     2.4,
+     3.9
+    ]
+   }
+  },
+  "Mina Clavero": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.9,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.3
+    ],
+    "2026-12-09": [
+     11.9,
+     18.3
+    ],
+    "2026-12-10": [
+     2.4,
+     4.3
+    ]
+   }
+  },
+  "Villa Larca": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.8,
+   "cuando": "2026-12-11 00:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.7,
+   "dias": {
+    "2026-12-08": [
+     1.4,
+     2.2
+    ],
+    "2026-12-09": [
+     7.1,
+     9.6
+    ],
+    "2026-12-10": [
+     7.4,
+     10.8
+    ]
+   }
+  },
+  "La Cumbrecita": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 6.7,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (24 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 24.4,
+   "dias": {
+    "2026-12-08": [
+     2.4,
+     1.1
+    ],
+    "2026-12-09": [
+     6.7,
+     12.3
+    ],
+    "2026-12-10": [
+     2.6,
+     4.8
+    ]
+   }
+  },
+  "Estación Juárez Celman": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.4,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.7,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     11.4,
+     24.3
+    ],
+    "2026-12-10": [
+     0.4,
+     0.4
+    ]
+   }
+  },
+  "Tala Huasi": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 4.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 47 de humedad, cuenca San Antonio / Carlos Paz)",
+   "lluvia_7d_mm": 8.7,
+   "dias": {
+    "2026-12-08": [
+     1.0,
+     1.1
+    ],
+    "2026-12-09": [
+     4.3,
+     9.0
+    ],
+    "2026-12-10": [
+     2.0,
+     2.0
+    ]
+   }
+  },
+  "La Serranita": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.1,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.3
+    ],
+    "2026-12-09": [
+     7.9,
+     16.3
+    ],
+    "2026-12-10": [
+     0.4,
+     0.5
+    ]
+   }
+  },
+  "Santa Ana": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 12.2,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.2,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.0
+    ],
+    "2026-12-09": [
+     12.2,
+     23.1
+    ],
+    "2026-12-10": [
+     9.6,
+     10.2
+    ]
+   }
+  },
+  "Las Calles": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.6,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.7
+    ],
+    "2026-12-09": [
+     9.1,
+     14.6
+    ],
+    "2026-12-10": [
+     2.4,
+     3.9
+    ]
+   }
+  },
+  "Paso Cabral": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.8,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 8.3,
+   "dias": {
+    "2026-12-08": [
+     1.1,
+     1.2
+    ],
+    "2026-12-09": [
+     9.8,
+     21.8
+    ],
+    "2026-12-10": [
+     0.9,
+     1.2
+    ]
+   }
+  },
+  "Papagayos": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.7,
+   "cuando": "2026-12-11 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 16.5,
+   "dias": {
+    "2026-12-08": [
+     0.6,
+     1.0
+    ],
+    "2026-12-09": [
+     6.3,
+     8.4
+    ],
+    "2026-12-10": [
+     7.6,
+     7.8
+    ]
+   }
+  },
+  "La Travesía": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.2,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.2,
+   "dias": {
+    "2026-12-08": [
+     2.3,
+     2.4
+    ],
+    "2026-12-09": [
+     10.2,
+     19.9
+    ],
+    "2026-12-10": [
+     0.9,
+     0.9
+    ]
+   }
+  },
+  "Villa la Rivera": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.4,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.2,
+   "dias": {
+    "2026-12-08": [
+     0.9,
+     0.9
+    ],
+    "2026-12-09": [
+     7.4,
+     18.2
+    ],
+    "2026-12-10": [
+     1.1,
+     1.1
+    ]
+   }
+  },
+  "San Esteban": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.1,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.3,
+   "dias": {
+    "2026-12-08": [
+     2.2,
+     2.3
+    ],
+    "2026-12-09": [
+     11.1,
+     24.7
+    ],
+    "2026-12-10": [
+     0.6,
+     1.1
+    ]
+   }
+  },
+  "Villa Elena": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.3,
+   "cuando": "2026-12-11 00:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.4,
+   "dias": {
+    "2026-12-08": [
+     1.4,
+     2.0
+    ],
+    "2026-12-09": [
+     7.1,
+     11.2
+    ],
+    "2026-12-10": [
+     6.9,
+     8.4
+    ]
+   }
+  },
+  "La Higuera": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 12.7,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.0,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.3
+    ],
+    "2026-12-09": [
+     12.7,
+     22.8
+    ],
+    "2026-12-10": [
+     3.7,
+     4.2
+    ]
+   }
+  },
+  "Colonia Hogar": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.9,
+   "cuando": "2026-12-09 05:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (17 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 17.3,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.5
+    ],
+    "2026-12-09": [
+     9.9,
+     21.1
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "El Sauce": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.7,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.1,
+   "dias": {
+    "2026-12-08": [
+     0.8,
+     0.9
+    ],
+    "2026-12-09": [
+     14.7,
+     25.7
+    ],
+    "2026-12-10": [
+     0.1,
+     0.2
+    ]
+   }
+  },
+  "Las Tapias": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.4,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.0,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.5
+    ],
+    "2026-12-09": [
+     10.4,
+     19.1
+    ],
+    "2026-12-10": [
+     1.6,
+     2.1
+    ]
+   }
+  },
+  "Los Sauces": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 12.3,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.6,
+   "dias": {
+    "2026-12-08": [
+     2.1,
+     2.2
+    ],
+    "2026-12-09": [
+     12.3,
+     25.3
+    ],
+    "2026-12-10": [
+     1.8,
+     1.9
+    ]
+   }
+  },
+  "Los Molinos": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.2,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.6,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     8.2,
+     19.9
+    ],
+    "2026-12-10": [
+     0.8,
+     0.9
+    ]
+   }
+  },
+  "Tala Cañada": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.2,
+   "cuando": "2026-12-10 15:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 16.5,
+   "dias": {
+    "2026-12-08": [
+     0.7,
+     0.7
+    ],
+    "2026-12-09": [
+     8.0,
+     14.5
+    ],
+    "2026-12-10": [
+     9.2,
+     12.6
+    ]
+   }
+  },
+  "Las Chacras Norte": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (23 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 23.1,
+   "dias": {
+    "2026-12-08": [
+     1.3,
+     1.4
+    ],
+    "2026-12-09": [
+     7.9,
+     15.9
+    ],
+    "2026-12-10": [
+     1.7,
+     1.9
+    ]
+   }
+  },
+  "Paso del Río Seco": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.1,
+   "cuando": "2026-12-10 23:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (5 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 4.7,
+   "dias": {
+    "2026-12-08": [
+     2.2,
+     2.4
+    ],
+    "2026-12-09": [
+     3.3,
+     5.6
+    ],
+    "2026-12-10": [
+     7.1,
+     7.3
+    ]
+   }
+  },
+  "Santa Isabel": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.6,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.2,
+   "dias": {
+    "2026-12-08": [
+     1.3,
+     1.4
+    ],
+    "2026-12-09": [
+     11.6,
+     23.0
+    ],
+    "2026-12-10": [
+     0.2,
+     0.2
+    ]
+   }
+  },
+  "San Roque": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.8,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 13.8,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.4
+    ],
+    "2026-12-09": [
+     7.8,
+     12.3
+    ],
+    "2026-12-10": [
+     0.9,
+     0.9
+    ]
+   }
+  },
+  "Luyaba": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.2,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.2,
+   "dias": {
+    "2026-12-08": [
+     2.3,
+     2.4
+    ],
+    "2026-12-09": [
+     10.2,
+     19.9
+    ],
+    "2026-12-10": [
+     0.9,
+     0.9
+    ]
+   }
+  },
+  "Intiyaco": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 5.8,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (21 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.0,
+   "dias": {
+    "2026-12-08": [
+     1.7,
+     0.7
+    ],
+    "2026-12-09": [
+     5.8,
+     12.2
+    ],
+    "2026-12-10": [
+     2.3,
+     3.4
+    ]
+   }
+  },
+  "Altautina": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (21 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 20.9,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.5
+    ],
+    "2026-12-09": [
+     9.9,
+     21.6
+    ],
+    "2026-12-10": [
+     2.2,
+     3.4
+    ]
+   }
+  },
+  "Dique Chico": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.3,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 8.6,
+   "dias": {
+    "2026-12-08": [
+     0.2,
+     0.2
+    ],
+    "2026-12-09": [
+     9.3,
+     19.8
+    ],
+    "2026-12-10": [
+     0.3,
+     0.3
+    ]
+   }
+  },
+  "El Corcovado": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.7,
+   "dias": {
+    "2026-12-08": [
+     1.4,
+     1.8
+    ],
+    "2026-12-09": [
+     9.9,
+     18.5
+    ],
+    "2026-12-10": [
+     1.2,
+     1.2
+    ]
+   }
+  },
+  "Taninga": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.0,
+   "dias": {
+    "2026-12-08": [
+     0.7,
+     0.7
+    ],
+    "2026-12-09": [
+     7.3,
+     13.0
+    ],
+    "2026-12-10": [
+     3.6,
+     4.1
+    ]
+   }
+  },
+  "El Tala": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.0,
+   "cuando": "2026-12-11 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (17 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 17.0,
+   "dias": {
+    "2026-12-08": [
+     0.9,
+     1.4
+    ],
+    "2026-12-09": [
+     6.0,
+     8.2
+    ],
+    "2026-12-10": [
+     4.3,
+     4.4
+    ]
+   }
+  },
+  "Paso de la Pampa": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 6.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (4 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 4.4,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.0
+    ],
+    "2026-12-09": [
+     6.3,
+     17.5
+    ],
+    "2026-12-10": [
+     1.2,
+     2.0
+    ]
+   }
+  },
+  "Villa San Antonio": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.2,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.5,
+   "dias": {
+    "2026-12-08": [
+     0.2,
+     0.2
+    ],
+    "2026-12-09": [
+     8.2,
+     20.3
+    ],
+    "2026-12-10": [
+     0.3,
+     0.3
+    ]
+   }
+  },
+  "Las Cañadas": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 16.5,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.7,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.1
+    ],
+    "2026-12-09": [
+     16.5,
+     23.3
+    ],
+    "2026-12-10": [
+     1.8,
+     2.4
+    ]
+   }
+  },
+  "Paraje San Pellegrino": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.9,
+   "cuando": "2026-12-09 05:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (17 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 17.3,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.5
+    ],
+    "2026-12-09": [
+     9.9,
+     21.1
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "La Carolina el Potosí": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.8,
+   "cuando": "2026-12-09 05:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.3,
+   "dias": {
+    "2026-12-08": [
+     1.8,
+     1.9
+    ],
+    "2026-12-09": [
+     8.8,
+     12.4
     ],
     "2026-12-10": [
      0.1,
@@ -939,646 +2859,502 @@
    }
   },
   "Agua de Crespin": {
-   "condicion": "normal",
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 5.8,
-   "cuando": "2026-12-09 07:00",
+   "max_3h_mm": 12.7,
+   "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.1,
+   "lluvia_7d_mm": 12.0,
    "dias": {
     "2026-12-08": [
-     2.0,
-     2.1
+     0.4,
+     0.3
     ],
     "2026-12-09": [
-     5.8,
-     8.2
+     12.7,
+     22.8
     ],
     "2026-12-10": [
-     2.3,
-     2.8
+     3.7,
+     4.2
     ]
    }
   },
   "San Javier Y Yacanto": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 6.3,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 23.3,
+   "suelo": "normal (25 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 24.7,
    "dias": {
     "2026-12-08": [
-     1.7,
-     3.7
+     3.8,
+     4.2
     ],
     "2026-12-09": [
-     6.3,
-     10.3
+     9.1,
+     16.2
     ],
     "2026-12-10": [
-     4.9,
-     8.9
+     3.7,
+     3.8
     ]
    }
   },
   "San José del Morro": {
-   "condicion": "atención",
+   "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 12.2,
-   "cuando": "2026-12-11 01:00",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-11 04:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.0,
+   "suelo": "normal (20 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 20.3,
    "dias": {
     "2026-12-08": [
-     3.0,
-     4.7
+     6.4,
+     7.5
     ],
     "2026-12-09": [
-     6.9,
-     11.4
+     6.7,
+     10.5
     ],
     "2026-12-10": [
-     5.6,
-     5.7
+     0.9,
+     0.9
     ]
    }
   },
   "General Paz": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 13.1,
-   "cuando": "2026-12-09 03:00",
+   "max_3h_mm": 17.2,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (11 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.0,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.4,
    "dias": {
     "2026-12-08": [
-     1.3,
-     2.2
+     0.3,
+     0.3
     ],
     "2026-12-09": [
-     13.1,
-     23.5
+     17.2,
+     33.2
     ],
     "2026-12-10": [
-     0.1,
-     0.1
+     0.0,
+     0.0
     ]
    }
   },
   "La Cumbre": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 12.5,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 11.0,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 13.8,
+   "lluvia_7d_mm": 14.2,
    "dias": {
     "2026-12-08": [
-     1.0,
-     1.5
+     1.4,
+     1.4
     ],
     "2026-12-09": [
-     12.5,
-     21.7
+     11.0,
+     22.7
     ],
     "2026-12-10": [
-     2.9,
-     3.9
+     1.4,
+     2.3
     ]
    }
   },
   "Estancia Vieja": {
-   "condicion": "atención",
+   "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 12.4,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 8.5,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.4,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.9,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.6
+     1.4,
+     1.5
     ],
     "2026-12-09": [
-     12.4,
-     20.8
+     8.5,
+     13.0
     ],
     "2026-12-10": [
-     4.1,
-     5.1
+     3.4,
+     3.7
     ]
    }
   },
   "Cerro de Oro": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 5.7,
-   "cuando": "2026-12-09 08:00",
+   "max_3h_mm": 7.6,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.0,
+   "lluvia_7d_mm": 18.7,
    "dias": {
     "2026-12-08": [
-     3.8,
-     4.3
+     2.6,
+     3.1
     ],
     "2026-12-09": [
-     5.7,
-     11.3
+     7.6,
+     16.6
     ],
     "2026-12-10": [
-     2.8,
-     4.5
+     1.9,
+     3.6
     ]
    }
   },
   "Chancaní": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 13.6,
-   "cuando": "2026-12-10 18:00",
+   "max_3h_mm": 12.7,
+   "cuando": "2026-12-09 01:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (18 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 17.8,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.8,
    "dias": {
     "2026-12-08": [
-     1.1,
-     2.0
+     0.6,
+     0.9
     ],
     "2026-12-09": [
-     7.8,
-     16.5
+     12.7,
+     18.1
     ],
     "2026-12-10": [
-     13.6,
-     15.0
+     2.7,
+     3.2
     ]
    }
   },
   "La Playa": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 10.1,
-   "cuando": "2026-12-09 07:00",
+   "max_3h_mm": 14.4,
+   "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.6,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.0,
    "dias": {
     "2026-12-08": [
-     2.3,
-     2.8
+     0.9,
+     0.3
     ],
     "2026-12-09": [
-     10.1,
-     14.8
+     14.4,
+     28.6
     ],
     "2026-12-10": [
-     4.9,
-     5.8
+     5.1,
+     6.2
     ]
    }
   },
   "Santa Rosa del Conlara": {
-   "condicion": "atención",
+   "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 16.6,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 8.7,
+   "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (29 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 29.4,
+   "lluvia_7d_mm": 29.2,
    "dias": {
     "2026-12-08": [
-     0.2,
-     0.2
+     3.8,
+     5.1
     ],
     "2026-12-09": [
-     16.6,
-     24.3
+     8.7,
+     15.6
     ],
     "2026-12-10": [
-     4.5,
-     6.1
+     3.3,
+     4.6
     ]
    }
   },
   "Falda del Carmen": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 3.9,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 5.3,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.4,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.2,
    "dias": {
     "2026-12-08": [
-     2.2,
-     3.1
+     2.0,
+     1.3
     ],
     "2026-12-09": [
-     3.9,
-     7.5
+     5.3,
+     9.3
     ],
     "2026-12-10": [
-     3.4,
-     4.0
+     0.9,
+     1.0
     ]
    }
   },
   "Villa de las Rosas": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 8.1,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 7.9,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.7,
+   "lluvia_7d_mm": 23.1,
    "dias": {
     "2026-12-08": [
-     1.0,
-     1.5
+     1.3,
+     1.4
     ],
     "2026-12-09": [
-     8.1,
-     13.5
+     7.9,
+     15.9
     ],
     "2026-12-10": [
-     2.4,
-     4.1
+     1.7,
+     1.9
     ]
    }
   },
   "El Durazno": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 9.4,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 5.8,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (11 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.2,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 8.6,
    "dias": {
     "2026-12-08": [
-     1.9,
-     3.0
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     9.4,
-     11.6
+     5.8,
+     14.2
     ],
     "2026-12-10": [
-     2.2,
-     4.3
+     0.8,
+     0.9
     ]
    }
   },
   "La Pampa": {
-   "condicion": "normal",
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 7.7,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 14.1,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 18.9,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.2,
    "dias": {
     "2026-12-08": [
-     0.9,
-     1.4
+     0.5,
+     0.6
     ],
     "2026-12-09": [
-     7.7,
-     13.9
+     14.1,
+     32.4
     ],
     "2026-12-10": [
-     0.1,
-     0.1
+     0.2,
+     0.2
     ]
    }
   },
   "Los Romeros": {
-   "condicion": "normal",
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 9.8,
-   "cuando": "2026-12-09 08:00",
+   "max_3h_mm": 10.0,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (25 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 25.5,
+   "lluvia_7d_mm": 24.7,
    "dias": {
     "2026-12-08": [
-     0.2,
-     0.3
+     0.6,
+     0.8
     ],
     "2026-12-09": [
-     9.8,
-     18.6
+     10.0,
+     20.4
     ],
     "2026-12-10": [
-     1.4,
-     2.4
+     1.0,
+     1.2
     ]
    }
   },
   "Quebrada de Luna": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 10.1,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 13.6,
+   "cuando": "2026-12-09 04:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.3,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 17.5,
    "dias": {
     "2026-12-08": [
-     2.2,
-     3.2
+     0.6,
+     0.7
     ],
     "2026-12-09": [
-     10.1,
-     18.0
+     13.6,
+     26.5
     ],
     "2026-12-10": [
-     1.0,
-     1.5
+     0.5,
+     0.7
     ]
    }
   },
   "La Cortadera": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 11.4,
-   "cuando": "2026-12-09 08:00",
+   "max_3h_mm": 17.1,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.1,
+   "lluvia_7d_mm": 15.7,
    "dias": {
     "2026-12-08": [
-     6.0,
-     6.3
+     0.3,
+     0.4
     ],
     "2026-12-09": [
-     11.4,
-     25.3
+     17.1,
+     24.0
     ],
     "2026-12-10": [
-     3.3,
-     5.0
+     1.7,
+     3.6
     ]
    }
   },
   "Las Palmas": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 10.9,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 13.6,
+   "cuando": "2026-12-09 04:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (25 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 24.6,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.0,
    "dias": {
     "2026-12-08": [
-     6.2,
-     2.7
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     10.9,
-     18.0
+     13.6,
+     25.9
     ],
     "2026-12-10": [
-     0.8,
-     0.9
+     0.3,
+     0.5
     ]
    }
   },
   "Pozo del Tala": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 3.9,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 5.3,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.4,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.2,
    "dias": {
     "2026-12-08": [
-     2.2,
-     3.1
+     2.0,
+     1.3
     ],
     "2026-12-09": [
-     3.9,
-     7.5
+     5.3,
+     9.3
     ],
     "2026-12-10": [
-     3.4,
-     4.0
+     0.9,
+     1.0
     ]
    }
   },
   "Isla de San Antonio": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 4.1,
-   "cuando": "2026-12-09 02:00",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 05:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (19 mm en los últimos 7 días)",
    "lluvia_7d_mm": 19.3,
    "dias": {
     "2026-12-08": [
-     1.8,
-     5.0
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     4.1,
-     9.4
+     9.1,
+     19.0
     ],
     "2026-12-10": [
-     0.1,
-     0.1
+     0.0,
+     0.0
     ]
    }
   },
   "Villa San Isidro": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 4.0,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 8.8,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.2,
+   "lluvia_7d_mm": 9.8,
    "dias": {
     "2026-12-08": [
-     1.3,
-     1.6
+     0.2,
+     0.2
     ],
     "2026-12-09": [
-     4.0,
-     7.9
-    ],
-    "2026-12-10": [
-     1.3,
-     1.5
-    ]
-   }
-  },
-  "Characato": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 7.8,
-   "cuando": "2026-12-09 07:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (24 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 23.9,
-   "dias": {
-    "2026-12-08": [
-     2.2,
-     2.2
-    ],
-    "2026-12-09": [
-     7.8,
-     12.5
-    ],
-    "2026-12-10": [
-     2.7,
-     3.6
-    ]
-   }
-  },
-  "Las Oscuras": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 11.4,
-   "cuando": "2026-12-09 08:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.1,
-   "dias": {
-    "2026-12-08": [
-     6.0,
-     6.3
-    ],
-    "2026-12-09": [
-     11.4,
-     25.3
-    ],
-    "2026-12-10": [
-     3.3,
-     5.0
-    ]
-   }
-  },
-  "Paraje Puesto del Gallo": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 18.1,
-   "cuando": "2026-12-09 04:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.9,
-   "dias": {
-    "2026-12-08": [
-     2.2,
-     2.9
-    ],
-    "2026-12-09": [
-     18.1,
-     25.8
-    ],
-    "2026-12-10": [
-     0.6,
-     0.9
-    ]
-   }
-  },
-  "Tres Árboles": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 14.0,
-   "cuando": "2026-12-09 07:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 13.6,
-   "dias": {
-    "2026-12-08": [
-     0.8,
-     1.1
-    ],
-    "2026-12-09": [
-     14.0,
-     18.5
-    ],
-    "2026-12-10": [
-     2.3,
-     3.0
-    ]
-   }
-  },
-  "Parque Calmayo": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 4.8,
-   "cuando": "2026-12-09 09:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.4,
-   "dias": {
-    "2026-12-08": [
-     2.6,
-     3.5
-    ],
-    "2026-12-09": [
-     4.8,
-     8.6
-    ],
-    "2026-12-10": [
-     2.3,
-     3.6
-    ]
-   }
-  },
-  "Copacabana": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 7.7,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 23.5,
-   "dias": {
-    "2026-12-08": [
-     2.5,
-     3.6
-    ],
-    "2026-12-09": [
-     7.7,
-     19.2
+     8.8,
+     19.9
     ],
     "2026-12-10": [
      0.3,
@@ -1586,95 +3362,239 @@
     ]
    }
   },
-  "Olivares de San Nicolás": {
+  "Characato": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 13.7,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 11.4,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.3,
+   "suelo": "normal (21 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.0,
    "dias": {
     "2026-12-08": [
-     2.1,
-     3.2
+     1.3,
+     1.1
     ],
     "2026-12-09": [
-     13.7,
+     11.4,
+     16.9
+    ],
+    "2026-12-10": [
+     4.9,
+     5.8
+    ]
+   }
+  },
+  "Las Oscuras": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 17.1,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.7,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.4
+    ],
+    "2026-12-09": [
+     17.1,
+     24.0
+    ],
+    "2026-12-10": [
+     1.7,
+     3.6
+    ]
+   }
+  },
+  "Paraje Puesto del Gallo": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.6,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 8.8,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     11.6,
+     25.9
+    ],
+    "2026-12-10": [
+     2.9,
+     3.2
+    ]
+   }
+  },
+  "Tres Árboles": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.8,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.8,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.0
+    ],
+    "2026-12-09": [
+     9.8,
+     17.9
+    ],
+    "2026-12-10": [
+     6.7,
+     7.0
+    ]
+   }
+  },
+  "Parque Calmayo": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.6,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.8,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.5
+    ],
+    "2026-12-09": [
+     8.6,
      19.4
     ],
     "2026-12-10": [
-     0.2,
-     0.3
+     0.8,
+     0.8
+    ]
+   }
+  },
+  "Copacabana": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.1,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (17 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 16.8,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     11.1,
+     24.4
+    ],
+    "2026-12-10": [
+     1.3,
+     1.3
+    ]
+   }
+  },
+  "Olivares de San Nicolás": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 17.3,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.3,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     17.3,
+     30.9
+    ],
+    "2026-12-10": [
+     0.6,
+     0.8
     ]
    }
   },
   "San Clemente": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 6.0,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 5.5,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.3,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.2,
    "dias": {
     "2026-12-08": [
-     2.7,
-     4.7
+     0.1,
+     0.0
     ],
     "2026-12-09": [
-     6.0,
-     11.0
+     5.5,
+     15.6
     ],
     "2026-12-10": [
-     4.2,
-     5.2
+     1.7,
+     2.9
     ]
    }
   },
   "Villa el Chacay": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 6.4,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 6.7,
+   "cuando": "2026-12-11 01:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.3,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 16.1,
    "dias": {
     "2026-12-08": [
-     1.4,
-     2.4
+     0.5,
+     0.5
     ],
     "2026-12-09": [
-     6.4,
-     7.3
+     3.8,
+     5.2
     ],
     "2026-12-10": [
-     0.7,
-     1.4
+     3.6,
+     3.6
     ]
    }
   },
   "Villa Tulumba": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 6.7,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 7.3,
+   "cuando": "2026-12-09 05:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (24 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 24.4,
+   "suelo": "normal (22 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.7,
    "dias": {
     "2026-12-08": [
-     2.3,
-     2.4
+     0.3,
+     0.3
     ],
     "2026-12-09": [
-     6.7,
-     13.3
+     7.3,
+     15.4
     ],
     "2026-12-10": [
      0.0,
@@ -1685,356 +3605,356 @@
   "Conlara": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 12.1,
-   "cuando": "2026-12-09 08:00",
+   "max_3h_mm": 11.3,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (26 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 26.4,
+   "lluvia_7d_mm": 26.1,
    "dias": {
     "2026-12-08": [
-     0.4,
-     0.5
+     2.8,
+     2.9
     ],
     "2026-12-09": [
-     12.1,
-     20.1
+     11.3,
+     21.8
     ],
     "2026-12-10": [
-     1.8,
-     2.7
+     0.7,
+     0.8
     ]
    }
   },
   "Los Talares": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 9.2,
-   "cuando": "2026-12-09 08:00",
+   "max_3h_mm": 7.3,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 17.3,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.0,
    "dias": {
     "2026-12-08": [
-     2.1,
-     3.0
+     0.7,
+     0.7
     ],
     "2026-12-09": [
-     9.2,
-     18.6
+     7.3,
+     13.0
     ],
     "2026-12-10": [
-     5.4,
-     5.7
+     3.6,
+     4.1
     ]
    }
   },
   "Capilla Vieja": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 5.4,
+   "max_3h_mm": 8.3,
    "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.4,
+   "lluvia_7d_mm": 11.6,
    "dias": {
     "2026-12-08": [
-     1.8,
-     3.4
+     0.3,
+     0.3
     ],
     "2026-12-09": [
-     5.4,
-     9.0
+     8.3,
+     13.9
     ],
     "2026-12-10": [
-     2.5,
-     3.5
+     1.1,
+     1.5
     ]
    }
   },
   "Las Bajadas": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 10.5,
+   "max_3h_mm": 11.1,
    "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 18.6,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.6,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.7
+     0.2,
+     0.2
     ],
     "2026-12-09": [
-     10.5,
-     13.5
+     11.1,
+     20.9
     ],
     "2026-12-10": [
-     1.3,
-     1.5
+     0.3,
+     0.3
     ]
    }
   },
   "Rumi Huasi": {
-   "condicion": "normal",
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 8.3,
-   "cuando": "2026-12-09 07:00",
+   "max_3h_mm": 10.7,
+   "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.1,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.5,
    "dias": {
     "2026-12-08": [
-     3.3,
-     3.7
+     1.3,
+     1.4
     ],
     "2026-12-09": [
-     8.3,
-     12.5
+     10.7,
+     23.7
     ],
     "2026-12-10": [
-     2.4,
-     3.5
+     4.7,
+     5.8
     ]
    }
   },
   "Villa Flor Serrana": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 12.4,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.4,
-   "dias": {
-    "2026-12-08": [
-     1.9,
-     2.6
-    ],
-    "2026-12-09": [
-     12.4,
-     20.8
-    ],
-    "2026-12-10": [
-     4.1,
-     5.1
-    ]
-   }
-  },
-  "El Carrizal": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 10.5,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 20.9,
-   "dias": {
-    "2026-12-08": [
-     2.1,
-     2.7
-    ],
-    "2026-12-09": [
-     10.5,
-     22.4
-    ],
-    "2026-12-10": [
-     0.1,
-     0.2
-    ]
-   }
-  },
-  "Piedras Amontonadas": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 18.7,
-   "cuando": "2026-12-09 07:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.9,
-   "dias": {
-    "2026-12-08": [
-     2.7,
-     2.8
-    ],
-    "2026-12-09": [
-     18.7,
-     23.3
-    ],
-    "2026-12-10": [
-     2.0,
-     3.2
-    ]
-   }
-  },
-  "San Vicente": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 8.4,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (13 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.7,
-   "dias": {
-    "2026-12-08": [
-     0.8,
-     1.3
-    ],
-    "2026-12-09": [
-     8.4,
-     15.3
-    ],
-    "2026-12-10": [
-     0.7,
-     0.9
-    ]
-   }
-  },
-  "La Paisanita": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 4.4,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (7 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 6.9,
-   "dias": {
-    "2026-12-08": [
-     1.9,
-     2.9
-    ],
-    "2026-12-09": [
-     4.4,
-     7.7
-    ],
-    "2026-12-10": [
-     3.0,
-     3.4
-    ]
-   }
-  },
-  "Villa Benegas": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 16.1,
-   "cuando": "2026-12-09 08:00",
+   "max_3h_mm": 8.5,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (11 mm en los últimos 7 días)",
    "lluvia_7d_mm": 10.9,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.5
+     1.4,
+     1.5
     ],
     "2026-12-09": [
-     16.1,
-     26.9
+     8.5,
+     13.0
     ],
     "2026-12-10": [
-     4.5,
-     5.5
+     3.4,
+     3.7
+    ]
+   }
+  },
+  "El Carrizal": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.1,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.2,
+   "dias": {
+    "2026-12-08": [
+     0.2,
+     0.2
+    ],
+    "2026-12-09": [
+     14.1,
+     26.7
+    ],
+    "2026-12-10": [
+     0.3,
+     0.3
+    ]
+   }
+  },
+  "Piedras Amontonadas": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 12.7,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.6,
+   "dias": {
+    "2026-12-08": [
+     2.6,
+     2.6
+    ],
+    "2026-12-09": [
+     12.7,
+     22.0
+    ],
+    "2026-12-10": [
+     12.3,
+     12.9
+    ]
+   }
+  },
+  "San Vicente": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.4,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.4,
+   "dias": {
+    "2026-12-08": [
+     0.7,
+     0.7
+    ],
+    "2026-12-09": [
+     9.4,
+     22.3
+    ],
+    "2026-12-10": [
+     0.3,
+     0.5
+    ]
+   }
+  },
+  "La Paisanita": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.5,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (6 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 6.4,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.2
+    ],
+    "2026-12-09": [
+     9.5,
+     19.7
+    ],
+    "2026-12-10": [
+     0.9,
+     1.3
+    ]
+   }
+  },
+  "Villa Benegas": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.0,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.5
+    ],
+    "2026-12-09": [
+     14.3,
+     23.4
+    ],
+    "2026-12-10": [
+     3.5,
+     5.4
     ]
    }
   },
   "La Poblacion": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 6.3,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 23.3,
+   "suelo": "normal (25 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 24.7,
    "dias": {
     "2026-12-08": [
-     1.7,
-     3.7
+     3.8,
+     4.2
     ],
     "2026-12-09": [
-     6.3,
-     10.3
+     9.1,
+     16.2
     ],
     "2026-12-10": [
-     4.9,
-     8.9
+     3.7,
+     3.8
     ]
    }
   },
   "Villa Parque Santa Ana": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 5.4,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 5.7,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.4,
+   "lluvia_7d_mm": 10.0,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.8
+     0.1,
+     0.2
     ],
     "2026-12-09": [
-     5.4,
-     11.9
+     5.7,
+     10.8
     ],
     "2026-12-10": [
-     1.6,
-     1.8
+     1.2,
+     1.2
     ]
    }
   },
   "Paraje Palo Parado": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 18.1,
-   "cuando": "2026-12-09 04:00",
+   "max_3h_mm": 11.6,
+   "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.9,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 8.8,
    "dias": {
     "2026-12-08": [
-     2.2,
-     2.9
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     18.1,
-     25.8
+     11.6,
+     25.9
     ],
     "2026-12-10": [
-     0.6,
-     0.9
+     2.9,
+     3.2
     ]
    }
   },
   "La Isabela": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 5.4,
-   "cuando": "2026-12-09 07:00",
+   "max_3h_mm": 9.8,
+   "cuando": "2026-12-09 04:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (25 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 24.6,
+   "suelo": "normal (23 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 22.8,
    "dias": {
     "2026-12-08": [
-     1.8,
-     1.9
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     5.4,
-     8.9
+     9.8,
+     23.7
     ],
     "2026-12-10": [
      0.1,
@@ -2043,190 +3963,118 @@
    }
   },
   "Jaime Peter": {
-   "condicion": "normal",
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 7.5,
-   "cuando": "2026-12-08 09:00",
+   "max_3h_mm": 12.3,
+   "cuando": "2026-12-09 04:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (26 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 26.0,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.4,
    "dias": {
     "2026-12-08": [
-     7.5,
-     2.7
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     6.5,
-     13.2
+     12.3,
+     23.1
     ],
     "2026-12-10": [
-     0.3,
-     0.5
+     0.2,
+     0.3
     ]
    }
   },
   "Sauce de los Quevedos": {
-   "condicion": "normal",
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 9.5,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 11.9,
+   "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (11 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.9,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.6,
    "dias": {
     "2026-12-08": [
-     1.7,
-     2.3
+     0.7,
+     0.7
     ],
     "2026-12-09": [
-     9.5,
-     14.8
+     11.9,
+     20.6
     ],
     "2026-12-10": [
-     6.4,
-     7.0
+     5.5,
+     7.2
     ]
    }
   },
   "Villa la Rancherita": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 4.4,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 9.5,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (7 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 6.9,
+   "suelo": "normal (6 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 6.4,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.9
+     0.1,
+     0.2
     ],
     "2026-12-09": [
-     4.4,
-     7.7
+     9.5,
+     19.7
     ],
     "2026-12-10": [
-     3.0,
-     3.4
+     0.9,
+     1.3
     ]
    }
   },
   "La Argentina": {
-   "condicion": "normal",
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 9.1,
-   "cuando": "2026-12-08 19:00",
+   "max_3h_mm": 12.1,
+   "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.2,
+   "suelo": "normal (26 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 26.4,
    "dias": {
     "2026-12-08": [
-     9.1,
-     11.7
+     3.6,
+     1.4
     ],
     "2026-12-09": [
-     7.7,
-     11.9
+     12.1,
+     22.5
     ],
     "2026-12-10": [
-     3.7,
-     4.5
+     7.2,
+     9.3
     ]
    }
   },
   "Villa Amancay": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 2.9,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 9.9,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.9,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.7,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.8
-    ],
-    "2026-12-09": [
-     2.9,
-     4.4
-    ],
-    "2026-12-10": [
      1.4,
-     2.9
-    ]
-   }
-  },
-  "El Medanito": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 13.0,
-   "cuando": "2026-12-08 19:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.0,
-   "dias": {
-    "2026-12-08": [
-     13.0,
-     13.4
+     1.8
     ],
     "2026-12-09": [
-     11.6,
-     23.6
-    ],
-    "2026-12-10": [
-     4.4,
-     8.6
-    ]
-   }
-  },
-  "San Miguel de los Ríos": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.9,
-   "cuando": "2026-12-09 09:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (13 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.6,
-   "dias": {
-    "2026-12-08": [
-     1.6,
-     3.1
-    ],
-    "2026-12-09": [
-     6.9,
-     11.2
-    ],
-    "2026-12-10": [
-     2.9,
-     4.1
-    ]
-   }
-  },
-  "Santa Rita": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.0,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.0,
-   "dias": {
-    "2026-12-08": [
-     0.8,
-     2.0
-    ],
-    "2026-12-09": [
-     6.0,
-     6.4
+     9.9,
+     18.5
     ],
     "2026-12-10": [
      1.2,
@@ -2234,407 +4082,119 @@
     ]
    }
   },
-  "Mussi": {
-   "condicion": "normal",
+  "El Medanito": {
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 8.1,
-   "cuando": "2026-12-10 17:00",
+   "max_3h_mm": 15.7,
+   "cuando": "2026-12-09 01:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 13.9,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.3,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.5
+    ],
+    "2026-12-09": [
+     15.7,
+     21.7
+    ],
+    "2026-12-10": [
+     2.6,
+     4.1
+    ]
+   }
+  },
+  "San Miguel de los Ríos": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.1,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.5,
+   "dias": {
+    "2026-12-08": [
+     0.2,
+     0.2
+    ],
+    "2026-12-09": [
+     7.1,
+     15.1
+    ],
+    "2026-12-10": [
+     1.3,
+     1.4
+    ]
+   }
+  },
+  "Santa Rita": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.4,
+   "cuando": "2026-12-11 01:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (21 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.2,
+   "dias": {
+    "2026-12-08": [
+     1.1,
+     1.2
+    ],
+    "2026-12-09": [
+     6.0,
+     7.0
+    ],
+    "2026-12-10": [
+     1.9,
+     1.9
+    ]
+   }
+  },
+  "Mussi": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.4,
    "dias": {
     "2026-12-08": [
      1.7,
-     3.0
+     1.8
     ],
     "2026-12-09": [
-     6.8,
-     14.9
+     10.3,
+     15.4
     ],
     "2026-12-10": [
-     8.1,
-     8.9
+     4.7,
+     5.0
     ]
    }
   },
   "La Perla": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 8.9,
-   "cuando": "2026-12-09 04:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.3,
-   "dias": {
-    "2026-12-08": [
-     2.0,
-     3.2
-    ],
-    "2026-12-09": [
-     8.9,
-     18.7
-    ],
-    "2026-12-10": [
-     1.4,
-     1.5
-    ]
-   }
-  },
-  "Jose de la Quintana": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 4.0,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.2,
-   "dias": {
-    "2026-12-08": [
-     1.3,
-     1.6
-    ],
-    "2026-12-09": [
-     4.0,
-     7.9
-    ],
-    "2026-12-10": [
-     1.3,
-     1.5
-    ]
-   }
-  },
-  "La Boca del Río": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 4.0,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.2,
-   "dias": {
-    "2026-12-08": [
-     1.3,
-     1.6
-    ],
-    "2026-12-09": [
-     4.0,
-     7.9
-    ],
-    "2026-12-10": [
-     1.3,
-     1.5
-    ]
-   }
-  },
-  "Villa la Merced": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 3.6,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (9 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 8.6,
-   "dias": {
-    "2026-12-08": [
-     3.3,
-     4.4
-    ],
-    "2026-12-09": [
-     3.6,
-     8.3
-    ],
-    "2026-12-10": [
-     2.1,
-     2.8
-    ]
-   }
-  },
-  "Unión de los Rios": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 4.7,
-   "cuando": "2026-12-11 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (11 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.5,
-   "dias": {
-    "2026-12-08": [
-     1.5,
-     3.4
-    ],
-    "2026-12-09": [
-     4.2,
-     6.1
-    ],
-    "2026-12-10": [
-     3.5,
-     5.2
-    ]
-   }
-  },
-  "Villa Albertina": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.6,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 20.8,
-   "dias": {
-    "2026-12-08": [
-     1.9,
-     2.5
-    ],
-    "2026-12-09": [
-     6.6,
-     13.2
-    ],
-    "2026-12-10": [
-     0.3,
-     0.4
-    ]
-   }
-  },
-  "Cañada Martel": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 8.0,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.7,
-   "dias": {
-    "2026-12-08": [
-     0.9,
-     1.7
-    ],
-    "2026-12-09": [
-     8.0,
-     15.2
-    ],
-    "2026-12-10": [
-     0.2,
-     0.3
-    ]
-   }
-  },
-  "Las Jarillas": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 7.5,
-   "cuando": "2026-12-09 04:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (percentil 55 de humedad, cuenca San Antonio / Carlos Paz)",
-   "lluvia_7d_mm": 8.2,
-   "dias": {
-    "2026-12-08": [
-     0.6,
-     2.0
-    ],
-    "2026-12-09": [
-     7.5,
-     13.6
-    ],
-    "2026-12-10": [
-     5.6,
-     6.1
-    ]
-   }
-  },
-  "Pueblito": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 8.1,
-   "cuando": "2026-12-09 09:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.7,
-   "dias": {
-    "2026-12-08": [
-     1.0,
-     1.5
-    ],
-    "2026-12-09": [
-     8.1,
-     13.5
-    ],
-    "2026-12-10": [
-     2.4,
-     4.1
-    ]
-   }
-  },
-  "Charbonier": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 10.1,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.7,
-   "dias": {
-    "2026-12-08": [
-     1.8,
-     2.4
-    ],
-    "2026-12-09": [
-     10.1,
-     19.8
-    ],
-    "2026-12-10": [
-     0.3,
-     0.5
-    ]
-   }
-  },
-  "Piedras Anchas": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.7,
-   "cuando": "2026-12-08 19:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 17.1,
-   "dias": {
-    "2026-12-08": [
-     6.7,
-     7.4
-    ],
-    "2026-12-09": [
-     6.0,
-     9.7
-    ],
-    "2026-12-10": [
-     2.6,
-     2.8
-    ]
-   }
-  },
-  "Guasapampa": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 10.1,
-   "cuando": "2026-12-09 07:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.6,
-   "dias": {
-    "2026-12-08": [
-     2.3,
-     2.8
-    ],
-    "2026-12-09": [
-     10.1,
-     14.8
-    ],
-    "2026-12-10": [
-     4.9,
-     5.8
-    ]
-   }
-  },
-  "San Geronimo": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 7.9,
-   "cuando": "2026-12-10 17:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.5,
-   "dias": {
-    "2026-12-08": [
-     2.5,
-     5.5
-    ],
-    "2026-12-09": [
-     6.3,
-     11.2
-    ],
-    "2026-12-10": [
-     7.9,
-     8.8
-    ]
-   }
-  },
-  "Villa Ciudad de America": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 4.9,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (6 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 5.8,
-   "dias": {
-    "2026-12-08": [
-     2.2,
-     3.8
-    ],
-    "2026-12-09": [
-     4.9,
-     10.6
-    ],
-    "2026-12-10": [
-     3.2,
-     4.0
-    ]
-   }
-  },
-  "Paraje las Chacras": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.0,
-   "cuando": "2026-12-09 08:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (18 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 18.0,
-   "dias": {
-    "2026-12-08": [
-     0.7,
-     1.4
-    ],
-    "2026-12-09": [
-     6.0,
-     10.8
-    ],
-    "2026-12-10": [
-     3.5,
-     4.9
-    ]
-   }
-  },
-  "El Gateado": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 11.4,
+   "max_3h_mm": 9.3,
    "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (7 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 7.4,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.4,
    "dias": {
     "2026-12-08": [
-     4.3,
-     5.4
+     0.2,
+     0.2
     ],
     "2026-12-09": [
-     11.4,
-     16.8
+     9.3,
+     16.4
     ],
     "2026-12-10": [
      0.6,
@@ -2642,863 +4202,215 @@
     ]
    }
   },
-  "San Javier": {
+  "Jose de la Quintana": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 6.3,
-   "cuando": "2026-12-09 09:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 23.3,
-   "dias": {
-    "2026-12-08": [
-     1.7,
-     3.7
-    ],
-    "2026-12-09": [
-     6.3,
-     10.3
-    ],
-    "2026-12-10": [
-     4.9,
-     8.9
-    ]
-   }
-  },
-  "Concarán": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 13.2,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (32 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 32.0,
-   "dias": {
-    "2026-12-08": [
-     1.0,
-     1.3
-    ],
-    "2026-12-09": [
-     13.2,
-     19.1
-    ],
-    "2026-12-10": [
-     6.7,
-     9.1
-    ]
-   }
-  },
-  "Loma Bola": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 5.8,
-   "cuando": "2026-12-09 08:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (20 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.6,
-   "dias": {
-    "2026-12-08": [
-     0.5,
-     0.8
-    ],
-    "2026-12-09": [
-     5.8,
-     9.6
-    ],
-    "2026-12-10": [
-     3.9,
-     4.6
-    ]
-   }
-  },
-  "Huascha": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 9.7,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.7,
-   "dias": {
-    "2026-12-08": [
-     2.1,
-     3.4
-    ],
-    "2026-12-09": [
-     9.7,
-     17.4
-    ],
-    "2026-12-10": [
-     0.1,
-     0.2
-    ]
-   }
-  },
-  "Villa del Carmen": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 11.7,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.5,
-   "dias": {
-    "2026-12-08": [
-     1.9,
-     2.4
-    ],
-    "2026-12-09": [
-     11.7,
-     13.9
-    ],
-    "2026-12-10": [
-     0.9,
-     1.5
-    ]
-   }
-  },
-  "Talaini": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.1,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.5,
-   "dias": {
-    "2026-12-08": [
-     5.6,
-     7.1
-    ],
-    "2026-12-09": [
-     6.1,
-     11.7
-    ],
-    "2026-12-10": [
-     3.4,
-     3.6
-    ]
-   }
-  },
-  "Alto Grande": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 14.5,
-   "cuando": "2026-12-09 08:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (27 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 26.6,
-   "dias": {
-    "2026-12-08": [
-     3.8,
-     7.5
-    ],
-    "2026-12-09": [
-     14.5,
-     23.4
-    ],
-    "2026-12-10": [
-     6.5,
-     7.1
-    ]
-   }
-  },
-  "Los Hornillos": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 10.7,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 8.8,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.2,
+   "lluvia_7d_mm": 9.8,
    "dias": {
     "2026-12-08": [
-     3.0,
-     4.4
-    ],
-    "2026-12-09": [
-     10.7,
-     18.8
-    ],
-    "2026-12-10": [
-     4.7,
-     6.2
-    ]
-   }
-  },
-  "San Antonio": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 10.5,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (30 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 29.7,
-   "dias": {
-    "2026-12-08": [
-     7.6,
-     5.5
-    ],
-    "2026-12-09": [
-     10.5,
-     17.3
-    ],
-    "2026-12-10": [
-     0.9,
-     1.4
-    ]
-   }
-  },
-  "Ischilín": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 5.1,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.2,
-   "dias": {
-    "2026-12-08": [
-     2.8,
-     2.6
-    ],
-    "2026-12-09": [
-     5.1,
-     8.7
-    ],
-    "2026-12-10": [
-     0.3,
-     0.3
-    ]
-   }
-  },
-  "Achiras": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 10.5,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.2,
-   "dias": {
-    "2026-12-08": [
-     2.2,
-     3.9
-    ],
-    "2026-12-09": [
-     10.5,
-     14.3
-    ],
-    "2026-12-10": [
      0.2,
      0.2
-    ]
-   }
-  },
-  "Los Cajones": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 18.1,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.6,
-   "dias": {
-    "2026-12-08": [
-     1.4,
-     2.9
     ],
     "2026-12-09": [
-     18.1,
-     32.8
-    ],
-    "2026-12-10": [
-     1.6,
-     2.3
-    ]
-   }
-  },
-  "Bialet Masse": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 14.8,
-   "cuando": "2026-12-09 04:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (percentil 77 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 15.4,
-   "dias": {
-    "2026-12-08": [
-     3.4,
-     5.1
-    ],
-    "2026-12-09": [
-     14.8,
-     20.2
-    ],
-    "2026-12-10": [
-     2.3,
-     2.9
-    ]
-   }
-  },
-  "Ischilín Viejo": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 5.1,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.2,
-   "dias": {
-    "2026-12-08": [
-     2.8,
-     2.6
-    ],
-    "2026-12-09": [
-     5.1,
-     8.7
+     8.8,
+     19.9
     ],
     "2026-12-10": [
      0.3,
-     0.3
+     0.4
     ]
    }
   },
-  "Las Manzanas": {
-   "condicion": "atención",
+  "La Boca del Río": {
+   "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 13.5,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 8.8,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.5,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.8,
    "dias": {
     "2026-12-08": [
-     1.4,
-     2.4
-    ],
-    "2026-12-09": [
-     13.5,
-     20.0
-    ],
-    "2026-12-10": [
      0.2,
-     0.3
+     0.2
+    ],
+    "2026-12-09": [
+     8.8,
+     19.9
+    ],
+    "2026-12-10": [
+     0.3,
+     0.4
     ]
    }
   },
-  "Pueblo Escondido": {
+  "Villa la Merced": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 5.8,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.0,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.6,
    "dias": {
     "2026-12-08": [
-     4.6,
-     6.3
+     0.3,
+     0.4
     ],
     "2026-12-09": [
-     5.8,
-     12.1
+     9.1,
+     18.7
     ],
     "2026-12-10": [
-     3.2,
-     6.8
+     0.8,
+     1.1
     ]
    }
   },
-  "Deán Funes": {
+  "Unión de los Rios": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 5.3,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (20 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 20.2,
-   "dias": {
-    "2026-12-08": [
-     2.4,
-     1.9
-    ],
-    "2026-12-09": [
-     5.3,
-     9.3
-    ],
-    "2026-12-10": [
-     0.0,
-     0.0
-    ]
-   }
-  },
-  "Iglesia Vieja": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 10.1,
-   "cuando": "2026-12-09 04:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.8,
-   "dias": {
-    "2026-12-08": [
-     5.1,
-     3.0
-    ],
-    "2026-12-09": [
-     10.1,
-     18.8
-    ],
-    "2026-12-10": [
-     1.2,
-     1.9
-    ]
-   }
-  },
-  "Cañada de Salas": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.1,
-   "cuando": "2026-12-09 05:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.5,
-   "dias": {
-    "2026-12-08": [
-     5.6,
-     7.1
-    ],
-    "2026-12-09": [
-     6.1,
-     11.7
-    ],
-    "2026-12-10": [
-     3.4,
-     3.6
-    ]
-   }
-  },
-  "Alcira Gigena": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 18.3,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (18 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 18.5,
-   "dias": {
-    "2026-12-08": [
-     1.5,
-     2.6
-    ],
-    "2026-12-09": [
-     18.3,
-     19.8
-    ],
-    "2026-12-10": [
-     0.2,
-     0.3
-    ]
-   }
-  },
-  "Alto de los Quebrachos": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 17.2,
-   "cuando": "2026-12-09 04:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (26 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 25.6,
-   "dias": {
-    "2026-12-08": [
-     5.0,
-     3.5
-    ],
-    "2026-12-09": [
-     17.2,
-     23.5
-    ],
-    "2026-12-10": [
-     3.2,
-     3.6
-    ]
-   }
-  },
-  "Berrotaran": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 2.6,
-   "cuando": "2026-12-11 07:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (9 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 9.3,
-   "dias": {
-    "2026-12-08": [
-     1.7,
-     2.5
-    ],
-    "2026-12-09": [
-     2.3,
-     3.3
-    ],
-    "2026-12-10": [
-     0.2,
-     0.3
-    ]
-   }
-  },
-  "Canteras el Sauce": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.4,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 9.0,
+   "cuando": "2026-12-10 22:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (11 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.7,
+   "lluvia_7d_mm": 11.2,
    "dias": {
     "2026-12-08": [
-     0.8,
-     1.7
+     1.6,
+     1.9
     ],
     "2026-12-09": [
-     6.4,
-     14.2
-    ],
-    "2026-12-10": [
-     0.6,
-     0.8
-    ]
-   }
-  },
-  "Canteras Quilpo": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 9.3,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.3,
-   "dias": {
-    "2026-12-08": [
-     1.0,
-     1.5
-    ],
-    "2026-12-09": [
-     9.3,
-     17.0
-    ],
-    "2026-12-10": [
-     0.3,
-     0.3
-    ]
-   }
-  },
-  "Chucul": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 12.7,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.8,
-   "dias": {
-    "2026-12-08": [
-     1.4,
-     2.3
-    ],
-    "2026-12-09": [
-     12.7,
-     12.8
-    ],
-    "2026-12-10": [
-     0.0,
-     0.0
-    ]
-   }
-  },
-  "Cienaga del Coro": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 8.3,
-   "cuando": "2026-12-09 07:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.1,
-   "dias": {
-    "2026-12-08": [
-     3.3,
-     3.7
-    ],
-    "2026-12-09": [
-     8.3,
-     12.5
-    ],
-    "2026-12-10": [
-     2.4,
-     3.5
-    ]
-   }
-  },
-  "Coronel Baigorria": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 14.9,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.2,
-   "dias": {
-    "2026-12-08": [
-     1.0,
-     2.4
-    ],
-    "2026-12-09": [
-     14.9,
-     15.4
-    ],
-    "2026-12-10": [
-     0.2,
-     0.2
-    ]
-   }
-  },
-  "Costa Azul": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 3.8,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (9 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 9.3,
-   "dias": {
-    "2026-12-08": [
-     2.4,
-     2.7
-    ],
-    "2026-12-09": [
-     3.8,
-     7.5
-    ],
-    "2026-12-10": [
-     1.8,
-     2.0
-    ]
-   }
-  },
-  "Despeñaderos": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 3.3,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (7 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 7.3,
-   "dias": {
-    "2026-12-08": [
-     1.2,
-     1.4
-    ],
-    "2026-12-09": [
-     3.3,
-     6.4
-    ],
-    "2026-12-10": [
-     0.8,
-     0.8
-    ]
-   }
-  },
-  "Dos Arroyos": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 10.7,
-   "cuando": "2026-12-09 09:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.2,
-   "dias": {
-    "2026-12-08": [
-     3.0,
-     4.4
-    ],
-    "2026-12-09": [
-     10.7,
-     18.8
-    ],
-    "2026-12-10": [
      4.7,
-     6.2
+     7.1
+    ],
+    "2026-12-10": [
+     9.0,
+     10.6
     ]
    }
   },
-  "El Brete": {
-   "condicion": "atención",
+  "Villa Albertina": {
+   "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 12.3,
+   "max_3h_mm": 9.1,
    "cuando": "2026-12-09 05:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (20 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 20.4,
-   "dias": {
-    "2026-12-08": [
-     2.0,
-     3.0
-    ],
-    "2026-12-09": [
-     12.3,
-     21.8
-    ],
-    "2026-12-10": [
-     0.1,
-     0.4
-    ]
-   }
-  },
-  "El Manzano": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 6.7,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.1,
+   "suelo": "normal (17 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 17.2,
    "dias": {
     "2026-12-08": [
      1.0,
-     2.5
+     1.0
     ],
     "2026-12-09": [
-     6.7,
-     19.4
+     9.1,
+     18.5
     ],
     "2026-12-10": [
-     0.4,
-     0.4
+     0.1,
+     0.1
     ]
    }
   },
-  "El Pantanillo": {
+  "Cañada Martel": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 10.7,
+   "max_3h_mm": 11.7,
    "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.2,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.4,
    "dias": {
     "2026-12-08": [
-     3.0,
-     4.4
+     1.3,
+     1.8
     ],
     "2026-12-09": [
-     10.7,
-     18.8
+     11.7,
+     25.9
     ],
     "2026-12-10": [
-     4.7,
-     6.2
+     0.1,
+     0.1
     ]
    }
   },
-  "El Rincon": {
+  "Las Jarillas": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 8.6,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 5.5,
+   "cuando": "2026-12-09 05:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.4,
+   "suelo": "normal (percentil 47 de humedad, cuenca San Antonio / Carlos Paz)",
+   "lluvia_7d_mm": 7.3,
    "dias": {
     "2026-12-08": [
-     3.2,
-     3.9
+     0.6,
+     0.6
     ],
     "2026-12-09": [
-     8.6,
-     16.9
+     5.5,
+     13.9
     ],
     "2026-12-10": [
-     1.1,
-     2.1
+     1.8,
+     1.9
     ]
    }
   },
-  "Elena": {
+  "Pueblito": {
    "condicion": "normal",
    "ahora": "normal",
    "max_3h_mm": 7.9,
-   "cuando": "2026-12-09 06:00",
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.8,
+   "lluvia_7d_mm": 23.1,
    "dias": {
     "2026-12-08": [
-     2.7,
-     4.2
+     1.3,
+     1.4
     ],
     "2026-12-09": [
      7.9,
-     9.1
+     15.9
     ],
     "2026-12-10": [
-     0.2,
-     0.2
+     1.7,
+     1.9
     ]
    }
   },
-  "Villa los Llanos Juarez Celman": {
+  "Charbonier": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 10.9,
+   "max_3h_mm": 11.9,
    "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (11 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.1,
+   "lluvia_7d_mm": 11.3,
    "dias": {
     "2026-12-08": [
-     2.5,
-     4.6
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     10.9,
-     17.3
+     11.9,
+     24.7
     ],
     "2026-12-10": [
      0.4,
@@ -3506,23 +4418,287 @@
     ]
    }
   },
-  "Estancia de Guadalupe": {
-   "condicion": "normal",
+  "Piedras Anchas": {
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 7.2,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 17.1,
+   "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.4,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.3,
+   "dias": {
+    "2026-12-08": [
+     1.4,
+     1.4
+    ],
+    "2026-12-09": [
+     17.1,
+     25.3
+    ],
+    "2026-12-10": [
+     2.7,
+     3.3
+    ]
+   }
+  },
+  "Guasapampa": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.4,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.0,
+   "dias": {
+    "2026-12-08": [
+     0.9,
+     0.3
+    ],
+    "2026-12-09": [
+     14.4,
+     28.6
+    ],
+    "2026-12-10": [
+     5.1,
+     6.2
+    ]
+   }
+  },
+  "San Geronimo": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.8,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (23 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 23.4,
+   "dias": {
+    "2026-12-08": [
+     1.2,
+     0.9
+    ],
+    "2026-12-09": [
+     9.8,
+     14.4
+    ],
+    "2026-12-10": [
+     3.9,
+     5.0
+    ]
+   }
+  },
+  "Villa Ciudad de America": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 6.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (4 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 4.4,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.0
+    ],
+    "2026-12-09": [
+     6.3,
+     17.5
+    ],
+    "2026-12-10": [
+     1.2,
+     2.0
+    ]
+   }
+  },
+  "Paraje las Chacras": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.3,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.0,
    "dias": {
     "2026-12-08": [
      2.0,
-     2.2
+     1.6
     ],
     "2026-12-09": [
-     7.2,
-     11.3
+     9.3,
+     21.1
+    ],
+    "2026-12-10": [
+     0.6,
+     1.1
+    ]
+   }
+  },
+  "El Gateado": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.4,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.7,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     11.4,
+     24.3
+    ],
+    "2026-12-10": [
+     0.4,
+     0.4
+    ]
+   }
+  },
+  "San Javier": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (25 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 24.7,
+   "dias": {
+    "2026-12-08": [
+     3.8,
+     4.2
+    ],
+    "2026-12-09": [
+     9.1,
+     16.2
+    ],
+    "2026-12-10": [
+     3.7,
+     3.8
+    ]
+   }
+  },
+  "Concarán": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 6.5,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (32 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 32.1,
+   "dias": {
+    "2026-12-08": [
+     3.4,
+     3.7
+    ],
+    "2026-12-09": [
+     6.5,
+     10.3
+    ],
+    "2026-12-10": [
+     3.6,
+     5.2
+    ]
+   }
+  },
+  "Loma Bola": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.2,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.2,
+   "dias": {
+    "2026-12-08": [
+     2.3,
+     2.4
+    ],
+    "2026-12-09": [
+     10.2,
+     19.9
+    ],
+    "2026-12-10": [
+     0.9,
+     0.9
+    ]
+   }
+  },
+  "Huascha": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 16.6,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.6,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.0
+    ],
+    "2026-12-09": [
+     16.6,
+     28.7
+    ],
+    "2026-12-10": [
+     0.2,
+     0.2
+    ]
+   }
+  },
+  "Villa del Carmen": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.0,
+   "cuando": "2026-12-11 01:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (17 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 17.1,
+   "dias": {
+    "2026-12-08": [
+     1.1,
+     1.3
+    ],
+    "2026-12-09": [
+     5.8,
+     7.8
+    ],
+    "2026-12-10": [
+     2.7,
+     2.9
+    ]
+   }
+  },
+  "Talaini": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 18.3,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.7,
+   "dias": {
+    "2026-12-08": [
+     0.8,
+     0.9
+    ],
+    "2026-12-09": [
+     18.3,
+     25.5
     ],
     "2026-12-10": [
      2.3,
@@ -3530,47 +4706,791 @@
     ]
    }
   },
-  "Las Caleras": {
+  "Alto Grande": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 4.0,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 8.4,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (8 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 7.8,
-   "dias": {
-    "2026-12-08": [
-     1.2,
-     1.7
-    ],
-    "2026-12-09": [
-     4.0,
-     5.1
-    ],
-    "2026-12-10": [
-     0.9,
-     1.4
-    ]
-   }
-  },
-  "Las Higueras": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 9.3,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (7 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 7.1,
+   "suelo": "normal (24 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 23.7,
    "dias": {
     "2026-12-08": [
      0.7,
      0.9
     ],
     "2026-12-09": [
-     9.3,
-     10.3
+     8.4,
+     18.9
+    ],
+    "2026-12-10": [
+     4.9,
+     6.2
+    ]
+   }
+  },
+  "Los Hornillos": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.6,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.7
+    ],
+    "2026-12-09": [
+     9.1,
+     14.6
+    ],
+    "2026-12-10": [
+     2.4,
+     3.9
+    ]
+   }
+  },
+  "San Antonio": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 17.0,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.2,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     17.0,
+     33.0
+    ],
+    "2026-12-10": [
+     0.4,
+     0.5
+    ]
+   }
+  },
+  "Ischilín": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.7,
+   "cuando": "2026-12-09 05:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.5,
+   "dias": {
+    "2026-12-08": [
+     1.9,
+     1.9
+    ],
+    "2026-12-09": [
+     9.7,
+     22.7
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Achiras": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.9,
+   "cuando": "2026-12-11 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.4,
+   "dias": {
+    "2026-12-08": [
+     1.5,
+     1.5
+    ],
+    "2026-12-09": [
+     5.9,
+     10.1
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Los Cajones": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (22 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.7,
+   "dias": {
+    "2026-12-08": [
+     2.5,
+     3.4
+    ],
+    "2026-12-09": [
+     11.9,
+     22.3
+    ],
+    "2026-12-10": [
+     0.8,
+     1.1
+    ]
+   }
+  },
+  "Bialet Masse": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.3,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 16.1,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.6
+    ],
+    "2026-12-09": [
+     10.3,
+     14.8
+    ],
+    "2026-12-10": [
+     0.9,
+     1.0
+    ]
+   }
+  },
+  "Ischilín Viejo": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.7,
+   "cuando": "2026-12-09 05:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.5,
+   "dias": {
+    "2026-12-08": [
+     1.9,
+     1.9
+    ],
+    "2026-12-09": [
+     9.7,
+     22.7
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "Las Manzanas": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.5,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.0,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.1
+    ],
+    "2026-12-09": [
+     14.5,
+     25.4
+    ],
+    "2026-12-10": [
+     0.2,
+     0.2
+    ]
+   }
+  },
+  "Pueblo Escondido": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.7,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (17 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 17.0,
+   "dias": {
+    "2026-12-08": [
+     1.3,
+     1.8
+    ],
+    "2026-12-09": [
+     7.7,
+     13.0
+    ],
+    "2026-12-10": [
+     3.6,
+     7.2
+    ]
+   }
+  },
+  "Deán Funes": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.0,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.0,
+   "dias": {
+    "2026-12-08": [
+     0.2,
+     0.0
+    ],
+    "2026-12-09": [
+     14.0,
+     24.4
+    ],
+    "2026-12-10": [
+     0.4,
+     0.4
+    ]
+   }
+  },
+  "Iglesia Vieja": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 12.6,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.2,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     12.6,
+     23.9
+    ],
+    "2026-12-10": [
+     1.8,
+     2.4
+    ]
+   }
+  },
+  "Cañada de Salas": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 18.3,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.7,
+   "dias": {
+    "2026-12-08": [
+     0.8,
+     0.9
+    ],
+    "2026-12-09": [
+     18.3,
+     25.5
+    ],
+    "2026-12-10": [
+     2.3,
+     2.7
+    ]
+   }
+  },
+  "Alcira Gigena": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-11 00:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.8,
+   "dias": {
+    "2026-12-08": [
+     0.6,
+     0.6
+    ],
+    "2026-12-09": [
+     6.5,
+     9.5
+    ],
+    "2026-12-10": [
+     5.9,
+     5.9
+    ]
+   }
+  },
+  "Alto de los Quebrachos": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 17.8,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 8.1,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     17.8,
+     32.7
+    ],
+    "2026-12-10": [
+     1.7,
+     2.0
+    ]
+   }
+  },
+  "Berrotaran": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 17.3,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.2,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.2
+    ],
+    "2026-12-09": [
+     17.3,
+     30.1
+    ],
+    "2026-12-10": [
+     0.8,
+     1.2
+    ]
+   }
+  },
+  "Canteras el Sauce": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.7,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.1,
+   "dias": {
+    "2026-12-08": [
+     0.8,
+     0.9
+    ],
+    "2026-12-09": [
+     14.7,
+     25.7
+    ],
+    "2026-12-10": [
+     0.1,
+     0.2
+    ]
+   }
+  },
+  "Canteras Quilpo": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.1,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.2,
+   "dias": {
+    "2026-12-08": [
+     0.8,
+     0.8
+    ],
+    "2026-12-09": [
+     8.1,
+     19.8
+    ],
+    "2026-12-10": [
+     0.1,
+     0.1
+    ]
+   }
+  },
+  "Chucul": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 6.7,
+   "cuando": "2026-12-09 06:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.7,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.0
+    ],
+    "2026-12-09": [
+     6.7,
+     12.0
+    ],
+    "2026-12-10": [
+     1.1,
+     1.1
+    ]
+   }
+  },
+  "Cienaga del Coro": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.7,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.5,
+   "dias": {
+    "2026-12-08": [
+     1.3,
+     1.4
+    ],
+    "2026-12-09": [
+     10.7,
+     23.7
+    ],
+    "2026-12-10": [
+     4.7,
+     5.8
+    ]
+   }
+  },
+  "Coronel Baigorria": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.5,
+   "cuando": "2026-12-11 01:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.4,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.4
+    ],
+    "2026-12-09": [
+     5.3,
+     7.5
+    ],
+    "2026-12-10": [
+     5.1,
+     5.1
+    ]
+   }
+  },
+  "Costa Azul": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 7.9,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.1,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.3
+    ],
+    "2026-12-09": [
+     7.9,
+     16.3
+    ],
+    "2026-12-10": [
+     0.4,
+     0.5
+    ]
+   }
+  },
+  "Despeñaderos": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 14.1,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (7 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 6.8,
+   "dias": {
+    "2026-12-08": [
+     0.2,
+     0.2
+    ],
+    "2026-12-09": [
+     14.1,
+     26.9
+    ],
+    "2026-12-10": [
+     0.2,
+     0.2
+    ]
+   }
+  },
+  "Dos Arroyos": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.6,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.7
+    ],
+    "2026-12-09": [
+     9.1,
+     14.6
+    ],
+    "2026-12-10": [
+     2.4,
+     3.9
+    ]
+   }
+  },
+  "El Brete": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 15.6,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.7,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     15.6,
+     27.8
+    ],
+    "2026-12-10": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "El Manzano": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.4,
+   "cuando": "2026-12-09 05:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.7,
+   "dias": {
+    "2026-12-08": [
+     1.6,
+     1.7
+    ],
+    "2026-12-09": [
+     11.4,
+     26.8
+    ],
+    "2026-12-10": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "El Pantanillo": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.1,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.6,
+   "dias": {
+    "2026-12-08": [
+     0.5,
+     0.7
+    ],
+    "2026-12-09": [
+     9.1,
+     14.6
+    ],
+    "2026-12-10": [
+     2.4,
+     3.9
+    ]
+   }
+  },
+  "El Rincon": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.9,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (20 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 20.3,
+   "dias": {
+    "2026-12-08": [
+     5.7,
+     6.0
+    ],
+    "2026-12-09": [
+     8.9,
+     20.2
+    ],
+    "2026-12-10": [
+     0.8,
+     0.8
+    ]
+   }
+  },
+  "Elena": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 12.9,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (23 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 22.8,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.5
+    ],
+    "2026-12-09": [
+     12.9,
+     20.6
+    ],
+    "2026-12-10": [
+     4.5,
+     6.5
+    ]
+   }
+  },
+  "Villa los Llanos Juarez Celman": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.3,
+   "cuando": "2026-12-09 09:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.5,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     8.3,
+     18.7
+    ],
+    "2026-12-10": [
+     0.1,
+     0.1
+    ]
+   }
+  },
+  "Estancia de Guadalupe": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 17.1,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.9,
+   "dias": {
+    "2026-12-08": [
+     3.5,
+     1.8
+    ],
+    "2026-12-09": [
+     17.1,
+     28.1
+    ],
+    "2026-12-10": [
+     3.3,
+     3.9
+    ]
+   }
+  },
+  "Las Caleras": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 10.4,
+   "cuando": "2026-12-09 02:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (7 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.5,
+   "dias": {
+    "2026-12-08": [
+     1.6,
+     1.6
+    ],
+    "2026-12-09": [
+     10.4,
+     21.2
+    ],
+    "2026-12-10": [
+     0.6,
+     0.6
+    ]
+   }
+  },
+  "Las Higueras": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 4.8,
+   "cuando": "2026-12-09 06:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (6 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 6.3,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     4.8,
+     8.7
     ],
     "2026-12-10": [
      0.1,
@@ -3581,24 +5501,24 @@
   "Las Playas": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 12.3,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 15.6,
+   "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (20 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 20.4,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.7,
    "dias": {
     "2026-12-08": [
-     2.0,
-     3.0
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     12.3,
-     21.8
+     15.6,
+     27.8
     ],
     "2026-12-10": [
-     0.1,
-     0.4
+     0.5,
+     0.5
     ]
    }
   },
@@ -3609,136 +5529,16 @@
    "cuando": "2026-12-09 05:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 20.8,
+   "suelo": "normal (20 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 20.3,
    "dias": {
     "2026-12-08": [
-     1.7,
-     2.5
+     1.2,
+     1.2
     ],
     "2026-12-09": [
      11.4,
-     13.4
-    ],
-    "2026-12-10": [
-     0.0,
-     0.0
-    ]
-   }
-  },
-  "Los Callejones": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 17.4,
-   "cuando": "2026-12-09 08:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.2,
-   "dias": {
-    "2026-12-08": [
-     1.1,
-     2.1
-    ],
-    "2026-12-09": [
-     17.4,
-     27.0
-    ],
-    "2026-12-10": [
-     3.4,
-     5.4
-    ]
-   }
-  },
-  "Los Cerrillos": {
-   "condicion": "lluvia fuerte",
-   "ahora": "atención",
-   "max_3h_mm": 23.2,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 18.7,
-   "dias": {
-    "2026-12-08": [
-     0.9,
-     1.8
-    ],
-    "2026-12-09": [
-     23.2,
-     35.9
-    ],
-    "2026-12-10": [
-     1.5,
-     2.7
-    ]
-   }
-  },
-  "Los Chañaritos": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 17.2,
-   "cuando": "2026-12-09 04:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (26 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 25.6,
-   "dias": {
-    "2026-12-08": [
-     5.0,
-     3.5
-    ],
-    "2026-12-09": [
-     17.2,
-     23.5
-    ],
-    "2026-12-10": [
-     3.2,
-     3.6
-    ]
-   }
-  },
-  "Los Cocos": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 12.5,
-   "cuando": "2026-12-09 06:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 13.8,
-   "dias": {
-    "2026-12-08": [
-     1.0,
-     1.5
-    ],
-    "2026-12-09": [
-     12.5,
-     21.7
-    ],
-    "2026-12-10": [
-     2.9,
-     3.9
-    ]
-   }
-  },
-  "Los Condores": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 5.0,
-   "cuando": "2026-12-09 10:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (9 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 8.6,
-   "dias": {
-    "2026-12-08": [
-     2.7,
-     3.2
-    ],
-    "2026-12-09": [
-     5.0,
-     5.7
+     17.3
     ],
     "2026-12-10": [
      0.1,
@@ -3746,23 +5546,143 @@
     ]
    }
   },
-  "Los Pozos": {
-   "condicion": "normal",
+  "Los Callejones": {
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 5.7,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 12.8,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (25 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 24.6,
+   "suelo": "normal (21 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.1,
    "dias": {
     "2026-12-08": [
-     3.8,
-     1.3
+     0.6,
+     1.1
     ],
     "2026-12-09": [
-     5.7,
-     10.0
+     12.8,
+     23.4
+    ],
+    "2026-12-10": [
+     1.0,
+     1.2
+    ]
+   }
+  },
+  "Los Cerrillos": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 8.8,
+   "cuando": "2026-12-09 01:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (17 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 17.4,
+   "dias": {
+    "2026-12-08": [
+     1.7,
+     2.5
+    ],
+    "2026-12-09": [
+     8.8,
+     21.5
+    ],
+    "2026-12-10": [
+     0.6,
+     1.1
+    ]
+   }
+  },
+  "Los Chañaritos": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 17.8,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 8.1,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     17.8,
+     32.7
+    ],
+    "2026-12-10": [
+     1.7,
+     2.0
+    ]
+   }
+  },
+  "Los Cocos": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.0,
+   "cuando": "2026-12-09 03:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.2,
+   "dias": {
+    "2026-12-08": [
+     1.4,
+     1.4
+    ],
+    "2026-12-09": [
+     11.0,
+     22.7
+    ],
+    "2026-12-10": [
+     1.4,
+     2.3
+    ]
+   }
+  },
+  "Los Condores": {
+   "condicion": "normal",
+   "ahora": "normal",
+   "max_3h_mm": 9.6,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.7,
+   "dias": {
+    "2026-12-08": [
+     0.3,
+     0.4
+    ],
+    "2026-12-09": [
+     9.6,
+     24.8
+    ],
+    "2026-12-10": [
+     0.6,
+     0.8
+    ]
+   }
+  },
+  "Los Pozos": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.5,
+   "cuando": "2026-12-09 10:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (21 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 20.6,
+   "dias": {
+    "2026-12-08": [
+     0.4,
+     0.1
+    ],
+    "2026-12-09": [
+     11.5,
+     25.5
     ],
     "2026-12-10": [
      0.0,
@@ -3773,68 +5693,20 @@
   "Malagueño": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 8.9,
-   "cuando": "2026-12-09 04:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.3,
-   "dias": {
-    "2026-12-08": [
-     2.0,
-     3.2
-    ],
-    "2026-12-09": [
-     8.9,
-     18.7
-    ],
-    "2026-12-10": [
-     1.4,
-     1.5
-    ]
-   }
-  },
-  "Media Naranja": {
-   "condicion": "normal",
-   "ahora": "normal",
-   "max_3h_mm": 9.9,
-   "cuando": "2026-12-09 04:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (20 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 20.4,
-   "dias": {
-    "2026-12-08": [
-     1.5,
-     2.4
-    ],
-    "2026-12-09": [
-     9.9,
-     18.5
-    ],
-    "2026-12-10": [
-     0.4,
-     0.7
-    ]
-   }
-  },
-  "Parque Norte": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 11.4,
+   "max_3h_mm": 9.3,
    "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (7 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 7.4,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.4,
    "dias": {
     "2026-12-08": [
-     4.3,
-     5.4
+     0.2,
+     0.2
     ],
     "2026-12-09": [
-     11.4,
-     16.8
+     9.3,
+     16.4
     ],
     "2026-12-10": [
      0.6,
@@ -3842,287 +5714,335 @@
     ]
    }
   },
+  "Media Naranja": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.2,
+   "cuando": "2026-12-09 08:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.9,
+   "dias": {
+    "2026-12-08": [
+     0.0,
+     0.0
+    ],
+    "2026-12-09": [
+     11.2,
+     23.5
+    ],
+    "2026-12-10": [
+     3.6,
+     3.7
+    ]
+   }
+  },
+  "Parque Norte": {
+   "condicion": "atención",
+   "ahora": "normal",
+   "max_3h_mm": 11.4,
+   "cuando": "2026-12-09 04:00",
+   "umbral_mm": 20.0,
+   "suelo_humedo": false,
+   "suelo": "normal (8 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 7.7,
+   "dias": {
+    "2026-12-08": [
+     0.1,
+     0.1
+    ],
+    "2026-12-09": [
+     11.4,
+     24.3
+    ],
+    "2026-12-10": [
+     0.4,
+     0.4
+    ]
+   }
+  },
   "Quebrada de los Pozos": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 8.1,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 7.9,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.7,
+   "lluvia_7d_mm": 23.1,
    "dias": {
     "2026-12-08": [
-     1.0,
-     1.5
+     1.3,
+     1.4
     ],
     "2026-12-09": [
-     8.1,
-     13.5
+     7.9,
+     15.9
     ],
     "2026-12-10": [
-     2.4,
-     4.1
+     1.7,
+     1.9
     ]
    }
   },
   "Rafael Garcia": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 4.7,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 9.0,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 9.9,
+   "lluvia_7d_mm": 9.7,
    "dias": {
     "2026-12-08": [
-     1.3,
-     1.7
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     4.7,
-     11.2
+     9.0,
+     20.1
     ],
     "2026-12-10": [
-     0.9,
-     1.0
+     1.6,
+     1.6
     ]
    }
   },
   "San Jose": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 17.4,
-   "cuando": "2026-12-09 08:00",
+   "max_3h_mm": 12.8,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.2,
+   "lluvia_7d_mm": 21.1,
    "dias": {
     "2026-12-08": [
-     1.1,
-     2.1
+     0.6,
+     1.1
     ],
     "2026-12-09": [
-     17.4,
-     27.0
+     12.8,
+     23.4
     ],
     "2026-12-10": [
-     3.4,
-     5.4
+     1.0,
+     1.2
     ]
    }
   },
   "San Pedro de Toyos": {
-   "condicion": "normal",
+   "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 5.2,
-   "cuando": "2026-12-08 09:00",
+   "max_3h_mm": 13.7,
+   "cuando": "2026-12-09 04:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.2,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.3,
    "dias": {
     "2026-12-08": [
-     5.2,
-     2.0
+     0.1,
+     0.0
     ],
     "2026-12-09": [
-     4.8,
-     7.9
+     13.7,
+     24.9
     ],
     "2026-12-10": [
-     0.2,
-     0.2
+     0.4,
+     0.4
     ]
    }
   },
   "Sinsacate": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 11.0,
-   "cuando": "2026-12-09 02:00",
+   "max_3h_mm": 16.3,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.3,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 11.9,
    "dias": {
     "2026-12-08": [
-     0.7,
-     1.8
+     1.2,
+     0.5
     ],
     "2026-12-09": [
-     11.0,
-     20.7
+     16.3,
+     39.2
     ],
     "2026-12-10": [
-     0.0,
-     0.0
+     0.4,
+     0.4
     ]
    }
   },
   "Tosno": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 15.0,
-   "cuando": "2026-12-09 07:00",
+   "max_3h_mm": 14.5,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.7,
+   "suelo": "normal (12 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 12.4,
    "dias": {
     "2026-12-08": [
-     2.1,
-     2.4
+     1.0,
+     1.0
     ],
     "2026-12-09": [
-     15.0,
-     19.9
+     14.5,
+     26.2
     ],
     "2026-12-10": [
-     2.9,
-     4.8
+     6.6,
+     7.5
     ]
    }
   },
   "Tuclame": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 10.5,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 10.6,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (20 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 20.5,
+   "suelo": "normal (13 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.0,
    "dias": {
     "2026-12-08": [
-     2.7,
-     2.4
+     0.2,
+     0.0
     ],
     "2026-12-09": [
-     10.5,
-     18.1
+     10.6,
+     21.1
     ],
     "2026-12-10": [
-     1.2,
-     2.9
+     4.0,
+     4.5
     ]
    }
   },
   "Villa Ciudad Parque los Reartes": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 3.3,
-   "cuando": "2026-12-08 18:00",
+   "max_3h_mm": 8.2,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (8 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 8.4,
+   "suelo": "normal (7 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 6.8,
    "dias": {
     "2026-12-08": [
-     3.3,
-     4.6
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     3.2,
-     7.0
+     8.2,
+     17.7
     ],
     "2026-12-10": [
-     3.0,
-     3.9
+     0.9,
+     1.3
     ]
    }
   },
   "Villa Cura Brochero": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 13.3,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 11.9,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.3,
+   "lluvia_7d_mm": 11.9,
    "dias": {
     "2026-12-08": [
-     2.5,
-     4.0
+     0.3,
+     0.3
     ],
     "2026-12-09": [
-     13.3,
-     22.6
+     11.9,
+     18.3
     ],
     "2026-12-10": [
-     3.4,
-     4.4
+     2.4,
+     4.3
     ]
    }
   },
   "Villa de Pocho": {
-   "condicion": "atención",
+   "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 10.7,
+   "max_3h_mm": 8.2,
    "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.3,
+   "suelo": "normal (19 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.3,
    "dias": {
     "2026-12-08": [
-     3.0,
-     4.3
+     0.7,
+     0.9
     ],
     "2026-12-09": [
-     10.7,
-     21.3
+     8.2,
+     18.9
     ],
     "2026-12-10": [
-     4.6,
-     5.6
+     2.8,
+     3.6
     ]
    }
   },
   "Villa del Prado": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 5.4,
-   "cuando": "2026-12-09 06:00",
+   "max_3h_mm": 5.7,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.4,
+   "lluvia_7d_mm": 10.0,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.8
+     0.1,
+     0.2
     ],
     "2026-12-09": [
-     5.4,
-     11.9
+     5.7,
+     10.8
     ],
     "2026-12-10": [
-     1.6,
-     1.8
+     1.2,
+     1.2
     ]
    }
   },
   "Villa Gutierrez": {
-   "condicion": "atención",
-   "ahora": "normal",
-   "max_3h_mm": 18.3,
-   "cuando": "2026-12-09 03:00",
+   "condicion": "lluvia fuerte",
+   "ahora": "atención",
+   "max_3h_mm": 20.6,
+   "cuando": "2026-12-09 04:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (18 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 17.6,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.2,
    "dias": {
     "2026-12-08": [
-     1.5,
-     2.4
+     0.5,
+     0.1
     ],
     "2026-12-09": [
-     18.3,
-     28.7
+     20.6,
+     39.2
     ],
     "2026-12-10": [
      0.1,
@@ -4133,168 +6053,168 @@
   "Villa Parque Siquiman": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 14.8,
-   "cuando": "2026-12-09 04:00",
+   "max_3h_mm": 10.3,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (percentil 77 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 15.4,
+   "suelo": "normal (percentil 68 de humedad, cuenca Cosquín)",
+   "lluvia_7d_mm": 16.1,
    "dias": {
     "2026-12-08": [
-     3.4,
-     5.1
+     0.5,
+     0.6
     ],
     "2026-12-09": [
-     14.8,
-     20.2
+     10.3,
+     14.8
     ],
     "2026-12-10": [
-     2.3,
-     2.9
+     0.9,
+     1.0
     ]
    }
   },
   "Villa Rio Icho Cruz": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 8.8,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 4.3,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (percentil 55 de humedad, cuenca San Antonio / Carlos Paz)",
-   "lluvia_7d_mm": 8.1,
+   "suelo": "normal (percentil 47 de humedad, cuenca San Antonio / Carlos Paz)",
+   "lluvia_7d_mm": 8.7,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.9
+     1.0,
+     1.1
     ],
     "2026-12-09": [
-     8.8,
-     16.0
+     4.3,
+     9.0
     ],
     "2026-12-10": [
-     3.4,
-     4.3
+     2.0,
+     2.0
     ]
    }
   },
   "Villa Rumipal": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 2.9,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 9.9,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.9,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.7,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.8
+     1.4,
+     1.8
     ],
     "2026-12-09": [
-     2.9,
-     4.4
+     9.9,
+     18.5
     ],
     "2026-12-10": [
-     1.4,
-     2.9
+     1.2,
+     1.2
     ]
    }
   },
   "Villa Santa Cruz del Lago": {
-   "condicion": "atención",
+   "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 12.4,
-   "cuando": "2026-12-09 05:00",
+   "max_3h_mm": 8.5,
+   "cuando": "2026-12-09 09:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.4,
+   "suelo": "normal (11 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.9,
    "dias": {
     "2026-12-08": [
-     1.9,
-     2.6
+     1.4,
+     1.5
     ],
     "2026-12-09": [
-     12.4,
-     20.8
+     8.5,
+     13.0
     ],
     "2026-12-10": [
-     4.1,
-     5.1
+     3.4,
+     3.7
     ]
    }
   },
   "Villa Sarmiento": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 14.9,
-   "cuando": "2026-12-09 08:00",
+   "max_3h_mm": 11.3,
+   "cuando": "2026-12-09 02:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (20 mm en los últimos 7 días)",
    "lluvia_7d_mm": 20.3,
    "dias": {
     "2026-12-08": [
-     0.8,
-     1.0
+     0.5,
+     0.5
     ],
     "2026-12-09": [
-     14.9,
-     24.6
+     11.3,
+     20.2
     ],
     "2026-12-10": [
-     1.9,
-     2.5
+     1.0,
+     1.1
     ]
    }
   },
   "Villa Yacanto": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 9.4,
-   "cuando": "2026-12-09 09:00",
+   "max_3h_mm": 5.8,
+   "cuando": "2026-12-09 03:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (11 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.2,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 8.6,
    "dias": {
     "2026-12-08": [
-     1.9,
-     3.0
+     0.0,
+     0.0
     ],
     "2026-12-09": [
-     9.4,
-     11.6
+     5.8,
+     14.2
     ],
     "2026-12-10": [
-     2.2,
-     4.3
+     0.8,
+     0.9
     ]
    }
   },
   "Las Peñas Sud": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 11.5,
-   "cuando": "2026-12-09 07:00",
+   "max_3h_mm": 12.3,
+   "cuando": "2026-12-09 08:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (33 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 32.9,
+   "lluvia_7d_mm": 32.8,
    "dias": {
     "2026-12-08": [
-     2.4,
-     5.0
+     0.4,
+     0.4
     ],
     "2026-12-09": [
-     11.5,
-     12.9
+     12.3,
+     25.5
     ],
     "2026-12-10": [
-     0.2,
-     0.2
+     2.0,
+     2.9
     ]
    }
   }
