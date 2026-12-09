@@ -1,60 +1,61 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-09 01:00",
+ "consultado": "2026-12-09 01:15",
  "radar": "RMA1",
- "observacion": "2026-12-09 00:47",
+ "observacion": "2026-12-09 01:06",
  "nucleos": [
   {
-   "lat": -32.756,
-   "lon": -64.9342,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 14.1
+   "lat": -32.596,
+   "lon": -64.7836,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 11.7
   },
   {
-   "lat": -32.8979,
-   "lon": -64.9235,
-   "dbz": 50,
-   "max_dbz": 50,
+   "lat": -32.1232,
+   "lon": -65.5259,
+   "dbz": 49,
+   "max_dbz": 49,
    "tope_km": 12.9
   },
   {
-   "lat": -32.676,
-   "lon": -64.7944,
+   "lat": -32.4446,
+   "lon": -65.3538,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -32.8004,
+   "lon": -64.633,
    "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 13.5
+   "max_dbz": 50,
+   "tope_km": 11.7
   }
  ],
  "cuencas": {},
  "localidades": {
   "Alpa Corral": {
-   "km": 5.8,
-   "max_dbz": 51,
-   "tope_km": 13.5,
+   "km": 10.0,
+   "max_dbz": 59,
+   "tope_km": 11.7,
    "cuenca_de": "Rio Barrancas",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Paso del Río Seco": {
-   "km": 26.9,
-   "max_dbz": 51,
-   "tope_km": 13.5,
+   "km": 32.3,
+   "max_dbz": 59,
+   "tope_km": 11.7,
    "cuenca_de": "Río de las Barrancas",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Santa Rita": {
-   "km": 43.4,
-   "max_dbz": 54,
-   "tope_km": 14.1,
+   "km": 44.0,
+   "max_dbz": 59,
+   "tope_km": 11.7,
    "cuenca_de": "Río Cuarto (Chocancharava)",
-   "nivel": "intensa"
-  },
-  "Unión de los Rios": {
-   "km": 3.2,
-   "max_dbz": 51,
-   "tope_km": 13.5,
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   }
  },
- "minutos": 13
+ "minutos": 10
 }
