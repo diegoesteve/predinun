@@ -1,9 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-09 11:30",
- "radar": null,
- "observacion": null,
- "nucleos": [],
+ "consultado": "2026-12-09 11:45",
+ "radar": "RMA17",
+ "observacion": "2026-12-09 11:33",
+ "nucleos": [
+  {
+   "lat": -32.1375,
+   "lon": -64.9787,
+   "dbz": 51,
+   "max_dbz": 57,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -32.3015,
+   "lon": -64.9457,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 8.8
+  }
+ ],
  "cuencas": {},
- "localidades": {}
+ "localidades": {
+  "Villa de Merlo": {
+   "km": 3.9,
+   "max_dbz": 51,
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo Piedras Blancas",
+   "nivel": "intensa"
+  },
+  "Luyaba": {
+   "km": 7.4,
+   "max_dbz": 57,
+   "tope_km": 12.9,
+   "cuenca_de": "Acc Privado",
+   "nivel": "muy intensa"
+  },
+  "Los Romeros": {
+   "km": 22.9,
+   "max_dbz": 57,
+   "tope_km": 12.9,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 13
 }
