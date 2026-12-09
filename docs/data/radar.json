@@ -1,148 +1,249 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-09 01:45",
+ "consultado": "2026-12-09 02:00",
  "radar": "RMA1",
- "observacion": "2026-12-09 01:33",
+ "observacion": "2026-12-09 01:42",
  "nucleos": [
   {
-   "lat": -32.5337,
+   "lat": -32.159,
    "lon": -65.3215,
    "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 14.1
+   "max_dbz": 60,
+   "tope_km": 13.5
   },
   {
-   "lat": -31.7199,
-   "lon": -64.3533,
+   "lat": -31.7828,
+   "lon": -65.2893,
    "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -32.5248,
-   "lon": -64.7191,
-   "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -32.8092,
-   "lon": -64.2565,
-   "dbz": 50,
-   "max_dbz": 50,
+   "max_dbz": 56,
    "tope_km": 17.0
   },
   {
-   "lat": -32.0158,
-   "lon": -65.3753,
-   "dbz": 50,
+   "lat": -31.7738,
+   "lon": -64.5039,
+   "dbz": 51,
    "max_dbz": 57,
-   "tope_km": 13.5
+   "tope_km": 11.7
   },
   {
-   "lat": -32.1947,
-   "lon": -65.4076,
+   "lat": -32.0069,
+   "lon": -64.4178,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.4535,
+   "lon": -64.8697,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -31.9173,
+   "lon": -64.3103,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.7558,
+   "lon": -64.3533,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.2573,
+   "lon": -65.3861,
    "dbz": 49,
-   "max_dbz": 52,
+   "max_dbz": 55,
    "tope_km": 12.9
   },
   {
-   "lat": -31.7289,
-   "lon": -65.5152,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -32.5871,
-   "lon": -64.6868,
+   "lat": -32.5515,
+   "lon": -65.3323,
    "dbz": 49,
    "max_dbz": 56,
    "tope_km": 11.7
   },
   {
-   "lat": -32.2662,
-   "lon": -65.4614,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -32.6493,
-   "lon": -64.6545,
+   "lat": -33.137,
+   "lon": -64.0951,
    "dbz": 49,
    "max_dbz": 52,
-   "tope_km": 11.7
+   "tope_km": 17.0
   },
   {
-   "lat": -32.1053,
-   "lon": -65.4399,
+   "lat": -32.5693,
+   "lon": -64.4071,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -31.7738,
+   "lon": -65.5474,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.8725,
+   "lon": -65.3538,
    "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 14.7
+   "max_dbz": 52,
+   "tope_km": 15.8
   },
   {
-   "lat": -31.8545,
-   "lon": -65.4291,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -33.022,
-   "lon": -64.2027,
+   "lat": -33.0574,
+   "lon": -64.1381,
    "dbz": 48,
    "max_dbz": 49,
-   "tope_km": 10.6
+   "tope_km": 17.0
+  },
+  {
+   "lat": -31.9263,
+   "lon": -64.4286,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.5515,
+   "lon": -64.7621,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 9.4
   }
  ],
  "cuencas": {},
  "localidades": {
   "La Cruz": {
-   "km": 32.7,
-   "max_dbz": 56,
-   "tope_km": 11.7,
+   "km": 34.5,
+   "max_dbz": 48,
+   "tope_km": 9.4,
    "cuenca_de": "Río de la Cruz",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
   "Rio de los Sauces": {
-   "km": 10.3,
-   "max_dbz": 56,
-   "tope_km": 11.7,
+   "km": 15.7,
+   "max_dbz": 48,
+   "tope_km": 9.4,
    "cuenca_de": "Rio De Los Sauces",
+   "nivel": "intensa"
+  },
+  "San Agustin": {
+   "km": 5.5,
+   "max_dbz": 55,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo San Agustin",
+   "nivel": "muy intensa"
+  },
+  "Potrero de Garay": {
+   "km": 4.1,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
+  },
+  "Anisacate": {
+   "km": 10.1,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
+  },
+  "Cañada del Sauce": {
+   "km": 22.8,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
+  },
+  "Villa los Aromos": {
+   "km": 6.8,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "cuenca_de": "Arroyo Los Quebrachos",
    "nivel": "muy intensa"
   },
   "Paso Cabral": {
-   "km": 26.1,
-   "max_dbz": 56,
-   "tope_km": 11.7,
+   "km": 29.0,
+   "max_dbz": 48,
+   "tope_km": 9.4,
    "cuenca_de": "Río de la Cruz",
+   "nivel": "intensa"
+  },
+  "Villa la Rivera": {
+   "km": 37.6,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
+  },
+  "Los Molinos": {
+   "km": 16.0,
+   "max_dbz": 55,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio Los Molinos",
    "nivel": "muy intensa"
   },
   "Dique Chico": {
-   "km": 3.3,
+   "km": 3.1,
    "max_dbz": 57,
-   "tope_km": 8.8,
+   "tope_km": 11.1,
    "nivel": "muy intensa"
   },
-  "Los Cajones": {
-   "km": 2.8,
-   "max_dbz": 57,
-   "tope_km": 13.5,
+  "La Cortadera": {
+   "km": 12.2,
+   "max_dbz": 56,
+   "tope_km": 17.0,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "Chucul": {
-   "km": 2.2,
-   "max_dbz": 49,
+  "Parque Calmayo": {
+   "km": 5.0,
+   "max_dbz": 55,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
+  },
+  "Villa la Rancherita": {
+   "km": 4.7,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "cuenca_de": "Arroyo El Parral",
+   "nivel": "muy intensa"
+  },
+  "Villa la Merced": {
+   "km": 4.6,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
+  },
+  "Villa Ciudad de America": {
+   "km": 3.0,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
+  },
+  "Pueblo Escondido": {
+   "km": 3.2,
+   "max_dbz": 56,
    "tope_km": 10.6,
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Costa Azul": {
-   "km": 3.9,
+   "km": 5.0,
    "max_dbz": 57,
-   "tope_km": 8.8,
+   "tope_km": 11.1,
    "nivel": "muy intensa"
+  },
+  "Elena": {
+   "km": 1.4,
+   "max_dbz": 52,
+   "tope_km": 11.1,
+   "nivel": "intensa"
   }
  },
- "minutos": 12
+ "minutos": 18
 }
