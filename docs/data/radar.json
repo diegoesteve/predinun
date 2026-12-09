@@ -1,61 +1,75 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-09 01:15",
+ "consultado": "2026-12-09 01:30",
  "radar": "RMA1",
- "observacion": "2026-12-09 01:06",
+ "observacion": "2026-12-09 01:15",
  "nucleos": [
   {
-   "lat": -32.596,
-   "lon": -64.7836,
-   "dbz": 51,
+   "lat": -32.5515,
+   "lon": -64.7298,
+   "dbz": 53,
    "max_dbz": 59,
    "tope_km": 11.7
   },
   {
-   "lat": -32.1232,
-   "lon": -65.5259,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 12.9
+   "lat": -31.8187,
+   "lon": -65.3861,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 10.6
   },
   {
-   "lat": -32.4446,
-   "lon": -65.3538,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 12.9
+   "lat": -32.4713,
+   "lon": -65.3323,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 13.5
   },
   {
-   "lat": -32.8004,
-   "lon": -64.633,
+   "lat": -32.7737,
+   "lon": -65.0633,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -32.6138,
+   "lon": -64.7298,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.159,
+   "lon": -65.4937,
    "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 11.7
+   "max_dbz": 51,
+   "tope_km": 12.9
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Alpa Corral": {
-   "km": 10.0,
-   "max_dbz": 59,
-   "tope_km": 11.7,
-   "cuenca_de": "Rio Barrancas",
-   "nivel": "muy intensa"
-  },
-  "Paso del Río Seco": {
+  "La Cruz": {
    "km": 32.3,
    "max_dbz": 59,
    "tope_km": 11.7,
-   "cuenca_de": "Río de las Barrancas",
+   "cuenca_de": "Río de la Cruz",
    "nivel": "muy intensa"
   },
-  "Santa Rita": {
-   "km": 44.0,
+  "Rio de los Sauces": {
+   "km": 12.7,
    "max_dbz": 59,
    "tope_km": 11.7,
-   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "muy intensa"
+  },
+  "Paso Cabral": {
+   "km": 26.4,
+   "max_dbz": 59,
+   "tope_km": 11.7,
+   "cuenca_de": "Río de la Cruz",
    "nivel": "muy intensa"
   }
  },
- "minutos": 10
+ "minutos": 16
 }
