@@ -1,53 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-09 00:15",
+ "consultado": "2026-12-09 00:30",
  "radar": "RMA1",
- "observacion": "2026-12-09 00:02",
+ "observacion": "2026-12-09 00:11",
  "nucleos": [
   {
-   "lat": -32.9068,
-   "lon": -65.4076,
+   "lat": -32.3911,
+   "lon": -64.9127,
    "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 14.7
+   "max_dbz": 55,
+   "tope_km": 10.6
   },
   {
-   "lat": -32.8802,
+   "lat": -32.7204,
    "lon": -64.8374,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.9245,
+   "lon": -64.7621,
    "dbz": 49,
-   "max_dbz": 54,
+   "max_dbz": 51,
    "tope_km": 12.9
+  },
+  {
+   "lat": -32.8447,
+   "lon": -64.8159,
+   "dbz": 47,
+   "max_dbz": 48,
+   "tope_km": 12.3
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Tilisarao": {
-   "km": 20.7,
-   "max_dbz": 51,
-   "tope_km": 14.7,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "Naschel": {
-   "km": 1.8,
-   "max_dbz": 51,
-   "tope_km": 14.7,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "Villa el Chacay": {
-   "km": 2.5,
-   "max_dbz": 54,
-   "tope_km": 12.9,
-   "nivel": "intensa"
-  },
   "Santa Rita": {
-   "km": 30.6,
-   "max_dbz": 54,
-   "tope_km": 12.9,
+   "km": 37.6,
+   "max_dbz": 55,
+   "tope_km": 11.1,
    "cuenca_de": "Río Cuarto (Chocancharava)",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   }
  },
- "minutos": 14
+ "minutos": 20
 }
