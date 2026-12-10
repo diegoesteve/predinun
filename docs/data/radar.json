@@ -1,10 +1,26 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 09:15",
- "radar": "RMA1",
- "observacion": "2026-12-10 08:43",
- "nucleos": [],
+ "consultado": "2026-12-10 09:30",
+ "radar": "RMA17",
+ "observacion": "2026-12-10 09:03",
+ "nucleos": [
+  {
+   "lat": -32.4561,
+   "lon": -64.8358,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -32.2104,
+   "lon": -64.9127,
+   "dbz": 47,
+   "max_dbz": 48,
+   "tope_km": 7.6
+  }
+ ],
  "cuencas": {},
  "localidades": {},
- "minutos": 33
+ "minutos": 28
 }
