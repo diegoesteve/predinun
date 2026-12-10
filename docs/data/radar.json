@@ -1,35 +1,36 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 16:45",
+ "consultado": "2026-12-10 17:00",
  "radar": "RMA1",
- "observacion": "2026-12-10 16:34",
+ "observacion": "2026-12-10 16:43",
  "nucleos": [
   {
-   "lat": -31.9173,
-   "lon": -64.7298,
-   "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 7.6
+   "lat": -31.7917,
+   "lon": -65.0203,
+   "dbz": 52,
+   "max_dbz": 60,
+   "tope_km": 11.1
   },
   {
-   "lat": -32.1322,
-   "lon": -65.1709,
+   "lat": -31.8994,
+   "lon": -64.7621,
    "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 6.4
+   "max_dbz": 56,
+   "tope_km": 7.0
   },
   {
-   "lat": -31.7828,
-   "lon": -64.9342,
-   "dbz": 49,
-   "max_dbz": 50,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -31.7828,
-   "lon": -64.8374,
+   "lat": -32.0248,
+   "lon": -64.9773,
    "dbz": 48,
-   "max_dbz": 52,
+   "max_dbz": 48,
+   "tope_km": 4.7,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -31.8007,
+   "lon": -64.7729,
+   "dbz": 48,
+   "max_dbz": 50,
    "tope_km": 5.3,
    "descartado": "tope bajo (5.3 km)"
   }
@@ -37,73 +38,51 @@
  "cuencas": {},
  "localidades": {
   "Los Reartes": {
-   "km": 14.4,
-   "max_dbz": 58,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio De Los Reartes",
+   "km": 14.9,
+   "max_dbz": 56,
+   "tope_km": 7.0,
+   "cuenca_de": "Río del Medio",
    "nivel": "muy intensa"
   },
   "Villa Dolores": {
-   "km": 25.0,
-   "max_dbz": 50,
-   "tope_km": 6.4,
+   "km": 18.5,
+   "max_dbz": 60,
+   "tope_km": 11.1,
    "cuenca_de": "Arroyo De Las Tapias",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Villa Berna": {
-   "km": 0.5,
-   "max_dbz": 58,
-   "tope_km": 7.6,
+   "km": 3.7,
+   "max_dbz": 56,
+   "tope_km": 7.0,
    "nivel": "muy intensa"
   },
   "Nono": {
-   "km": 4.9,
-   "max_dbz": 50,
-   "tope_km": 6.4,
-   "cuenca_de": "Río Chico de Nono",
-   "nivel": "intensa"
-  },
-  "La Cumbrecita": {
-   "km": 4.6,
-   "max_dbz": 58,
-   "tope_km": 7.6,
+   "km": 3.7,
+   "max_dbz": 60,
+   "tope_km": 11.1,
    "nivel": "muy intensa"
   },
-  "Las Calles": {
-   "km": 1.8,
-   "max_dbz": 50,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo Los Algarrobos",
-   "nivel": "intensa"
-  },
-  "Los Romeros": {
-   "km": 4.8,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "Capilla Vieja": {
-   "km": 12.0,
-   "max_dbz": 58,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio De Los Reartes",
+  "La Cumbrecita": {
+   "km": 1.0,
+   "max_dbz": 56,
+   "tope_km": 7.0,
    "nivel": "muy intensa"
   },
   "La Boca del Río": {
-   "km": 31.0,
-   "max_dbz": 58,
-   "tope_km": 7.6,
+   "km": 33.5,
+   "max_dbz": 56,
+   "tope_km": 7.0,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 24.2,
-   "max_dbz": 58,
-   "tope_km": 7.6,
+   "km": 26.2,
+   "max_dbz": 56,
+   "tope_km": 7.0,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   }
  },
- "minutos": 11
+ "minutos": 17
 }
