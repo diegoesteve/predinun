@@ -1,54 +1,19 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 02:15",
+ "consultado": "2026-12-10 02:30",
  "radar": "RMA17",
- "observacion": "2026-12-10 01:51",
+ "observacion": "2026-12-10 02:07",
  "nucleos": [
   {
-   "lat": -32.3742,
-   "lon": -64.9457,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -32.1375,
-   "lon": -64.9897,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 8.2
+   "lat": -32.5196,
+   "lon": -64.8908,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
  "cuencas": {},
- "localidades": {
-  "Carpintería": {
-   "km": 6.6,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "La Travesía": {
-   "km": 5.5,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "cuenca_de": "Arroyo de la Cal",
-   "nivel": "intensa"
-  },
-  "Cerro de Oro": {
-   "km": 3.5,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "Los Romeros": {
-   "km": 21.8,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  }
- },
- "minutos": 25
+ "localidades": {},
+ "minutos": 23
 }
