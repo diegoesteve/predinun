@@ -1,38 +1,40 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 19:45",
- "radar": "RMA1",
- "observacion": "2026-12-10 19:16",
+ "consultado": "2026-12-10 20:00",
+ "radar": "RMA16",
+ "observacion": "2026-12-10 19:44",
  "nucleos": [
   {
-   "lat": -32.2215,
-   "lon": -65.1602,
+   "lat": -33.2219,
+   "lon": -65.0663,
    "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 6.4
+   "max_dbz": 57,
+   "tope_km": 4.7,
+   "descartado": "tope bajo (4.7 km)"
   },
   {
-   "lat": -32.0338,
-   "lon": -65.0633,
+   "lat": -32.7139,
+   "lon": -65.5632,
    "dbz": 48,
-   "max_dbz": 53,
-   "tope_km": 6.4
+   "max_dbz": 52,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -33.3846,
+   "lon": -64.5363,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -32.5135,
+   "lon": -65.3313,
+   "dbz": 47,
+   "max_dbz": 50,
+   "tope_km": 11.7
   }
  ],
  "cuencas": {},
- "localidades": {
-  "San Javier Y Yacanto": {
-   "km": 3.4,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "nivel": "intensa"
-  },
-  "La Poblacion": {
-   "km": 4.9,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "nivel": "intensa"
-  }
- },
- "minutos": 29
+ "localidades": {},
+ "minutos": 17
 }
