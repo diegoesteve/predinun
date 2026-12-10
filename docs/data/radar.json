@@ -1,67 +1,61 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 16:15",
+ "consultado": "2026-12-10 16:30",
  "radar": "RMA1",
- "observacion": "2026-12-10 15:58",
+ "observacion": "2026-12-10 16:16",
  "nucleos": [
   {
-   "lat": -31.9083,
-   "lon": -65.0848,
-   "dbz": 50,
-   "max_dbz": 56,
+   "lat": -31.9263,
+   "lon": -64.8482,
+   "dbz": 48,
+   "max_dbz": 52,
    "tope_km": 6.4
   },
   {
-   "lat": -32.2573,
-   "lon": -65.3968,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -31.8814,
-   "lon": -64.8912,
+   "lat": -32.3019,
+   "lon": -65.2893,
    "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 8.2
+   "max_dbz": 50,
+   "tope_km": 7.6
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa Dolores": {
-   "km": 5.5,
-   "max_dbz": 56,
+  "Los Reartes": {
+   "km": 25.5,
+   "max_dbz": 52,
    "tope_km": 6.4,
-   "cuenca_de": "Arroyo De Las Tapias",
-   "nivel": "muy intensa"
+   "cuenca_de": "Rio De Los Reartes",
+   "nivel": "intensa"
   },
-  "Potrero de Garay": {
-   "km": 30.9,
-   "max_dbz": 51,
-   "tope_km": 8.2,
-   "cuenca_de": "Rio San Pedro",
+  "Intiyaco": {
+   "km": 12.7,
+   "max_dbz": 52,
+   "tope_km": 6.4,
+   "cuenca_de": "Río de los Reartes",
+   "nivel": "intensa"
+  },
+  "Capilla Vieja": {
+   "km": 23.1,
+   "max_dbz": 52,
+   "tope_km": 6.4,
+   "cuenca_de": "Rio De Los Reartes",
    "nivel": "intensa"
   },
   "La Boca del Río": {
-   "km": 45.3,
-   "max_dbz": 51,
-   "tope_km": 8.2,
+   "km": 42.1,
+   "max_dbz": 52,
+   "tope_km": 6.4,
    "cuenca_de": "Río de los Molinos",
    "nivel": "intensa"
   },
   "Villa la Merced": {
-   "km": 37.4,
-   "max_dbz": 51,
-   "tope_km": 8.2,
+   "km": 34.8,
+   "max_dbz": 52,
+   "tope_km": 6.4,
    "cuenca_de": "Río de los Molinos",
    "nivel": "intensa"
-  },
-  "Quebrada de los Pozos": {
-   "km": 4.6,
-   "max_dbz": 56,
-   "tope_km": 6.4,
-   "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 14
 }
