@@ -1,57 +1,72 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 18:15",
+ "consultado": "2026-12-10 18:30",
  "radar": "RMA1",
- "observacion": "2026-12-10 18:04",
+ "observacion": "2026-12-10 18:13",
  "nucleos": [
   {
-   "lat": -31.9711,
-   "lon": -65.0848,
+   "lat": -31.989,
+   "lon": -65.0418,
    "dbz": 51,
-   "max_dbz": 55,
+   "max_dbz": 51,
    "tope_km": 6.4
   },
   {
-   "lat": -32.3733,
-   "lon": -65.1602,
-   "dbz": 49,
+   "lat": -31.8994,
+   "lon": -65.1494,
+   "dbz": 51,
    "max_dbz": 51,
-   "tope_km": 7.0
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 12.6,
-   "max_dbz": 55,
+   "km": 7.1,
+   "max_dbz": 51,
    "tope_km": 6.4,
    "cuenca_de": "Rio De Los Sauces",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
+  },
+  "Sauce Arriba": {
+   "km": 2.1,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
   },
   "Chuchiras": {
-   "km": 2.6,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "nivel": "muy intensa"
-  },
-  "Las Tapias": {
-   "km": 2.0,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "nivel": "muy intensa"
-  },
-  "Santa Rosa del Conlara": {
-   "km": 4.2,
+   "km": 3.9,
    "max_dbz": 51,
-   "tope_km": 7.0,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo Chuchiras",
+   "nivel": "intensa"
+  },
+  "San Javier Y Yacanto": {
+   "km": 4.7,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  },
+  "Villa de las Rosas": {
+   "km": 4.8,
+   "max_dbz": 51,
+   "tope_km": 6.4,
    "nivel": "intensa"
   },
   "Pueblito": {
-   "km": 3.4,
-   "max_dbz": 55,
+   "km": 1.2,
+   "max_dbz": 51,
    "tope_km": 6.4,
-   "nivel": "muy intensa"
+   "cuenca_de": "Arroyo Hondo",
+   "nivel": "intensa"
+  },
+  "San Javier": {
+   "km": 3.5,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "nivel": "intensa"
   }
  },
- "minutos": 11
+ "minutos": 17
 }
