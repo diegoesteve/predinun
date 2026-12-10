@@ -1,26 +1,46 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 15:00",
+ "consultado": "2026-12-10 15:15",
  "radar": "RMA1",
- "observacion": "2026-12-10 14:46",
+ "observacion": "2026-12-10 15:04",
  "nucleos": [
   {
-   "lat": -32.0248,
-   "lon": -65.3,
-   "dbz": 52,
+   "lat": -32.0517,
+   "lon": -65.3968,
+   "dbz": 51,
    "max_dbz": 58,
-   "tope_km": 12.9
+   "tope_km": null
+  },
+  {
+   "lat": -31.8456,
+   "lon": -64.902,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
+  "Villa Dolores": {
+   "km": 24.1,
+   "max_dbz": 54,
+   "tope_km": 8.2,
+   "cuenca_de": "Arroyo De Las Tapias",
+   "nivel": "intensa"
+  },
+  "Las Calles": {
+   "km": 6.6,
+   "max_dbz": 54,
+   "tope_km": 8.2,
+   "cuenca_de": "Arroyo Las Heritas",
+   "nivel": "intensa"
+  },
   "Los Cajones": {
-   "km": 7.5,
+   "km": 2.2,
    "max_dbz": 58,
-   "tope_km": 12.9,
-   "cuenca_de": "sin nombre",
+   "tope_km": null,
    "nivel": "muy intensa"
   }
  },
- "minutos": 14
+ "minutos": 11
 }
