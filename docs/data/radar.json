@@ -1,71 +1,27 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 18:45",
+ "consultado": "2026-12-10 19:00",
  "radar": "RMA1",
- "observacion": "2026-12-10 18:31",
+ "observacion": "2026-12-10 18:49",
  "nucleos": [
   {
-   "lat": -31.9532,
-   "lon": -65.0418,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 8.2
+   "lat": -31.8994,
+   "lon": -64.8374,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -31.8635,
-   "lon": -64.9342,
-   "dbz": 49,
-   "max_dbz": 56,
-   "tope_km": 6.4
+   "lat": -31.9621,
+   "lon": -64.9557,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
  "cuencas": {},
- "localidades": {
-  "Villa Dolores": {
-   "km": 20.5,
-   "max_dbz": 56,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo De Las Tapias",
-   "nivel": "muy intensa"
-  },
-  "Las Rabonas": {
-   "km": 3.0,
-   "max_dbz": 56,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo El Perchel",
-   "nivel": "muy intensa"
-  },
-  "Las Tapias": {
-   "km": 5.1,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "cuenca_de": "Rio De Los Sauces",
-   "nivel": "muy intensa"
-  },
-  "Las Chacras Norte": {
-   "km": 2.2,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "nivel": "muy intensa"
-  },
-  "Villa de las Rosas": {
-   "km": 0.8,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "nivel": "muy intensa"
-  },
-  "Pueblito": {
-   "km": 3.8,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "nivel": "muy intensa"
-  },
-  "Quebrada de los Pozos": {
-   "km": 4.2,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "nivel": "muy intensa"
-  }
- },
- "minutos": 14
+ "localidades": {},
+ "minutos": 11
 }
