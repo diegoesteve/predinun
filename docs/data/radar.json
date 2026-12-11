@@ -1,18 +1,40 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 03:00",
+ "consultado": "2026-12-11 03:15",
  "radar": "RMA1",
- "observacion": "2026-12-11 02:42",
+ "observacion": "2026-12-11 02:51",
  "nucleos": [
   {
-   "lat": -29.9794,
-   "lon": -64.4501,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 8.8
+   "lat": -31.8635,
+   "lon": -64.7191,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 19
+ "localidades": {
+  "Los Reartes": {
+   "km": 11.0,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "cuenca_de": "Río del Medio",
+   "nivel": "intensa"
+  },
+  "La Boca del Río": {
+   "km": 28.9,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "intensa"
+  },
+  "Villa la Merced": {
+   "km": 21.1,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 25
 }
