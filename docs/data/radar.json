@@ -1,45 +1,62 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 23:15",
+ "consultado": "2026-12-10 23:30",
  "radar": "RMA1",
- "observacion": "2026-12-10 23:03",
+ "observacion": "2026-12-10 23:12",
  "nucleos": [
   {
-   "lat": -30.1987,
-   "lon": -64.0951,
-   "dbz": 52,
-   "max_dbz": 60,
-   "tope_km": 8.8
+   "lat": -30.2261,
+   "lon": -64.0198,
+   "dbz": 49,
+   "max_dbz": 57,
+   "tope_km": 9.4
   },
   {
-   "lat": -31.3779,
-   "lon": -64.945,
+   "lat": -31.432,
+   "lon": -64.8697,
    "dbz": 48,
-   "max_dbz": 51,
+   "max_dbz": 49,
    "tope_km": 7.0
+  },
+  {
+   "lat": -30.1348,
+   "lon": -64.0951,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -32.6493,
+   "lon": -64.3533,
+   "dbz": 46,
+   "max_dbz": 46,
+   "tope_km": 3.5,
+   "descartado": "tope bajo (3.5 km)"
   }
  ],
  "cuencas": {},
  "localidades": {
-  "San Carlos Minas": {
-   "km": 26.0,
-   "max_dbz": 51,
+  "Villa de Soto": {
+   "km": 65.1,
+   "max_dbz": 49,
    "tope_km": 7.0,
-   "cuenca_de": "Noguinet",
+   "cuenca_de": "Río Soto",
    "nivel": "intensa"
   },
-  "Tala Cañada": {
-   "km": 3.8,
-   "max_dbz": 51,
+  "Cruz de Caña": {
+   "km": 39.6,
+   "max_dbz": 49,
    "tope_km": 7.0,
+   "cuenca_de": "Río San Guillermo",
    "nivel": "intensa"
   },
-  "San Geronimo": {
-   "km": 3.3,
-   "max_dbz": 51,
+  "Bañado de Soto": {
+   "km": 69.9,
+   "max_dbz": 49,
    "tope_km": 7.0,
+   "cuenca_de": "San Guillermo De Soto",
    "nivel": "intensa"
   }
  },
- "minutos": 12
+ "minutos": 18
 }
