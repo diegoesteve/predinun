@@ -1,68 +1,88 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 01:00",
+ "consultado": "2026-12-11 01:15",
  "radar": "RMA1",
- "observacion": "2026-12-11 00:43",
+ "observacion": "2026-12-11 01:02",
  "nucleos": [
   {
-   "lat": -30.772,
-   "lon": -64.4501,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 7.6
+   "lat": -31.5941,
+   "lon": -65.0311,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 8.2
   },
   {
-   "lat": -30.6631,
-   "lon": -64.4609,
-   "dbz": 50,
-   "max_dbz": 56,
+   "lat": -30.463,
+   "lon": -64.4824,
+   "dbz": 49,
+   "max_dbz": 51,
    "tope_km": 7.0
   },
   {
-   "lat": -30.8083,
-   "lon": -64.3533,
+   "lat": -30.8536,
+   "lon": -64.3318,
    "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -30.8264,
-   "lon": -64.6115,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "max_dbz": 51,
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
  "localidades": {
-  "San Marcos Sierras": {
-   "km": 17.3,
-   "max_dbz": 57,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio San Marcos Sierra",
-   "nivel": "muy intensa"
+  "Jesús María": {
+   "km": 22.9,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "cuenca_de": "Jesus Maria",
+   "nivel": "intensa"
   },
-  "Santa Isabel": {
-   "km": 8.6,
-   "max_dbz": 57,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Seco (Quebrada de Luna)",
-   "nivel": "muy intensa"
+  "Villa Dolores": {
+   "km": 38.1,
+   "max_dbz": 53,
+   "tope_km": 8.2,
+   "cuenca_de": "Arroyo De Las Tapias",
+   "nivel": "intensa"
   },
-  "Quebrada de Luna": {
-   "km": 3.4,
-   "max_dbz": 57,
-   "tope_km": 7.6,
-   "nivel": "muy intensa"
+  "San Lorenzo": {
+   "km": 7.5,
+   "max_dbz": 53,
+   "tope_km": 8.2,
+   "cuenca_de": "Río Panaholma",
+   "nivel": "intensa"
   },
-  "Copacabana": {
-   "km": 4.9,
-   "max_dbz": 56,
+  "Panaholma": {
+   "km": 2.7,
+   "max_dbz": 53,
+   "tope_km": 8.2,
+   "cuenca_de": "Río Panaholma",
+   "nivel": "intensa"
+  },
+  "Mina Clavero": {
+   "km": 15.7,
+   "max_dbz": 53,
+   "tope_km": 8.2,
+   "cuenca_de": "Panaholma",
+   "nivel": "intensa"
+  },
+  "Colonia Hogar": {
+   "km": 5.3,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo del Pozo",
+   "nivel": "intensa"
+  },
+  "Jaime Peter": {
+   "km": 3.9,
+   "max_dbz": 51,
    "tope_km": 7.0,
-   "nivel": "muy intensa"
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "San Pedro de Toyos": {
+   "km": 3.4,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "nivel": "intensa"
   }
  },
- "minutos": 17
+ "minutos": 14
 }
