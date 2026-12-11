@@ -1,101 +1,89 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 05:00",
+ "consultado": "2026-12-11 05:15",
  "radar": "RMA1",
- "observacion": "2026-12-11 04:50",
+ "observacion": "2026-12-11 04:59",
  "nucleos": [
   {
-   "lat": -31.1071,
-   "lon": -64.2565,
-   "dbz": 51,
-   "max_dbz": 56,
+   "lat": -31.1342,
+   "lon": -64.2242,
+   "dbz": 52,
+   "max_dbz": 62,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -30.7992,
+   "lon": -64.6222,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -30.7992,
+   "lon": -64.4394,
+   "dbz": 48,
+   "max_dbz": 53,
    "tope_km": 7.6
   },
   {
-   "lat": -31.2968,
-   "lon": -65.1494,
-   "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -31.2697,
-   "lon": -64.7944,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -30.554,
-   "lon": -64.3856,
+   "lat": -30.4903,
+   "lon": -64.0736,
    "dbz": 48,
-   "max_dbz": 52,
+   "max_dbz": 48,
    "tope_km": 10.6
   },
   {
-   "lat": -30.5904,
-   "lon": -64.1596,
+   "lat": -30.5358,
+   "lon": -64.4609,
    "dbz": 48,
-   "max_dbz": 54,
-   "tope_km": 10.0
+   "max_dbz": 52,
+   "tope_km": 8.2
   },
   {
-   "lat": -30.4721,
-   "lon": -64.278,
+   "lat": -30.4994,
+   "lon": -64.3318,
    "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
+   "max_dbz": 50,
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Salsipuedes": {
-   "km": 4.9,
-   "max_dbz": 56,
+  "San Marcos Sierras": {
+   "km": 18.5,
+   "max_dbz": 53,
    "tope_km": 7.6,
-   "nivel": "muy intensa"
-  },
-  "San Carlos Minas": {
-   "km": 12.0,
-   "max_dbz": 50,
-   "tope_km": 9.4,
-   "cuenca_de": "Jaime",
+   "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "intensa"
   },
-  "Cañada de Rio Pinto": {
-   "km": 12.7,
-   "max_dbz": 52,
-   "tope_km": 10.6,
-   "cuenca_de": "sin nombre",
+  "Santa Isabel": {
+   "km": 9.0,
+   "max_dbz": 53,
+   "tope_km": 7.6,
+   "cuenca_de": "Río Seco (Quebrada de Luna)",
    "nivel": "intensa"
   },
   "General Paz": {
-   "km": 11.2,
-   "max_dbz": 56,
-   "tope_km": 7.6,
+   "km": 7.6,
+   "max_dbz": 62,
+   "tope_km": 8.2,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "Characato": {
-   "km": 15.3,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "cuenca_de": "Río Ávalos",
+  "Quebrada de Luna": {
+   "km": 5.6,
+   "max_dbz": 53,
+   "tope_km": 7.6,
+   "cuenca_de": "Río Seco (Quebrada de Luna)",
    "nivel": "intensa"
   },
-  "Ischilín": {
-   "km": 3.7,
+  "Jaime Peter": {
+   "km": 12.2,
    "max_dbz": 52,
-   "tope_km": 10.6,
-   "nivel": "intensa"
-  },
-  "Cañada de Salas": {
-   "km": 3.8,
-   "max_dbz": 50,
-   "tope_km": 9.4,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   }
  },
- "minutos": 11
+ "minutos": 16
 }
