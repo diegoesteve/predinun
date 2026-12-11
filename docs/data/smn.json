@@ -1,7 +1,99 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-11 15:00",
+ "consultado": "2026-12-11 15:15",
  "alertas": [
+  {
+   "id": "2026_12_11_1752_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-12-11T17:52:00-03:00",
+   "hasta": "2026-12-11T19:52:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
+   "zona": "CHACO: MAYOR L.  J.  FONTANA - TAPENAGA. SANTA FE: 9 DE JULIO - GRAL OBLIGADO - VERA.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_11_1752_cap_es.xml",
+   "desde_local": "11/12 17:52",
+   "hasta_local": "11/12 19:52",
+   "localidades": 6,
+   "poligonos": [
+    [
+     [
+      -60.8,
+      -28.16
+     ],
+     [
+      -59.91,
+      -27.72
+     ],
+     [
+      -59.43,
+      -27.98
+     ],
+     [
+      -59.56,
+      -28.42
+     ],
+     [
+      -60.56,
+      -28.55
+     ],
+     [
+      -60.8,
+      -28.16
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "2026_12_11_1801_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
+   "desde": "2026-12-11T18:01:00-03:00",
+   "hasta": "2026-12-11T20:01:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "zona": "CORDOBA: ISCHILIN - RIO PRIMERO - RIO SECO - SAN JUSTO - SOBREMONTE - TOTORAL - TULUMBA.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_11_1801_cap_es.xml",
+   "desde_local": "11/12 18:01",
+   "hasta_local": "11/12 20:01",
+   "localidades": 3,
+   "poligonos": [
+    [
+     [
+      -64.79,
+      -30.06
+     ],
+     [
+      -64.46,
+      -29.9
+     ],
+     [
+      -63.1,
+      -30.06
+     ],
+     [
+      -62.8,
+      -30.45
+     ],
+     [
+      -63.14,
+      -30.86
+     ],
+     [
+      -63.89,
+      -30.51
+     ],
+     [
+      -64.79,
+      -30.06
+     ]
+    ]
+   ]
+  },
   {
    "id": "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_50",
    "tipo": "alerta",
@@ -14203,6 +14295,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_28"
   ],
   "San José de las Salinas": [
+   "2026_12_11_1801_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_31",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_31",
    "CAP_20261211141455_Tormenta_Patagonia_alertas_alertas_28",
@@ -14215,6 +14308,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_28"
   ],
   "Villa Quilino": [
+   "2026_12_11_1801_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_31",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_31",
    "CAP_20261211141455_Tormenta_Patagonia_alertas_alertas_28",
@@ -14233,6 +14327,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_28"
   ],
   "Isla de San Antonio": [
+   "2026_12_11_1801_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_31",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_31",
    "CAP_20261211141455_Tormenta_Patagonia_alertas_alertas_28",
@@ -15275,6 +15370,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_25"
   ],
   "Cañada Ombú": [
+   "2026_12_11_1752_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_50",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_26",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_50",
@@ -15339,6 +15435,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_25"
   ],
   "Golondrina": [
+   "2026_12_11_1752_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_50",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_26",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_50",
@@ -15419,6 +15516,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_25"
   ],
   "Los Amores": [
+   "2026_12_11_1752_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_50",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_26",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_50",
@@ -15435,6 +15533,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_25"
   ],
   "Los Tábanos": [
+   "2026_12_11_1752_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_50",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_26",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_50",
@@ -15531,6 +15630,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_25"
   ],
   "Villa Ana": [
+   "2026_12_11_1752_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_50",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_26",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_50",
@@ -15539,6 +15639,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_25"
   ],
   "Villa Guillermina": [
+   "2026_12_11_1752_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_50",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_26",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_50",
