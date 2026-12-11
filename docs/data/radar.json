@@ -1,69 +1,68 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 00:45",
+ "consultado": "2026-12-11 01:00",
  "radar": "RMA1",
- "observacion": "2026-12-11 00:34",
+ "observacion": "2026-12-11 00:43",
  "nucleos": [
   {
-   "lat": -30.7357,
-   "lon": -64.5147,
-   "dbz": 53,
-   "max_dbz": 62,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.6267,
-   "lon": -64.4178,
+   "lat": -30.772,
+   "lon": -64.4501,
    "dbz": 51,
-   "max_dbz": 54,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "max_dbz": 57,
+   "tope_km": 7.6
   },
   {
-   "lat": -31.9532,
-   "lon": -64.7944,
+   "lat": -30.6631,
+   "lon": -64.4609,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -30.8083,
+   "lon": -64.3533,
    "dbz": 49,
-   "max_dbz": 51,
+   "max_dbz": 49,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -30.016,
-   "lon": -64.2027,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.7811,
-   "lon": -64.6868,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 8.8
+   "lat": -30.8264,
+   "lon": -64.6115,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
  "cuencas": {},
  "localidades": {
   "San Marcos Sierras": {
-   "km": 12.2,
-   "max_dbz": 62,
-   "tope_km": 8.2,
+   "km": 17.3,
+   "max_dbz": 57,
+   "tope_km": 7.6,
    "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "muy intensa"
   },
-  "Quebrada de Luna": {
-   "km": 4.5,
-   "max_dbz": 62,
-   "tope_km": 8.2,
+  "Santa Isabel": {
+   "km": 8.6,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "cuenca_de": "Río Seco (Quebrada de Luna)",
    "nivel": "muy intensa"
   },
-  "Charbonier": {
-   "km": 6.1,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
+  "Quebrada de Luna": {
+   "km": 3.4,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "nivel": "muy intensa"
+  },
+  "Copacabana": {
+   "km": 4.9,
+   "max_dbz": 56,
+   "tope_km": 7.0,
    "nivel": "muy intensa"
   }
  },
- "minutos": 11
+ "minutos": 17
 }
