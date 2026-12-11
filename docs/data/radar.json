@@ -1,25 +1,45 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 04:00",
+ "consultado": "2026-12-11 04:15",
  "radar": "RMA1",
- "observacion": "2026-12-11 03:46",
+ "observacion": "2026-12-11 03:55",
  "nucleos": [
   {
-   "lat": -30.4539,
-   "lon": -64.8051,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 10.6
+   "lat": -30.5904,
+   "lon": -64.7621,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 11.7
   },
   {
-   "lat": -30.217,
-   "lon": -63.9122,
-   "dbz": 48,
-   "max_dbz": 49,
-   "tope_km": 7.0
+   "lat": -30.554,
+   "lon": -64.3641,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 15
+ "localidades": {
+  "Cañada de Rio Pinto": {
+   "km": 12.7,
+   "max_dbz": 53,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Huascha": {
+   "km": 2.5,
+   "max_dbz": 56,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
+  },
+  "Ischilín": {
+   "km": 3.1,
+   "max_dbz": 53,
+   "tope_km": 8.2,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 20
 }
