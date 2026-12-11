@@ -1,7 +1,51 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-11 13:00",
+ "consultado": "2026-12-11 13:15",
  "alertas": [
+  {
+   "id": "2026_12_11_1555_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-12-11T15:55:00-03:00",
+   "hasta": "2026-12-11T16:55:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
+   "zona": "SANTA FE: 9 DE JULIO - VERA.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_11_1555_cap_es.xml",
+   "desde_local": "11/12 15:55",
+   "hasta_local": "11/12 16:55",
+   "localidades": 5,
+   "poligonos": [
+    [
+     [
+      -61.72,
+      -28.49
+     ],
+     [
+      -61.19,
+      -28.1
+     ],
+     [
+      -60.61,
+      -28.1
+     ],
+     [
+      -60.48,
+      -28.66
+     ],
+     [
+      -61.54,
+      -29.02
+     ],
+     [
+      -61.72,
+      -28.49
+     ]
+    ]
+   ]
+  },
   {
    "id": "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_30",
    "tipo": "alerta",
@@ -16543,6 +16587,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_24"
   ],
   "Gato Colorado": [
+   "2026_12_11_1555_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_64",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_25",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_64",
@@ -16735,6 +16780,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_24"
   ],
   "Pozo Borrado": [
+   "2026_12_11_1555_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_64",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_25",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_64",
@@ -16751,6 +16797,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_24"
   ],
   "San Bernardo": [
+   "2026_12_11_1555_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_64",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_64",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_25",
@@ -16797,6 +16844,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_24"
   ],
   "Santa Margarita": [
+   "2026_12_11_1555_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_64",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_25",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_64",
@@ -16861,6 +16909,7 @@
    "CAP_20261211141456_Tormenta_Llanura_alertas_alertas_24"
   ],
   "Villa Minetti": [
+   "2026_12_11_1555_cap_es",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_64",
    "CAP_20261211143550_Tormenta_Llanura_alertas_alertas_25",
    "CAP_20261211143550_Tormenta_Patagonia_alertas_alertas_64",
