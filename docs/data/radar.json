@@ -1,89 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 05:15",
+ "consultado": "2026-12-11 05:30",
  "radar": "RMA1",
- "observacion": "2026-12-11 04:59",
+ "observacion": "2026-12-11 05:17",
  "nucleos": [
   {
-   "lat": -31.1342,
-   "lon": -64.2242,
-   "dbz": 52,
-   "max_dbz": 62,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.7992,
-   "lon": -64.6222,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -30.7992,
-   "lon": -64.4394,
-   "dbz": 48,
-   "max_dbz": 53,
+   "lat": -31.1794,
+   "lon": -64.0521,
+   "dbz": 50,
+   "max_dbz": 50,
    "tope_km": 7.6
   },
   {
-   "lat": -30.4903,
-   "lon": -64.0736,
-   "dbz": 48,
-   "max_dbz": 48,
+   "lat": -30.2626,
+   "lon": -64.2027,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -30.2352,
+   "lon": -64.9988,
+   "dbz": 49,
+   "max_dbz": 54,
    "tope_km": 10.6
   },
   {
-   "lat": -30.5358,
-   "lon": -64.4609,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 8.2
+   "lat": -30.8445,
+   "lon": -64.3748,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
    "lat": -30.4994,
-   "lon": -64.3318,
+   "lon": -64.0413,
    "dbz": 47,
-   "max_dbz": 50,
+   "max_dbz": 47,
    "tope_km": 8.8
   }
  ],
  "cuencas": {},
- "localidades": {
-  "San Marcos Sierras": {
-   "km": 18.5,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio San Marcos Sierra",
-   "nivel": "intensa"
-  },
-  "Santa Isabel": {
-   "km": 9.0,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Seco (Quebrada de Luna)",
-   "nivel": "intensa"
-  },
-  "General Paz": {
-   "km": 7.6,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
-   "nivel": "muy intensa"
-  },
-  "Quebrada de Luna": {
-   "km": 5.6,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Seco (Quebrada de Luna)",
-   "nivel": "intensa"
-  },
-  "Jaime Peter": {
-   "km": 12.2,
-   "max_dbz": 52,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  }
- },
- "minutos": 16
+ "localidades": {},
+ "minutos": 13
 }
