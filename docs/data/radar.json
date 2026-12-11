@@ -1,113 +1,69 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 00:30",
+ "consultado": "2026-12-11 00:45",
  "radar": "RMA1",
- "observacion": "2026-12-11 00:16",
+ "observacion": "2026-12-11 00:34",
  "nucleos": [
   {
-   "lat": -30.6903,
-   "lon": -64.8267,
-   "dbz": 52,
-   "max_dbz": 56,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -30.5358,
-   "lon": -65.0095,
-   "dbz": 49,
-   "max_dbz": 52,
+   "lat": -30.7357,
+   "lon": -64.5147,
+   "dbz": 53,
+   "max_dbz": 62,
    "tope_km": 8.2
   },
   {
-   "lat": -31.2426,
-   "lon": -65.1494,
+   "lat": -30.6267,
+   "lon": -64.4178,
+   "dbz": 51,
+   "max_dbz": 54,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.9532,
+   "lon": -64.7944,
    "dbz": 49,
    "max_dbz": 51,
-   "tope_km": 9.4
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -32.7471,
-   "lon": -64.0305,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -29.9428,
-   "lon": -64.3963,
+   "lat": -30.016,
+   "lon": -64.2027,
    "dbz": 48,
    "max_dbz": 48,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -30.6358,
-   "lon": -64.6438,
-   "dbz": 48,
-   "max_dbz": 50,
    "tope_km": 8.2
   },
   {
-   "lat": -32.676,
-   "lon": -64.3856,
-   "dbz": 47,
-   "max_dbz": 50,
-   "tope_km": 3.5,
-   "descartado": "tope bajo (3.5 km)"
+   "lat": -30.7811,
+   "lon": -64.6868,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Olivares de San Nicolás": {
-   "km": 20.1,
-   "max_dbz": 50,
+  "San Marcos Sierras": {
+   "km": 12.2,
+   "max_dbz": 62,
+   "tope_km": 8.2,
+   "cuenca_de": "Rio San Marcos Sierra",
+   "nivel": "muy intensa"
+  },
+  "Quebrada de Luna": {
+   "km": 4.5,
+   "max_dbz": 62,
+   "tope_km": 8.2,
+   "nivel": "muy intensa"
+  },
+  "Charbonier": {
+   "km": 6.1,
+   "max_dbz": 62,
    "tope_km": 8.2,
    "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "Piedras Anchas": {
-   "km": 4.3,
-   "max_dbz": 51,
-   "tope_km": 9.4,
-   "nivel": "intensa"
-  },
-  "Talaini": {
-   "km": 2.4,
-   "max_dbz": 51,
-   "tope_km": 9.4,
-   "nivel": "intensa"
-  },
-  "San Antonio": {
-   "km": 38.4,
-   "max_dbz": 56,
-   "tope_km": 8.8,
-   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
-  },
-  "Alto de los Quebrachos": {
-   "km": 2.0,
-   "max_dbz": 52,
-   "tope_km": 8.2,
-   "nivel": "intensa"
-  },
-  "El Brete": {
-   "km": 5.0,
-   "max_dbz": 56,
-   "tope_km": 8.8,
-   "nivel": "muy intensa"
-  },
-  "Las Playas": {
-   "km": 2.0,
-   "max_dbz": 56,
-   "tope_km": 8.8,
-   "nivel": "muy intensa"
-  },
-  "Los Chañaritos": {
-   "km": 4.8,
-   "max_dbz": 52,
-   "tope_km": 8.2,
-   "nivel": "intensa"
   }
  },
- "minutos": 14
+ "minutos": 11
 }
