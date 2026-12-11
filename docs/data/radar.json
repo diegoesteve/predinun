@@ -1,47 +1,60 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 07:15",
+ "consultado": "2026-12-11 07:30",
  "radar": "RMA1",
- "observacion": "2026-12-11 06:58",
+ "observacion": "2026-12-11 07:16",
  "nucleos": [
   {
-   "lat": -29.9703,
-   "lon": -63.923,
-   "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -30.0617,
-   "lon": -64.2887,
+   "lat": -30.4448,
+   "lon": -64.4931,
    "dbz": 49,
-   "max_dbz": 50,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -30.463,
-   "lon": -64.633,
-   "dbz": 49,
-   "max_dbz": 53,
+   "max_dbz": 55,
    "tope_km": 7.6
   },
   {
-   "lat": -31.7019,
-   "lon": -64.5362,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
+   "lat": -30.0617,
+   "lon": -64.8267,
+   "dbz": 48,
+   "max_dbz": 53,
+   "tope_km": 8.8
   },
   {
-   "lat": -30.1622,
-   "lon": -64.1704,
-   "dbz": 47,
-   "max_dbz": 49,
+   "lat": -30.5267,
+   "lon": -64.4931,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -30.2443,
+   "lon": -63.9768,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -30.3811,
+   "lon": -64.4071,
+   "dbz": 48,
+   "max_dbz": 51,
    "tope_km": 7.6
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 17
+ "localidades": {
+  "Jaime Peter": {
+   "km": 1.6,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "San Pedro de Toyos": {
+   "km": 4.5,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 14
 }
