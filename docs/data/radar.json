@@ -1,62 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 23:30",
+ "consultado": "2026-12-10 23:45",
  "radar": "RMA1",
- "observacion": "2026-12-10 23:12",
+ "observacion": "2026-12-10 23:30",
  "nucleos": [
   {
-   "lat": -30.2261,
-   "lon": -64.0198,
-   "dbz": 49,
-   "max_dbz": 57,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -31.432,
-   "lon": -64.8697,
-   "dbz": 48,
-   "max_dbz": 49,
+   "lat": -30.2899,
+   "lon": -63.8477,
+   "dbz": 51,
+   "max_dbz": 58,
    "tope_km": 7.0
   },
   {
-   "lat": -30.1348,
-   "lon": -64.0951,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 10.0
+   "lat": -29.8604,
+   "lon": -64.5039,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 7.6
   },
   {
-   "lat": -32.6493,
-   "lon": -64.3533,
-   "dbz": 46,
-   "max_dbz": 46,
-   "tope_km": 3.5,
-   "descartado": "tope bajo (3.5 km)"
+   "lat": -32.7293,
+   "lon": -64.3641,
+   "dbz": 47,
+   "max_dbz": 48,
+   "tope_km": 4.1,
+   "descartado": "tope bajo (4.1 km)"
   }
  ],
  "cuencas": {},
- "localidades": {
-  "Villa de Soto": {
-   "km": 65.1,
-   "max_dbz": 49,
-   "tope_km": 7.0,
-   "cuenca_de": "Río Soto",
-   "nivel": "intensa"
-  },
-  "Cruz de Caña": {
-   "km": 39.6,
-   "max_dbz": 49,
-   "tope_km": 7.0,
-   "cuenca_de": "Río San Guillermo",
-   "nivel": "intensa"
-  },
-  "Bañado de Soto": {
-   "km": 69.9,
-   "max_dbz": 49,
-   "tope_km": 7.0,
-   "cuenca_de": "San Guillermo De Soto",
-   "nivel": "intensa"
-  }
- },
- "minutos": 18
+ "localidades": {},
+ "minutos": 15
 }
