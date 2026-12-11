@@ -1,179 +1,101 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 04:45",
+ "consultado": "2026-12-11 05:00",
  "radar": "RMA1",
- "observacion": "2026-12-11 04:31",
+ "observacion": "2026-12-11 04:50",
  "nucleos": [
   {
-   "lat": -30.8899,
-   "lon": -64.3533,
-   "dbz": 52,
-   "max_dbz": 59,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.1884,
-   "lon": -64.9342,
-   "dbz": 52,
-   "max_dbz": 59,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -30.4994,
-   "lon": -64.321,
+   "lat": -31.1071,
+   "lon": -64.2565,
    "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -30.5085,
-   "lon": -64.5362,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -31.3509,
-   "lon": -64.633,
-   "dbz": 50,
-   "max_dbz": 50,
+   "max_dbz": 56,
    "tope_km": 7.6
   },
   {
-   "lat": -30.6903,
-   "lon": -64.0413,
+   "lat": -31.2968,
+   "lon": -65.1494,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -31.2697,
+   "lon": -64.7944,
    "dbz": 49,
-   "max_dbz": 53,
+   "max_dbz": 51,
    "tope_km": 7.0
   },
   {
-   "lat": -30.7901,
-   "lon": -64.3533,
-   "dbz": 49,
-   "max_dbz": 57,
+   "lat": -30.554,
+   "lon": -64.3856,
+   "dbz": 48,
+   "max_dbz": 52,
    "tope_km": 10.6
   },
   {
-   "lat": -30.8083,
-   "lon": -64.6438,
-   "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -32.409,
-   "lon": -64.3103,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 3.5,
-   "descartado": "tope bajo (3.5 km)"
-  },
-  {
-   "lat": -32.7027,
-   "lon": -63.7616,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 4.1,
-   "descartado": "tope bajo (4.1 km)"
-  },
-  {
-   "lat": -30.9261,
-   "lon": -64.633,
+   "lat": -30.5904,
+   "lon": -64.1596,
    "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 7.0
+   "max_dbz": 54,
+   "tope_km": 10.0
   },
   {
-   "lat": -31.387,
-   "lon": -64.7729,
-   "dbz": 48,
-   "max_dbz": 48,
+   "lat": -30.4721,
+   "lon": -64.278,
+   "dbz": 47,
+   "max_dbz": 49,
    "tope_km": 5.3,
    "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -31.0528,
-   "lon": -64.4716,
-   "dbz": 48,
-   "max_dbz": 53,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
   }
  ],
- "cuencas": {
-  "Cosquin": {
-   "nucleos": 1,
-   "max_dbz": 50
-  }
- },
+ "cuencas": {},
  "localidades": {
+  "Salsipuedes": {
+   "km": 4.9,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "nivel": "muy intensa"
+  },
   "San Carlos Minas": {
-   "km": 14.3,
-   "max_dbz": 59,
+   "km": 12.0,
+   "max_dbz": 50,
+   "tope_km": 9.4,
+   "cuenca_de": "Jaime",
+   "nivel": "intensa"
+  },
+  "Cañada de Rio Pinto": {
+   "km": 12.7,
+   "max_dbz": 52,
+   "tope_km": 10.6,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "General Paz": {
+   "km": 11.2,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Characato": {
+   "km": 15.3,
+   "max_dbz": 51,
    "tope_km": 7.0,
-   "cuenca_de": "Arroyo Los Barreales",
-   "nivel": "muy intensa"
+   "cuenca_de": "Río Ávalos",
+   "nivel": "intensa"
   },
-  "San Marcos Sierras": {
-   "km": 3.2,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "nivel": "muy intensa"
+  "Ischilín": {
+   "km": 3.7,
+   "max_dbz": 52,
+   "tope_km": 10.6,
+   "nivel": "intensa"
   },
-  "Cabalango": {
-   "km": 7.7,
+  "Cañada de Salas": {
+   "km": 3.8,
    "max_dbz": 50,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Los Chorrillos",
+   "tope_km": 9.4,
    "nivel": "intensa"
-  },
-  "Jesús María": {
-   "km": 22.7,
-   "max_dbz": 59,
-   "tope_km": 10.6,
-   "cuenca_de": "Jesus Maria",
-   "nivel": "muy intensa"
-  },
-  "Villa del Totoral": {
-   "km": 3.1,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "nivel": "intensa"
-  },
-  "Colonia Hogar": {
-   "km": 8.7,
-   "max_dbz": 59,
-   "tope_km": 10.6,
-   "cuenca_de": "Arroyo del Pozo",
-   "nivel": "muy intensa"
-  },
-  "Paraje San Pellegrino": {
-   "km": 6.1,
-   "max_dbz": 57,
-   "tope_km": 10.6,
-   "cuenca_de": "Río Pinto",
-   "nivel": "muy intensa"
-  },
-  "Estancia Vieja": {
-   "km": 10.3,
-   "max_dbz": 50,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio Los Chorrillos",
-   "nivel": "intensa"
-  },
-  "Villa Flor Serrana": {
-   "km": 5.2,
-   "max_dbz": 50,
-   "tope_km": 7.6,
-   "cuenca_de": "Arroyo Toro Muerto",
-   "nivel": "intensa"
-  },
-  "Cañada Martel": {
-   "km": 4.6,
-   "max_dbz": 59,
-   "tope_km": 10.6,
-   "nivel": "muy intensa"
   }
  },
- "minutos": 14
+ "minutos": 11
 }
