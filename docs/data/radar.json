@@ -1,88 +1,80 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 01:15",
+ "consultado": "2026-12-11 01:30",
  "radar": "RMA1",
- "observacion": "2026-12-11 01:02",
+ "observacion": "2026-12-11 01:20",
  "nucleos": [
   {
-   "lat": -31.5941,
-   "lon": -65.0311,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 8.2
+   "lat": -31.684,
+   "lon": -64.8589,
+   "dbz": 52,
+   "max_dbz": 57,
+   "tope_km": 8.8
   },
   {
-   "lat": -30.463,
-   "lon": -64.4824,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -30.8536,
-   "lon": -64.3318,
-   "dbz": 49,
-   "max_dbz": 51,
+   "lat": -31.441,
+   "lon": -64.6653,
+   "dbz": 48,
+   "max_dbz": 49,
    "tope_km": 6.4
   }
  ],
- "cuencas": {},
- "localidades": {
-  "Jesús María": {
-   "km": 22.9,
-   "max_dbz": 51,
-   "tope_km": 6.4,
-   "cuenca_de": "Jesus Maria",
-   "nivel": "intensa"
-  },
-  "Villa Dolores": {
-   "km": 38.1,
-   "max_dbz": 53,
-   "tope_km": 8.2,
-   "cuenca_de": "Arroyo De Las Tapias",
-   "nivel": "intensa"
-  },
-  "San Lorenzo": {
-   "km": 7.5,
-   "max_dbz": 53,
-   "tope_km": 8.2,
-   "cuenca_de": "Río Panaholma",
-   "nivel": "intensa"
-  },
-  "Panaholma": {
-   "km": 2.7,
-   "max_dbz": 53,
-   "tope_km": 8.2,
-   "cuenca_de": "Río Panaholma",
-   "nivel": "intensa"
-  },
-  "Mina Clavero": {
-   "km": 15.7,
-   "max_dbz": 53,
-   "tope_km": 8.2,
-   "cuenca_de": "Panaholma",
-   "nivel": "intensa"
-  },
-  "Colonia Hogar": {
-   "km": 5.3,
-   "max_dbz": 51,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo del Pozo",
-   "nivel": "intensa"
-  },
-  "Jaime Peter": {
-   "km": 3.9,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "San Pedro de Toyos": {
-   "km": 3.4,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "nivel": "intensa"
+ "cuencas": {
+  "SanAntonio_CPaz": {
+   "nucleos": 1,
+   "max_dbz": 49
   }
  },
- "minutos": 14
+ "localidades": {
+  "Villa Carlos Paz": {
+   "km": 16.6,
+   "max_dbz": 49,
+   "tope_km": 6.4,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "intensa"
+  },
+  "Cuesta Blanca": {
+   "km": 8.4,
+   "max_dbz": 49,
+   "tope_km": 6.4,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "intensa"
+  },
+  "Anisacate": {
+   "km": 41.9,
+   "max_dbz": 57,
+   "tope_km": 8.8,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
+  },
+  "Mayu Sumaj": {
+   "km": 11.4,
+   "max_dbz": 49,
+   "tope_km": 6.4,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "intensa"
+  },
+  "Tala Huasi": {
+   "km": 9.8,
+   "max_dbz": 49,
+   "tope_km": 6.4,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "intensa"
+  },
+  "La Serranita": {
+   "km": 38.3,
+   "max_dbz": 57,
+   "tope_km": 8.8,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
+  },
+  "La Paisanita": {
+   "km": 35.8,
+   "max_dbz": 57,
+   "tope_km": 8.8,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 11
 }
