@@ -1,47 +1,75 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 20:45",
+ "consultado": "2026-12-10 21:00",
  "radar": "RMA1",
- "observacion": "2026-12-10 20:20",
+ "observacion": "2026-12-10 20:47",
  "nucleos": [
   {
-   "lat": -31.5851,
-   "lon": -64.8482,
+   "lat": -31.657,
+   "lon": -64.7729,
    "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.3419,
+   "lon": -64.9557,
+   "dbz": 49,
+   "max_dbz": 50,
+   "tope_km": 4.7,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -31.5041,
+   "lon": -65.1494,
+   "dbz": 48,
    "max_dbz": 51,
-   "tope_km": 6.4
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa Dolores": {
-   "km": 46.7,
+  "San Carlos Minas": {
+   "km": 34.7,
    "max_dbz": 51,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo De Las Tapias",
+   "tope_km": 8.8,
+   "cuenca_de": "Jaime",
    "nivel": "intensa"
   },
-  "San Lorenzo": {
-   "km": 19.4,
+  "Salsacate": {
+   "km": 20.7,
    "max_dbz": 51,
-   "tope_km": 6.4,
-   "cuenca_de": "Río Panaholma",
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo Salsacate",
    "nivel": "intensa"
   },
-  "Panaholma": {
-   "km": 19.6,
-   "max_dbz": 51,
-   "tope_km": 6.4,
-   "cuenca_de": "Río Panaholma",
+  "Anisacate": {
+   "km": 34.3,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Anizacate",
    "nivel": "intensa"
   },
-  "Mina Clavero": {
-   "km": 23.7,
+  "La Serranita": {
+   "km": 30.9,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "La Paisanita": {
+   "km": 28.3,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "Alto Grande": {
+   "km": 3.8,
    "max_dbz": 51,
-   "tope_km": 6.4,
-   "cuenca_de": "Panaholma",
+   "tope_km": 8.8,
    "nivel": "intensa"
   }
  },
- "minutos": 26
+ "minutos": 13
 }
