@@ -1,25 +1,104 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 22:00",
+ "consultado": "2026-12-10 22:15",
  "radar": "RMA1",
- "observacion": "2026-12-10 21:23",
+ "observacion": "2026-12-10 22:09",
  "nucleos": [
   {
-   "lat": -32.5426,
-   "lon": -64.9773,
+   "lat": -29.952,
+   "lon": -64.5792,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -31.0166,
+   "lon": -64.8159,
+   "dbz": 49,
+   "max_dbz": 56,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -32.2483,
+   "lon": -65.1386,
    "dbz": 49,
    "max_dbz": 49,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -32.4357,
+   "lon": -65.1494,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -30.8627,
+   "lon": -64.3641,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -32.3555,
+   "lon": -65.0741,
+   "dbz": 48,
+   "max_dbz": 53,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.8007,
+   "lon": -64.7406,
+   "dbz": 48,
+   "max_dbz": 51,
    "tope_km": 7.6
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa Elena": {
-   "km": 2.7,
-   "max_dbz": 49,
+  "Jesús María": {
+   "km": 25.0,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "cuenca_de": "Jesus Maria",
+   "nivel": "intensa"
+  },
+  "Potrero de Garay": {
+   "km": 16.3,
+   "max_dbz": 51,
    "tope_km": 7.6,
+   "cuenca_de": "Rio San Pedro",
+   "nivel": "intensa"
+  },
+  "Colonia Hogar": {
+   "km": 8.5,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo del Pozo",
+   "nivel": "intensa"
+  },
+  "Santa Rosa del Conlara": {
+   "km": 9.4,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "La Boca del Río": {
+   "km": 31.3,
+   "max_dbz": 51,
+   "tope_km": 7.6,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "intensa"
+  },
+  "Villa la Merced": {
+   "km": 22.5,
+   "max_dbz": 51,
+   "tope_km": 7.6,
+   "cuenca_de": "Río de los Molinos",
    "nivel": "intensa"
   }
  },
- "minutos": 37
+ "minutos": 7
 }
