@@ -1,25 +1,32 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 16:00",
+ "consultado": "2026-12-11 16:15",
  "radar": "RMA1",
- "observacion": "2026-12-11 15:47",
+ "observacion": "2026-12-11 16:05",
  "nucleos": [
   {
-   "lat": -30.1074,
-   "lon": -64.1704,
-   "dbz": 53,
-   "max_dbz": 60,
-   "tope_km": 10.0
+   "lat": -30.1531,
+   "lon": -64.009,
+   "dbz": 54,
+   "max_dbz": 62,
+   "tope_km": 12.3
   },
   {
-   "lat": -30.1987,
-   "lon": -64.0736,
-   "dbz": 47,
+   "lat": -30.4084,
+   "lon": -64.1166,
+   "dbz": 48,
    "max_dbz": 48,
-   "tope_km": 9.4
+   "tope_km": 7.6
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 13
+ "localidades": {
+  "Villa Tulumba": {
+   "km": 2.2,
+   "max_dbz": 48,
+   "tope_km": 7.6,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 10
 }
