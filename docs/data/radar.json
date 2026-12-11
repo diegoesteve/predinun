@@ -1,45 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 11:15",
+ "consultado": "2026-12-11 11:30",
  "radar": "RMA1",
- "observacion": "2026-12-11 10:56",
+ "observacion": "2026-12-11 11:14",
  "nucleos": [
   {
-   "lat": -30.8627,
-   "lon": -64.0305,
-   "dbz": 50,
-   "max_dbz": 56,
+   "lat": -30.917,
+   "lon": -63.8799,
+   "dbz": 54,
+   "max_dbz": 62,
    "tope_km": 7.0
   },
   {
-   "lat": -30.2261,
-   "lon": -64.5469,
+   "lat": -30.2534,
+   "lon": -64.2995,
    "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 7.6
+   "max_dbz": 54,
+   "tope_km": 11.1
   },
   {
-   "lat": -30.372,
+   "lat": -30.2899,
    "lon": -64.1059,
    "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 8.2
+   "max_dbz": 49,
+   "tope_km": 10.6
   }
  ],
  "cuencas": {},
  "localidades": {
   "Quilino": {
-   "km": 4.5,
-   "max_dbz": 52,
-   "tope_km": 7.6,
+   "km": 17.9,
+   "max_dbz": 54,
+   "tope_km": 11.1,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "Villa Tulumba": {
-   "km": 4.0,
-   "max_dbz": 50,
-   "tope_km": 8.2,
+  "La Isabela": {
+   "km": 8.2,
+   "max_dbz": 54,
+   "tope_km": 11.1,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   }
  },
- "minutos": 19
+ "minutos": 16
 }
