@@ -1,32 +1,62 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 06:15",
+ "consultado": "2026-12-11 06:30",
  "radar": "RMA1",
- "observacion": "2026-12-11 06:03",
+ "observacion": "2026-12-11 06:21",
  "nucleos": [
   {
-   "lat": -30.1439,
-   "lon": -64.6976,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 10.6
+   "lat": -29.9337,
+   "lon": -64.4071,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 7.0
   },
   {
-   "lat": -29.8604,
-   "lon": -64.5362,
-   "dbz": 52,
-   "max_dbz": 56,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -30.1531,
-   "lon": -64.1166,
-   "dbz": 50,
-   "max_dbz": 56,
+   "lat": -30.0708,
+   "lon": -64.5685,
+   "dbz": 51,
+   "max_dbz": 51,
    "tope_km": 9.4
+  },
+  {
+   "lat": -30.2352,
+   "lon": -64.3748,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -30.2443,
+   "lon": -63.9768,
+   "dbz": 50,
+   "max_dbz": 52,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -30.9533,
+   "lon": -64.0736,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -30.1257,
+   "lon": -64.0843,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 10.0
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 12
+ "localidades": {
+  "Villa Quilino": {
+   "km": 8.4,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo Las Chacras",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 9
 }
