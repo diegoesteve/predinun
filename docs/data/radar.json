@@ -1,137 +1,179 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 04:30",
+ "consultado": "2026-12-11 04:45",
  "radar": "RMA1",
- "observacion": "2026-12-11 04:13",
+ "observacion": "2026-12-11 04:31",
  "nucleos": [
   {
-   "lat": -30.6812,
-   "lon": -64.5362,
+   "lat": -30.8899,
+   "lon": -64.3533,
    "dbz": 52,
    "max_dbz": 59,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -30.3993,
-   "lon": -64.4824,
-   "dbz": 51,
-   "max_dbz": 64,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -30.5449,
-   "lon": -64.5147,
-   "dbz": 51,
-   "max_dbz": 55,
    "tope_km": 10.6
   },
   {
-   "lat": -30.8264,
-   "lon": -64.2672,
-   "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 8.2
+   "lat": -31.1884,
+   "lon": -64.9342,
+   "dbz": 52,
+   "max_dbz": 59,
+   "tope_km": 7.0
   },
   {
-   "lat": -30.8355,
-   "lon": -64.5147,
+   "lat": -30.4994,
+   "lon": -64.321,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -30.5085,
+   "lon": -64.5362,
    "dbz": 50,
    "max_dbz": 55,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -31.3509,
+   "lon": -64.633,
+   "dbz": 50,
+   "max_dbz": 50,
    "tope_km": 7.6
   },
   {
-   "lat": -30.8536,
-   "lon": -64.7729,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.7266,
-   "lon": -64.8267,
+   "lat": -30.6903,
+   "lon": -64.0413,
    "dbz": 49,
-   "max_dbz": 54,
+   "max_dbz": 53,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -30.7901,
+   "lon": -64.3533,
+   "dbz": 49,
+   "max_dbz": 57,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -30.8083,
+   "lon": -64.6438,
+   "dbz": 49,
+   "max_dbz": 55,
    "tope_km": 8.2
   },
   {
-   "lat": -31.1794,
-   "lon": -65.569,
+   "lat": -32.409,
+   "lon": -64.3103,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 3.5,
+   "descartado": "tope bajo (3.5 km)"
+  },
+  {
+   "lat": -32.7027,
+   "lon": -63.7616,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 4.1,
+   "descartado": "tope bajo (4.1 km)"
+  },
+  {
+   "lat": -30.9261,
+   "lon": -64.633,
    "dbz": 48,
    "max_dbz": 51,
-   "tope_km": 8.8
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.387,
+   "lon": -64.7729,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.0528,
+   "lon": -64.4716,
+   "dbz": 48,
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "Cosquin": {
+   "nucleos": 1,
+   "max_dbz": 50
+  }
+ },
  "localidades": {
-  "San Marcos Sierras": {
-   "km": 12.8,
-   "max_dbz": 55,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio San Marcos Sierra",
+  "San Carlos Minas": {
+   "km": 14.3,
+   "max_dbz": 59,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo Los Barreales",
    "nivel": "muy intensa"
   },
-  "Cruz del Eje": {
-   "km": 2.9,
-   "max_dbz": 54,
+  "San Marcos Sierras": {
+   "km": 3.2,
+   "max_dbz": 55,
    "tope_km": 8.2,
+   "nivel": "muy intensa"
+  },
+  "Cabalango": {
+   "km": 7.7,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "cuenca_de": "Río Los Chorrillos",
    "nivel": "intensa"
   },
-  "Capilla del Monte": {
-   "km": 3.0,
-   "max_dbz": 55,
-   "tope_km": 7.6,
+  "Jesús María": {
+   "km": 22.7,
+   "max_dbz": 59,
+   "tope_km": 10.6,
+   "cuenca_de": "Jesus Maria",
    "nivel": "muy intensa"
+  },
+  "Villa del Totoral": {
+   "km": 3.1,
+   "max_dbz": 53,
+   "tope_km": 7.0,
+   "nivel": "intensa"
   },
   "Colonia Hogar": {
-   "km": 2.6,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "nivel": "intensa"
-  },
-  "Los Sauces": {
-   "km": 15.4,
+   "km": 8.7,
    "max_dbz": 59,
-   "tope_km": 11.7,
-   "cuenca_de": "Arroyo Los Sauces",
-   "nivel": "muy intensa"
-  },
-  "Santa Isabel": {
-   "km": 4.2,
-   "max_dbz": 55,
-   "tope_km": 7.6,
+   "tope_km": 10.6,
+   "cuenca_de": "Arroyo del Pozo",
    "nivel": "muy intensa"
   },
   "Paraje San Pellegrino": {
-   "km": 3.3,
+   "km": 6.1,
+   "max_dbz": 57,
+   "tope_km": 10.6,
+   "cuenca_de": "Río Pinto",
+   "nivel": "muy intensa"
+  },
+  "Estancia Vieja": {
+   "km": 10.3,
    "max_dbz": 50,
-   "tope_km": 8.2,
+   "tope_km": 7.6,
+   "cuenca_de": "Rio Los Chorrillos",
    "nivel": "intensa"
   },
-  "Copacabana": {
-   "km": 4.8,
-   "max_dbz": 59,
-   "tope_km": 11.7,
-   "nivel": "muy intensa"
-  },
-  "El Carrizal": {
-   "km": 9.9,
-   "max_dbz": 59,
-   "tope_km": 11.7,
-   "cuenca_de": "Arroyo del Carrizal",
-   "nivel": "muy intensa"
-  },
-  "Jaime Peter": {
-   "km": 2.0,
-   "max_dbz": 64,
-   "tope_km": 10.0,
-   "nivel": "muy intensa"
-  },
-  "Las Playas": {
-   "km": 2.7,
-   "max_dbz": 54,
-   "tope_km": 8.2,
+  "Villa Flor Serrana": {
+   "km": 5.2,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "cuenca_de": "Arroyo Toro Muerto",
    "nivel": "intensa"
+  },
+  "Cañada Martel": {
+   "km": 4.6,
+   "max_dbz": 59,
+   "tope_km": 10.6,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 14
 }
