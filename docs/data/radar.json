@@ -1,45 +1,137 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 04:15",
+ "consultado": "2026-12-11 04:30",
  "radar": "RMA1",
- "observacion": "2026-12-11 03:55",
+ "observacion": "2026-12-11 04:13",
  "nucleos": [
   {
-   "lat": -30.5904,
-   "lon": -64.7621,
-   "dbz": 50,
-   "max_dbz": 56,
+   "lat": -30.6812,
+   "lon": -64.5362,
+   "dbz": 52,
+   "max_dbz": 59,
    "tope_km": 11.7
   },
   {
-   "lat": -30.554,
-   "lon": -64.3641,
-   "dbz": 49,
+   "lat": -30.3993,
+   "lon": -64.4824,
+   "dbz": 51,
+   "max_dbz": 64,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -30.5449,
+   "lon": -64.5147,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -30.8264,
+   "lon": -64.2672,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -30.8355,
+   "lon": -64.5147,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -30.8536,
+   "lon": -64.7729,
+   "dbz": 50,
    "max_dbz": 53,
    "tope_km": 8.2
+  },
+  {
+   "lat": -30.7266,
+   "lon": -64.8267,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -31.1794,
+   "lon": -65.569,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Cañada de Rio Pinto": {
-   "km": 12.7,
-   "max_dbz": 53,
+  "San Marcos Sierras": {
+   "km": 12.8,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "cuenca_de": "Rio San Marcos Sierra",
+   "nivel": "muy intensa"
+  },
+  "Cruz del Eje": {
+   "km": 2.9,
+   "max_dbz": 54,
    "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "Huascha": {
-   "km": 2.5,
-   "max_dbz": 56,
+  "Capilla del Monte": {
+   "km": 3.0,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "nivel": "muy intensa"
+  },
+  "Colonia Hogar": {
+   "km": 2.6,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "nivel": "intensa"
+  },
+  "Los Sauces": {
+   "km": 15.4,
+   "max_dbz": 59,
+   "tope_km": 11.7,
+   "cuenca_de": "Arroyo Los Sauces",
+   "nivel": "muy intensa"
+  },
+  "Santa Isabel": {
+   "km": 4.2,
+   "max_dbz": 55,
+   "tope_km": 7.6,
+   "nivel": "muy intensa"
+  },
+  "Paraje San Pellegrino": {
+   "km": 3.3,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "nivel": "intensa"
+  },
+  "Copacabana": {
+   "km": 4.8,
+   "max_dbz": 59,
    "tope_km": 11.7,
    "nivel": "muy intensa"
   },
-  "Ischilín": {
-   "km": 3.1,
-   "max_dbz": 53,
+  "El Carrizal": {
+   "km": 9.9,
+   "max_dbz": 59,
+   "tope_km": 11.7,
+   "cuenca_de": "Arroyo del Carrizal",
+   "nivel": "muy intensa"
+  },
+  "Jaime Peter": {
+   "km": 2.0,
+   "max_dbz": 64,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "Las Playas": {
+   "km": 2.7,
+   "max_dbz": 54,
    "tope_km": 8.2,
    "nivel": "intensa"
   }
  },
- "minutos": 20
+ "minutos": 17
 }
