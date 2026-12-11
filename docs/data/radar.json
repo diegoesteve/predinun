@@ -1,107 +1,70 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 21:15",
+ "consultado": "2026-12-10 21:30",
  "radar": "RMA1",
- "observacion": "2026-12-10 21:05",
+ "observacion": "2026-12-10 21:14",
  "nucleos": [
   {
-   "lat": -31.7109,
-   "lon": -64.6545,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -31.5491,
-   "lon": -65.0095,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -32.2305,
-   "lon": -65.0633,
+   "lat": -31.7468,
+   "lon": -64.5792,
    "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -33.19,
-   "lon": -64.0628,
-   "dbz": 48,
-   "max_dbz": 49,
+   "max_dbz": 55,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -32.5337,
+   "lon": -65.0526,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.5761,
+   "lon": -64.9342,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -32.2751,
+   "lon": -65.0956,
+   "dbz": 48,
+   "max_dbz": 49,
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
  "localidades": {
-  "San Carlos Minas": {
-   "km": 40.8,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "cuenca_de": "Jaime",
+  "Villa Dolores": {
+   "km": 43.3,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "intensa"
   },
-  "Salsacate": {
-   "km": 26.0,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "cuenca_de": "Arroyo Salsacate",
+  "San Lorenzo": {
+   "km": 13.3,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Panaholma",
    "nivel": "intensa"
   },
-  "Anisacate": {
-   "km": 22.4,
-   "max_dbz": 56,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Anizacate",
-   "nivel": "muy intensa"
-  },
-  "La Paz": {
-   "km": 2.1,
-   "max_dbz": 52,
-   "tope_km": 8.2,
+  "Panaholma": {
+   "km": 11.9,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Panaholma",
    "nivel": "intensa"
   },
-  "La Serranita": {
-   "km": 18.7,
-   "max_dbz": 56,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Anizacate",
-   "nivel": "muy intensa"
-  },
-  "San Clemente": {
-   "km": 2.3,
-   "max_dbz": 56,
-   "tope_km": 7.6,
-   "nivel": "muy intensa"
-  },
-  "La Paisanita": {
-   "km": 16.2,
-   "max_dbz": 56,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Anizacate",
-   "nivel": "muy intensa"
-  },
-  "Paraje las Chacras": {
-   "km": 3.8,
-   "max_dbz": 52,
-   "tope_km": 8.2,
-   "nivel": "intensa"
-  },
-  "Loma Bola": {
-   "km": 3.8,
-   "max_dbz": 52,
-   "tope_km": 8.2,
-   "nivel": "intensa"
-  },
-  "Alto Grande": {
-   "km": 7.4,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "cuenca_de": "sin nombre",
+  "Mina Clavero": {
+   "km": 19.7,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Panaholma",
    "nivel": "intensa"
   }
  },
- "minutos": 10
+ "minutos": 16
 }
