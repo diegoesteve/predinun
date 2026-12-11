@@ -1,32 +1,121 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 05:45",
+ "consultado": "2026-12-11 06:00",
  "radar": "RMA1",
- "observacion": "2026-12-11 05:26",
+ "observacion": "2026-12-11 05:45",
  "nucleos": [
   {
-   "lat": -30.299,
-   "lon": -64.9235,
+   "lat": -30.372,
+   "lon": -64.7191,
+   "dbz": 53,
+   "max_dbz": 53,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -30.0617,
+   "lon": -64.2887,
+   "dbz": 50,
+   "max_dbz": 52,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -31.0166,
+   "lon": -64.4394,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -30.3537,
+   "lon": -63.9552,
    "dbz": 50,
    "max_dbz": 53,
    "tope_km": 10.0
   },
   {
-   "lat": -30.2899,
-   "lon": -64.1059,
+   "lat": -30.1622,
+   "lon": -64.8374,
    "dbz": 49,
-   "max_dbz": 50,
+   "max_dbz": 51,
    "tope_km": 10.6
   },
   {
-   "lat": -30.5449,
-   "lon": -63.9552,
+   "lat": -30.7266,
+   "lon": -64.7083,
    "dbz": 48,
-   "max_dbz": 49,
-   "tope_km": 10.6
+   "max_dbz": 50,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -30.917,
+   "lon": -63.8477,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -30.8536,
+   "lon": -64.3318,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 6.4
   }
  ],
- "cuencas": {},
- "localidades": {},
- "minutos": 19
+ "cuencas": {
+  "Cosquin": {
+   "nucleos": 1,
+   "max_dbz": 56
+  }
+ },
+ "localidades": {
+  "Villa Giardino": {
+   "km": 5.0,
+   "max_dbz": 56,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo La Higuerita",
+   "nivel": "muy intensa"
+  },
+  "Santa María de Punilla": {
+   "km": 27.4,
+   "max_dbz": 56,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Cosquín",
+   "nivel": "muy intensa"
+  },
+  "Jesús María": {
+   "km": 22.9,
+   "max_dbz": 47,
+   "tope_km": 6.4,
+   "cuenca_de": "Jesus Maria",
+   "nivel": "intensa"
+  },
+  "Casa Grande": {
+   "km": 17.6,
+   "max_dbz": 56,
+   "tope_km": 7.0,
+   "cuenca_de": "Rio Grande De Punilla",
+   "nivel": "muy intensa"
+  },
+  "Colonia Hogar": {
+   "km": 5.3,
+   "max_dbz": 47,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo del Pozo",
+   "nivel": "intensa"
+  },
+  "Los Sauces": {
+   "km": 2.3,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "nivel": "intensa"
+  },
+  "San Roque": {
+   "km": 35.6,
+   "max_dbz": 56,
+   "tope_km": 7.0,
+   "cuenca_de": "Lago San Roque",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 16
 }
