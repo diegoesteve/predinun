@@ -1,32 +1,54 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-11 12:45",
+ "consultado": "2026-12-11 13:00",
  "radar": "RMA1",
- "observacion": "2026-12-11 12:27",
+ "observacion": "2026-12-11 12:45",
  "nucleos": [
   {
-   "lat": -30.2534,
-   "lon": -64.0736,
-   "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 6.4
+   "lat": -29.9703,
+   "lon": -64.8267,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 9.4
   },
   {
-   "lat": -29.9245,
-   "lon": -64.9557,
-   "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 12.3
+   "lat": -30.5994,
+   "lon": -64.3533,
+   "dbz": 50,
+   "max_dbz": 52,
+   "tope_km": 4.7,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -30.2534,
+   "lon": -64.2027,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": null
   },
   {
    "lat": -30.2626,
-   "lon": -64.2027,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 11.1
+   "lon": -64.59,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -30.5449,
+   "lon": -64.2887,
+   "dbz": 47,
+   "max_dbz": 48,
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 18
+ "localidades": {
+  "Los Pozos": {
+   "km": 4.4,
+   "max_dbz": 48,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 15
 }
