@@ -1,77 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-10 22:45",
+ "consultado": "2026-12-10 23:00",
  "radar": "RMA1",
- "observacion": "2026-12-10 22:27",
+ "observacion": "2026-12-10 22:45",
  "nucleos": [
   {
-   "lat": -30.016,
-   "lon": -64.4286,
+   "lat": -30.08,
+   "lon": -64.2995,
    "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 8.8
+   "max_dbz": 50,
+   "tope_km": 7.6
   },
   {
-   "lat": -30.8808,
-   "lon": -64.1919,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -32.3733,
-   "lon": -64.9342,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -32.3822,
-   "lon": -65.0741,
+   "lat": -31.414,
+   "lon": -64.8159,
    "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -32.2751,
-   "lon": -64.9773,
-   "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 4.1,
-   "descartado": "tope bajo (4.1 km)"
-  },
-  {
-   "lat": -32.1143,
-   "lon": -63.8907,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 4.1,
-   "descartado": "tope bajo (4.1 km)"
+   "max_dbz": 55,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Carpintería": {
-   "km": 7.7,
-   "max_dbz": 52,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "Villa de Soto": {
+   "km": 64.1,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Soto",
+   "nivel": "muy intensa"
   },
-  "Cerro de Oro": {
-   "km": 4.6,
-   "max_dbz": 52,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "Cruz de Caña": {
+   "km": 38.5,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "cuenca_de": "Río San Guillermo",
+   "nivel": "muy intensa"
   },
-  "Isla de San Antonio": {
-   "km": 1.9,
-   "max_dbz": 56,
-   "tope_km": 8.8,
+  "Bañado de Soto": {
+   "km": 69.3,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "cuenca_de": "San Guillermo De Soto",
    "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 15
 }
