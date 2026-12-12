@@ -1,75 +1,51 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 13:15",
+ "consultado": "2026-12-12 13:30",
  "radar": "RMA1",
- "observacion": "2026-12-12 13:01",
+ "observacion": "2026-12-12 13:20",
  "nucleos": [
   {
-   "lat": -31.7828,
-   "lon": -63.7939,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 11.1
+   "lat": -31.7019,
+   "lon": -64.4394,
+   "dbz": 53,
+   "max_dbz": 53,
+   "tope_km": 8.8
   },
   {
-   "lat": -31.648,
-   "lon": -64.5362,
-   "dbz": 52,
-   "max_dbz": 57,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -31.5941,
-   "lon": -64.6115,
+   "lat": -31.9263,
+   "lon": -63.7831,
    "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -31.4681,
-   "lon": -63.8907,
-   "dbz": 49,
    "max_dbz": 54,
-   "tope_km": 7.6
+   "tope_km": 9.4
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Alta Gracia": {
-   "km": 12.5,
-   "max_dbz": 57,
-   "tope_km": 9.4,
-   "cuenca_de": "Arroyo Alta Gracia (Chicamtoltina)",
-   "nivel": "muy intensa"
-  },
   "Anisacate": {
-   "km": 23.1,
-   "max_dbz": 50,
-   "tope_km": 8.2,
+   "km": 2.9,
+   "max_dbz": 53,
+   "tope_km": 8.8,
    "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "Villa los Aromos": {
+   "km": 4.1,
+   "max_dbz": 53,
+   "tope_km": 8.8,
    "nivel": "intensa"
   },
   "La Serranita": {
-   "km": 21.1,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "cuenca_de": "Río Anizacate",
+   "km": 3.7,
+   "max_dbz": 53,
+   "tope_km": 8.8,
    "nivel": "intensa"
   },
-  "Pozo del Tala": {
-   "km": 5.0,
-   "max_dbz": 57,
-   "tope_km": 9.4,
-   "cuenca_de": "Arroyo Los Paredones",
-   "nivel": "muy intensa"
-  },
   "La Paisanita": {
-   "km": 18.7,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "cuenca_de": "Río Anizacate",
+   "km": 4.8,
+   "max_dbz": 53,
+   "tope_km": 8.8,
    "nivel": "intensa"
   }
  },
- "minutos": 14
+ "minutos": 10
 }
