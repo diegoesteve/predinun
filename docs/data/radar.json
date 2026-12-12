@@ -1,25 +1,116 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 10:30",
- "radar": "RMA17",
- "observacion": "2026-12-12 10:18",
+ "consultado": "2026-12-12 10:45",
+ "radar": "RMA1",
+ "observacion": "2026-12-12 10:26",
  "nucleos": [
   {
-   "lat": -32.4742,
-   "lon": -64.2092,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 14.1
+   "lat": -31.2065,
+   "lon": -64.2134,
+   "dbz": 52,
+   "max_dbz": 61,
+   "tope_km": 10.0
   },
   {
-   "lat": -31.2303,
-   "lon": -63.7696,
+   "lat": -31.1342,
+   "lon": -64.4824,
+   "dbz": 51,
+   "max_dbz": 58,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.2336,
+   "lon": -64.009,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.2787,
+   "lon": -63.7078,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 14.1
+   "max_dbz": 56,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.4713,
+   "lon": -64.1489,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.1252,
+   "lon": -63.7616,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.1252,
+   "lon": -64.3641,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 7.6
   }
  ],
- "cuencas": {},
- "localidades": {},
- "minutos": 12
+ "cuencas": {
+  "SierrasChicas": {
+   "nucleos": 1,
+   "max_dbz": 52
+  },
+  "Cosquin": {
+   "nucleos": 1,
+   "max_dbz": 58
+  }
+ },
+ "localidades": {
+  "Unquillo": {
+   "km": 11.6,
+   "max_dbz": 52,
+   "tope_km": 7.6,
+   "cuenca_de": "Rio Ceballos",
+   "nivel": "intensa"
+  },
+  "La Falda": {
+   "km": 4.6,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "Santa María de Punilla": {
+   "km": 14.4,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "cuenca_de": "Río Cosquín",
+   "nivel": "muy intensa"
+  },
+  "Valle Hermoso": {
+   "km": 1.5,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "Casa Grande": {
+   "km": 2.8,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "El Sauce": {
+   "km": 3.6,
+   "max_dbz": 52,
+   "tope_km": 7.6,
+   "nivel": "intensa"
+  },
+  "San Roque": {
+   "km": 22.5,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "cuenca_de": "Lago San Roque",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 20
 }
