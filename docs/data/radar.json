@@ -1,61 +1,112 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 07:45",
+ "consultado": "2026-12-12 08:03",
  "radar": "RMA1",
- "observacion": "2026-12-12 07:22",
+ "observacion": "2026-12-12 07:49",
  "nucleos": [
   {
-   "lat": -30.7357,
-   "lon": -64.8804,
-   "dbz": 52,
-   "max_dbz": 59,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -30.6449,
-   "lon": -64.59,
+   "lat": -30.7538,
+   "lon": -64.4609,
    "dbz": 51,
    "max_dbz": 58,
    "tope_km": 8.2
   },
   {
-   "lat": -30.6176,
-   "lon": -64.676,
+   "lat": -30.8808,
+   "lon": -65.3753,
    "dbz": 51,
-   "max_dbz": 55,
+   "max_dbz": 58,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -31.1342,
+   "lon": -64.6007,
+   "dbz": 51,
+   "max_dbz": 60,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.8536,
+   "lon": -64.5039,
+   "dbz": 50,
+   "max_dbz": 59,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.8627,
+   "lon": -64.7406,
+   "dbz": 50,
+   "max_dbz": 57,
    "tope_km": 8.2
   },
   {
-   "lat": -31.0347,
-   "lon": -64.9988,
-   "dbz": 49,
+   "lat": -30.7901,
+   "lon": -64.8374,
+   "dbz": 50,
    "max_dbz": 56,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.7448,
+   "lon": -64.7083,
+   "dbz": 50,
+   "max_dbz": 54,
    "tope_km": 7.0
+  },
+  {
+   "lat": -30.9623,
+   "lon": -65.4076,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Tres Árboles": {
-   "km": 15.2,
-   "max_dbz": 56,
-   "tope_km": 7.0,
-   "cuenca_de": "Arroyo Orcoyana",
+  "San Marcos Sierras": {
+   "km": 14.7,
+   "max_dbz": 59,
+   "tope_km": 9.4,
+   "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "muy intensa"
   },
-  "Olivares de San Nicolás": {
-   "km": 25.3,
+  "Capilla del Monte": {
+   "km": 2.3,
+   "max_dbz": 59,
+   "tope_km": 9.4,
+   "nivel": "muy intensa"
+  },
+  "Los Sauces": {
+   "km": 2.6,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "nivel": "intensa"
+  },
+  "Santa Isabel": {
+   "km": 8.7,
    "max_dbz": 58,
    "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
+   "cuenca_de": "Río Seco (Quebrada de Luna)",
    "nivel": "muy intensa"
   },
-  "Huascha": {
-   "km": 6.4,
-   "max_dbz": 55,
+  "Quebrada de Luna": {
+   "km": 2.8,
+   "max_dbz": 58,
    "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Canteras Quilpo": {
+   "km": 2.3,
+   "max_dbz": 57,
+   "tope_km": 8.2,
+   "nivel": "muy intensa"
+  },
+  "El Rincon": {
+   "km": 4.0,
+   "max_dbz": 59,
+   "tope_km": 9.4,
    "nivel": "muy intensa"
   }
  },
- "minutos": 23
+ "minutos": 13
 }
