@@ -1,133 +1,81 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 11:30",
+ "consultado": "2026-12-12 11:45",
  "radar": "RMA1",
- "observacion": "2026-12-12 11:11",
+ "observacion": "2026-12-12 11:30",
  "nucleos": [
   {
-   "lat": -31.387,
-   "lon": -64.2457,
-   "dbz": 53,
-   "max_dbz": 64,
-   "tope_km": 6.4
+   "lat": -31.414,
+   "lon": -63.966,
+   "dbz": 52,
+   "max_dbz": 61,
+   "tope_km": 8.8
   },
   {
    "lat": -31.3419,
-   "lon": -64.0521,
-   "dbz": 52,
-   "max_dbz": 63,
-   "tope_km": 11.1
+   "lon": -63.9768,
+   "dbz": 51,
+   "max_dbz": 58,
+   "tope_km": 9.4
   },
   {
-   "lat": -32.4,
-   "lon": -64.3856,
-   "dbz": 52,
+   "lat": -31.4591,
+   "lon": -64.1166,
+   "dbz": 51,
    "max_dbz": 57,
    "tope_km": 7.6
   },
   {
    "lat": -31.666,
    "lon": -64.3641,
-   "dbz": 51,
-   "max_dbz": 51,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -31.5671,
+   "lon": -64.235,
+   "dbz": 49,
+   "max_dbz": 54,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -31.63,
-   "lon": -64.5147,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 11.1
+   "lat": -31.5221,
+   "lon": -64.1812,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 7.6
   },
   {
-   "lat": -31.3419,
-   "lon": -63.8046,
-   "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -31.45,
+   "lat": -32.3644,
    "lon": -64.3425,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -32.3376,
-   "lon": -64.3103,
    "dbz": 48,
    "max_dbz": 52,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -32.2662,
-   "lon": -64.4931,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 7.6
+   "tope_km": 8.8
   }
  ],
  "cuencas": {
   "Capital": {
    "nucleos": 1,
-   "max_dbz": 64
+   "max_dbz": 57
   }
  },
  "localidades": {
-  "La Cruz": {
-   "km": 4.1,
-   "max_dbz": 51,
-   "tope_km": 7.6,
-   "nivel": "intensa"
-  },
-  "Alta Gracia": {
-   "km": 11.5,
-   "max_dbz": 56,
-   "tope_km": 11.1,
-   "cuenca_de": "Arroyo Alta Gracia (Chicamtoltina)",
-   "nivel": "muy intensa"
-  },
   "Almafuerte": {
-   "km": 15.8,
+   "km": 19.8,
    "max_dbz": 52,
-   "tope_km": 7.6,
+   "tope_km": 8.8,
    "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "Malvinas Argentinas": {
-   "km": 4.0,
-   "max_dbz": 63,
-   "tope_km": 11.1,
+  "Dique Chico": {
+   "km": 8.9,
+   "max_dbz": 55,
+   "tope_km": 10.6,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
-  },
-  "Villa Quillinzo": {
-   "km": 3.5,
-   "max_dbz": 51,
-   "tope_km": 7.6,
-   "nivel": "intensa"
-  },
-  "Villa la Rivera": {
-   "km": 2.7,
-   "max_dbz": 51,
-   "tope_km": 7.6,
-   "nivel": "intensa"
-  },
-  "Pozo del Tala": {
-   "km": 3.4,
-   "max_dbz": 56,
-   "tope_km": 11.1,
-   "cuenca_de": "Arroyo Los Paredones",
-   "nivel": "muy intensa"
-  },
-  "Los Condores": {
-   "km": 3.3,
-   "max_dbz": 52,
-   "tope_km": 7.6,
-   "nivel": "intensa"
   }
  },
- "minutos": 19
+ "minutos": 15
 }
