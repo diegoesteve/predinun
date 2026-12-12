@@ -1,39 +1,53 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 20:31",
+ "consultado": "2026-12-12 20:45",
  "radar": "RMA1",
- "observacion": "2026-12-12 20:18",
+ "observacion": "2026-12-12 20:36",
  "nucleos": [
   {
-   "lat": -33.0662,
-   "lon": -65.0956,
+   "lat": -32.8713,
+   "lon": -64.9127,
    "dbz": 53,
-   "max_dbz": 62,
-   "tope_km": 13.5
+   "max_dbz": 64,
+   "tope_km": null
   },
   {
-   "lat": -33.2872,
-   "lon": -63.8046,
-   "dbz": 52,
-   "max_dbz": 57,
-   "tope_km": 10.0
+   "lat": -33.19,
+   "lon": -64.3641,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 11.1
   },
   {
-   "lat": -33.349,
-   "lon": -63.8907,
-   "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -33.3401,
-   "lon": -63.7616,
-   "dbz": 48,
-   "max_dbz": 52,
+   "lat": -33.1282,
+   "lon": -65.3538,
+   "dbz": 47,
+   "max_dbz": 48,
    "tope_km": 8.2
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 13
+ "localidades": {
+  "Tilisarao": {
+   "km": 42.1,
+   "max_dbz": 48,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Villa el Chacay": {
+   "km": 4.7,
+   "max_dbz": 64,
+   "tope_km": null,
+   "nivel": "muy intensa"
+  },
+  "Santa Rita": {
+   "km": 37.7,
+   "max_dbz": 64,
+   "tope_km": null,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 10
 }
