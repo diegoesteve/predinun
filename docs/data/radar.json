@@ -1,10 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 04:30",
+ "consultado": "2026-12-12 04:49",
  "radar": "RMA17",
- "observacion": "2026-12-12 04:10",
- "nucleos": [],
+ "observacion": "2026-12-12 04:35",
+ "nucleos": [
+  {
+   "lat": -32.0463,
+   "lon": -64.9457,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 8.2
+  }
+ ],
  "cuencas": {},
- "localidades": {},
- "minutos": 20
+ "localidades": {
+  "San Javier Y Yacanto": {
+   "km": 6.7,
+   "max_dbz": 52,
+   "tope_km": 8.2,
+   "cuenca_de": "Arroyo El Molle",
+   "nivel": "intensa"
+  },
+  "Conlara": {
+   "km": 27.8,
+   "max_dbz": 52,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 14
 }
