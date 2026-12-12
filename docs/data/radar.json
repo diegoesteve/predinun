@@ -1,112 +1,171 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 08:03",
+ "consultado": "2026-12-12 08:16",
  "radar": "RMA1",
- "observacion": "2026-12-12 07:49",
+ "observacion": "2026-12-12 07:59",
  "nucleos": [
   {
-   "lat": -30.7538,
-   "lon": -64.4609,
-   "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.8808,
-   "lon": -65.3753,
-   "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.1342,
-   "lon": -64.6007,
-   "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -30.8536,
-   "lon": -64.5039,
-   "dbz": 50,
-   "max_dbz": 59,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -30.8627,
-   "lon": -64.7406,
-   "dbz": 50,
-   "max_dbz": 57,
-   "tope_km": 8.2
-  },
-  {
    "lat": -30.7901,
-   "lon": -64.8374,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -30.7448,
-   "lon": -64.7083,
-   "dbz": 50,
-   "max_dbz": 54,
+   "lon": -64.3963,
+   "dbz": 52,
+   "max_dbz": 52,
    "tope_km": 7.0
   },
   {
-   "lat": -30.9623,
-   "lon": -65.4076,
+   "lat": -30.9533,
+   "lon": -65.3215,
+   "dbz": 51,
+   "max_dbz": 57,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.8083,
+   "lon": -64.7083,
+   "dbz": 51,
+   "max_dbz": 58,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.1252,
+   "lon": -64.5254,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.8899,
+   "lon": -64.4931,
+   "dbz": 50,
+   "max_dbz": 58,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -30.917,
+   "lon": -64.6868,
    "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 8.2
+   "max_dbz": 52,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.8264,
+   "lon": -64.4931,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -30.8355,
+   "lon": -64.8159,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.3689,
+   "lon": -64.4394,
+   "dbz": 48,
+   "max_dbz": 53,
+   "tope_km": 8.8
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "Cosquin": {
+   "nucleos": 1,
+   "max_dbz": 57
+  }
+ },
  "localidades": {
   "San Marcos Sierras": {
-   "km": 14.7,
-   "max_dbz": 59,
-   "tope_km": 9.4,
+   "km": 18.0,
+   "max_dbz": 58,
+   "tope_km": 10.0,
    "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "muy intensa"
   },
-  "Capilla del Monte": {
-   "km": 2.3,
-   "max_dbz": 59,
+  "La Falda": {
+   "km": 4.6,
+   "max_dbz": 57,
    "tope_km": 9.4,
    "nivel": "muy intensa"
   },
-  "Los Sauces": {
-   "km": 2.6,
-   "max_dbz": 54,
+  "Santa María de Punilla": {
+   "km": 16.6,
+   "max_dbz": 57,
+   "tope_km": 9.4,
+   "cuenca_de": "Río Cosquín",
+   "nivel": "muy intensa"
+  },
+  "Valle Hermoso": {
+   "km": 3.9,
+   "max_dbz": 57,
+   "tope_km": 9.4,
+   "nivel": "muy intensa"
+  },
+  "Cruz del Eje": {
+   "km": 9.7,
+   "max_dbz": 52,
    "tope_km": 7.0,
+   "cuenca_de": "Cruz Del Eje",
    "nivel": "intensa"
   },
-  "Santa Isabel": {
-   "km": 8.7,
+  "Capilla del Monte": {
+   "km": 4.6,
    "max_dbz": 58,
-   "tope_km": 8.2,
-   "cuenca_de": "Río Seco (Quebrada de Luna)",
+   "tope_km": 10.0,
    "nivel": "muy intensa"
   },
-  "Quebrada de Luna": {
-   "km": 2.8,
-   "max_dbz": 58,
-   "tope_km": 8.2,
-   "nivel": "muy intensa"
-  },
-  "Canteras Quilpo": {
-   "km": 2.3,
+  "Casa Grande": {
+   "km": 6.2,
    "max_dbz": 57,
-   "tope_km": 8.2,
+   "tope_km": 9.4,
+   "cuenca_de": "Rio Grande De Punilla",
    "nivel": "muy intensa"
+  },
+  "Santa Isabel": {
+   "km": 3.2,
+   "max_dbz": 53,
+   "tope_km": 7.6,
+   "cuenca_de": "Arroyo Los Terrones",
+   "nivel": "intensa"
+  },
+  "San Roque": {
+   "km": 24.1,
+   "max_dbz": 57,
+   "tope_km": 9.4,
+   "cuenca_de": "Lago San Roque",
+   "nivel": "muy intensa"
+  },
+  "Paraje San Pellegrino": {
+   "km": 10.1,
+   "max_dbz": 52,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Pinto",
+   "nivel": "intensa"
   },
   "El Rincon": {
    "km": 4.0,
-   "max_dbz": 59,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "Los Cocos": {
+   "km": 4.7,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "Tosno": {
+   "km": 1.2,
+   "max_dbz": 57,
    "tope_km": 9.4,
    "nivel": "muy intensa"
+  },
+  "Villa Parque Siquiman": {
+   "km": 4.3,
+   "max_dbz": 53,
+   "tope_km": 8.8,
+   "nivel": "intensa"
   }
  },
- "minutos": 13
+ "minutos": 17
 }
