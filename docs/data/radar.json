@@ -1,31 +1,46 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 07:17",
+ "consultado": "2026-12-12 07:30",
  "radar": "RMA1",
- "observacion": "2026-12-12 07:04",
+ "observacion": "2026-12-12 07:13",
  "nucleos": [
   {
-   "lat": -30.5904,
-   "lon": -64.9988,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 7.6
+   "lat": -30.9714,
+   "lon": -65.0095,
+   "dbz": 51,
+   "max_dbz": 54,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -30.6176,
+   "lon": -64.7621,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Paraje Puesto del Gallo": {
-   "km": 3.8,
-   "max_dbz": 50,
-   "tope_km": 7.6,
+  "Tres Árboles": {
+   "km": 7.4,
+   "max_dbz": 54,
+   "tope_km": 11.1,
+   "cuenca_de": "Arroyo Orcoyana",
    "nivel": "intensa"
   },
-  "Los Chañaritos": {
-   "km": 3.2,
-   "max_dbz": 50,
-   "tope_km": 7.6,
-   "nivel": "intensa"
+  "Olivares de San Nicolás": {
+   "km": 8.8,
+   "max_dbz": 56,
+   "tope_km": 7.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Huascha": {
+   "km": 2.7,
+   "max_dbz": 56,
+   "tope_km": 7.0,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 14
+ "minutos": 18
 }
