@@ -1,186 +1,114 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 09:31",
+ "consultado": "2026-12-12 09:45",
  "radar": "RMA1",
- "observacion": "2026-12-12 09:12",
+ "observacion": "2026-12-12 09:30",
  "nucleos": [
   {
-   "lat": -32.2126,
-   "lon": -64.7513,
-   "dbz": 53,
+   "lat": -32.3465,
+   "lon": -64.4286,
+   "dbz": 52,
+   "max_dbz": 56,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -32.2037,
+   "lon": -64.6438,
+   "dbz": 52,
+   "max_dbz": 58,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.0257,
+   "lon": -63.7831,
+   "dbz": 51,
    "max_dbz": 61,
    "tope_km": 10.6
   },
   {
-   "lat": -32.2394,
-   "lon": -64.5254,
+   "lat": -31.2607,
+   "lon": -63.8692,
    "dbz": 51,
-   "max_dbz": 58,
+   "max_dbz": 56,
    "tope_km": 10.0
   },
   {
-   "lat": -31.0257,
-   "lon": -64.9127,
-   "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -30.9804,
-   "lon": -63.9445,
-   "dbz": 50,
-   "max_dbz": 57,
-   "tope_km": null
-  },
-  {
-   "lat": -32.1322,
-   "lon": -64.7513,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -31.0257,
-   "lon": -64.2242,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.0528,
+   "lat": -31.1342,
    "lon": -64.3641,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 7.0
+   "dbz": 50,
+   "max_dbz": 60,
+   "tope_km": 12.9
   },
   {
-   "lat": -32.0785,
-   "lon": -64.8804,
-   "dbz": 49,
-   "max_dbz": 53,
+   "lat": -30.8536,
+   "lon": -64.6007,
+   "dbz": 50,
+   "max_dbz": 52,
    "tope_km": 7.6
   },
   {
-   "lat": -31.1161,
-   "lon": -64.5147,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -31.441,
-   "lon": -64.0198,
-   "dbz": 48,
-   "max_dbz": 53,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.2155,
-   "lon": -63.9875,
-   "dbz": 48,
-   "max_dbz": 50,
+   "lat": -31.089,
+   "lon": -64.8051,
+   "dbz": 50,
+   "max_dbz": 58,
    "tope_km": 10.0
+  },
+  {
+   "lat": -31.089,
+   "lon": -64.0951,
+   "dbz": 49,
+   "max_dbz": 56,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -31.0257,
+   "lon": -63.9122,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.1252,
+   "lon": -64.0198,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 7.6
   }
  ],
  "cuencas": {
-  "Cosquin": {
+  "SierrasChicas": {
    "nucleos": 1,
-   "max_dbz": 51
+   "max_dbz": 60
   }
  },
  "localidades": {
-  "Villa de Soto": {
-   "km": 20.0,
-   "max_dbz": 58,
-   "tope_km": 10.6,
-   "cuenca_de": "Río Soto",
+  "Rio Ceballos": {
+   "km": 4.8,
+   "max_dbz": 60,
+   "tope_km": 12.9,
    "nivel": "muy intensa"
   },
-  "La Falda": {
-   "km": 3.2,
-   "max_dbz": 51,
-   "tope_km": 11.1,
-   "nivel": "intensa"
-  },
-  "Santa María de Punilla": {
-   "km": 17.1,
-   "max_dbz": 51,
-   "tope_km": 11.1,
-   "cuenca_de": "Río Cosquín",
-   "nivel": "intensa"
-  },
-  "Villa Cerro Azul": {
-   "km": 4.2,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "cuenca_de": "Rio San Vicente",
-   "nivel": "intensa"
-  },
-  "Valle Hermoso": {
-   "km": 2.9,
-   "max_dbz": 51,
-   "tope_km": 11.1,
-   "nivel": "intensa"
-  },
-  "Villa Quillinzo": {
-   "km": 1.1,
-   "max_dbz": 58,
-   "tope_km": 10.0,
+  "Unquillo": {
+   "km": 10.8,
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "cuenca_de": "Rio Ceballos",
    "nivel": "muy intensa"
   },
-  "Bañado de Soto": {
-   "km": 25.6,
-   "max_dbz": 58,
-   "tope_km": 10.6,
-   "cuenca_de": "San Guillermo De Soto",
-   "nivel": "muy intensa"
-  },
-  "Los Molles": {
-   "km": 12.6,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "cuenca_de": "Río San Cristóbal",
+  "San Marcos Sierras": {
+   "km": 8.7,
+   "max_dbz": 52,
+   "tope_km": 7.6,
+   "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "intensa"
   },
-  "Colonia Caroya": {
-   "km": 11.6,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "cuenca_de": "Río Carnero",
-   "nivel": "intensa"
-  },
-  "Casa Grande": {
-   "km": 6.6,
-   "max_dbz": 51,
-   "tope_km": 11.1,
-   "cuenca_de": "Rio Grande De Punilla",
-   "nivel": "intensa"
-  },
-  "Villa la Rivera": {
-   "km": 3.1,
-   "max_dbz": 58,
-   "tope_km": 10.0,
-   "nivel": "muy intensa"
-  },
-  "San Roque": {
-   "km": 24.9,
-   "max_dbz": 51,
-   "tope_km": 11.1,
-   "cuenca_de": "Lago San Roque",
-   "nivel": "intensa"
-  },
-  "El Durazno": {
+  "El Sauce": {
    "km": 3.9,
-   "max_dbz": 54,
-   "tope_km": 9.4,
-   "nivel": "intensa"
-  },
-  "San Vicente": {
-   "km": 1.1,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "nivel": "intensa"
+   "max_dbz": 60,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 19
+ "minutos": 15
 }
