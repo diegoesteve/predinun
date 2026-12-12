@@ -1,32 +1,54 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 12:34",
+ "consultado": "2026-12-12 12:45",
  "radar": "RMA1",
- "observacion": "2026-12-12 12:25",
+ "observacion": "2026-12-12 12:34",
  "nucleos": [
   {
-   "lat": -31.8545,
-   "lon": -64.1059,
-   "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": 7.6
-  },
-  {
    "lat": -31.7019,
-   "lon": -63.8907,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 7.6
+   "lon": -63.8154,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 10.0
   },
   {
-   "lat": -31.7738,
-   "lon": -64.0736,
-   "dbz": 50,
-   "max_dbz": 59,
-   "tope_km": 7.6
+   "lat": -31.8276,
+   "lon": -63.9875,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -31.5581,
+   "lon": -64.6653,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 9
+ "localidades": {
+  "Anisacate": {
+   "km": 29.6,
+   "max_dbz": 52,
+   "tope_km": 8.8,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "La Serranita": {
+   "km": 27.5,
+   "max_dbz": 52,
+   "tope_km": 8.8,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "La Paisanita": {
+   "km": 25.1,
+   "max_dbz": 52,
+   "tope_km": 8.8,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 11
 }
