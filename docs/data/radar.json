@@ -1,68 +1,75 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 13:00",
+ "consultado": "2026-12-12 13:15",
  "radar": "RMA1",
- "observacion": "2026-12-12 12:52",
+ "observacion": "2026-12-12 13:01",
  "nucleos": [
   {
-   "lat": -31.6121,
-   "lon": -64.5792,
+   "lat": -31.7828,
+   "lon": -63.7939,
    "dbz": 52,
    "max_dbz": 58,
-   "tope_km": 10.0
+   "tope_km": 11.1
   },
   {
-   "lat": -31.7199,
-   "lon": -63.8154,
-   "dbz": 50,
-   "max_dbz": 54,
+   "lat": -31.648,
+   "lon": -64.5362,
+   "dbz": 52,
+   "max_dbz": 57,
    "tope_km": 9.4
   },
   {
-   "lat": -31.8276,
-   "lon": -63.966,
+   "lat": -31.5941,
+   "lon": -64.6115,
    "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 7.6
+   "max_dbz": 50,
+   "tope_km": 8.2
   },
   {
-   "lat": -31.9442,
-   "lon": -63.8584,
+   "lat": -31.4681,
+   "lon": -63.8907,
    "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.8097,
-   "lon": -63.7401,
-   "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 9.4
+   "max_dbz": 54,
+   "tope_km": 7.6
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Anisacate": {
-   "km": 19.5,
-   "max_dbz": 58,
-   "tope_km": 10.0,
-   "cuenca_de": "Río Anizacate",
+  "Alta Gracia": {
+   "km": 12.5,
+   "max_dbz": 57,
+   "tope_km": 9.4,
+   "cuenca_de": "Arroyo Alta Gracia (Chicamtoltina)",
    "nivel": "muy intensa"
   },
-  "La Serranita": {
-   "km": 17.5,
-   "max_dbz": 58,
-   "tope_km": 10.0,
+  "Anisacate": {
+   "km": 23.1,
+   "max_dbz": 50,
+   "tope_km": 8.2,
    "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "La Serranita": {
+   "km": 21.1,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "Pozo del Tala": {
+   "km": 5.0,
+   "max_dbz": 57,
+   "tope_km": 9.4,
+   "cuenca_de": "Arroyo Los Paredones",
    "nivel": "muy intensa"
   },
   "La Paisanita": {
-   "km": 15.2,
-   "max_dbz": 58,
-   "tope_km": 10.0,
+   "km": 18.7,
+   "max_dbz": 50,
+   "tope_km": 8.2,
    "cuenca_de": "Río Anizacate",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   }
  },
- "minutos": 8
+ "minutos": 14
 }
