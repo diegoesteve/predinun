@@ -1,144 +1,258 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 08:45",
+ "consultado": "2026-12-12 09:00",
  "radar": "RMA1",
- "observacion": "2026-12-12 08:26",
+ "observacion": "2026-12-12 08:44",
  "nucleos": [
   {
-   "lat": -30.9442,
-   "lon": -64.3103,
+   "lat": -30.8808,
+   "lon": -65.0203,
    "dbz": 51,
-   "max_dbz": 57,
+   "max_dbz": 51,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -32.0338,
+   "lon": -64.8912,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.9714,
+   "lon": -64.4286,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -32.0874,
+   "lon": -64.8482,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -31.3329,
+   "lon": -64.1812,
+   "dbz": 50,
+   "max_dbz": 55,
    "tope_km": 8.8
   },
   {
-   "lat": -31.1613,
-   "lon": -64.3103,
-   "dbz": 51,
-   "max_dbz": 61,
+   "lat": -31.9352,
+   "lon": -64.9988,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -31.089,
+   "lon": -64.6868,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.0257,
+   "lon": -64.1812,
+   "dbz": 49,
+   "max_dbz": 53,
    "tope_km": 11.7
   },
   {
-   "lat": -30.8627,
-   "lon": -64.3641,
+   "lat": -30.9804,
+   "lon": -64.5469,
    "dbz": 49,
    "max_dbz": 53,
-   "tope_km": 10.6
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.8717,
+   "lon": -64.8159,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 8.2
   },
   {
    "lat": -30.908,
-   "lon": -64.5039,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 12.9
+   "lon": -64.235,
+   "dbz": 48,
+   "max_dbz": 53,
+   "tope_km": 11.7
   },
   {
-   "lat": -30.9442,
-   "lon": -64.7836,
-   "dbz": 49,
-   "max_dbz": 56,
+   "lat": -30.8989,
+   "lon": -64.945,
+   "dbz": 48,
+   "max_dbz": 51,
    "tope_km": 7.6
+  },
+  {
+   "lat": -31.2065,
+   "lon": -64.2242,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   }
  ],
  "cuencas": {
-  "SierrasChicas": {
+  "Capital": {
    "nucleos": 1,
-   "max_dbz": 61
+   "max_dbz": 55
   }
  },
  "localidades": {
-  "Rio Ceballos": {
-   "km": 2.0,
-   "max_dbz": 61,
-   "tope_km": 11.7,
-   "nivel": "muy intensa"
-  },
-  "Unquillo": {
-   "km": 6.0,
-   "max_dbz": 61,
-   "tope_km": 11.7,
-   "cuenca_de": "Rio Ceballos",
-   "nivel": "muy intensa"
-  },
-  "Salsipuedes": {
-   "km": 3.3,
-   "max_dbz": 61,
-   "tope_km": 11.7,
-   "nivel": "muy intensa"
-  },
-  "Ascochinga": {
-   "km": 2.8,
-   "max_dbz": 57,
+  "Cordoba": {
+   "km": 2.1,
+   "max_dbz": 55,
    "tope_km": 8.8,
-   "cuenca_de": "Río de San Miguel",
+   "cuenca_de": "Canal",
    "nivel": "muy intensa"
+  },
+  "La Granja": {
+   "km": 14.2,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Río La Granja",
+   "nivel": "intensa"
+  },
+  "Villa de Soto": {
+   "km": 3.9,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "nivel": "intensa"
   },
   "San Marcos Sierras": {
-   "km": 18.8,
-   "max_dbz": 52,
-   "tope_km": 12.9,
+   "km": 23.8,
+   "max_dbz": 53,
+   "tope_km": 9.4,
    "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "intensa"
   },
   "Jesús María": {
-   "km": 16.9,
-   "max_dbz": 57,
-   "tope_km": 8.8,
+   "km": 11.9,
+   "max_dbz": 53,
+   "tope_km": 11.7,
    "cuenca_de": "Jesus Maria",
+   "nivel": "intensa"
+  },
+  "Villa Dolores": {
+   "km": 13.8,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "cuenca_de": "Canal De Riego",
    "nivel": "muy intensa"
   },
   "Capilla del Monte": {
-   "km": 6.0,
-   "max_dbz": 52,
-   "tope_km": 12.9,
+   "km": 12.6,
+   "max_dbz": 53,
+   "tope_km": 9.4,
    "cuenca_de": "Río Dolores",
    "nivel": "intensa"
   },
-  "La Paz": {
-   "km": 8.9,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "cuenca_de": "Río Ascochinga",
-   "nivel": "muy intensa"
-  },
-  "San Esteban": {
-   "km": 2.5,
-   "max_dbz": 52,
-   "tope_km": 12.9,
-   "cuenca_de": "Arroyo La Pampilla",
+  "Bañado de Soto": {
+   "km": 12.0,
+   "max_dbz": 51,
+   "tope_km": 7.6,
+   "cuenca_de": "San Guillermo De Soto",
    "nivel": "intensa"
   },
-  "Colonia Hogar": {
-   "km": 8.5,
+  "Los Molles": {
+   "km": 20.9,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Río La Granja",
+   "nivel": "intensa"
+  },
+  "Colonia Caroya": {
+   "km": 7.6,
    "max_dbz": 53,
-   "tope_km": 10.6,
-   "cuenca_de": "Arroyo del Pozo",
-   "nivel": "intensa"
-  },
-  "El Sauce": {
-   "km": 5.0,
-   "max_dbz": 61,
    "tope_km": 11.7,
-   "nivel": "muy intensa"
-  },
-  "La Pampa": {
-   "km": 2.8,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "nivel": "muy intensa"
-  },
-  "Cañada Martel": {
-   "km": 3.8,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "nivel": "muy intensa"
-  },
-  "Los Cocos": {
-   "km": 2.6,
-   "max_dbz": 52,
-   "tope_km": 12.9,
+   "cuenca_de": "Río Carnero",
    "nivel": "intensa"
+  },
+  "La Paz": {
+   "km": 5.3,
+   "max_dbz": 53,
+   "tope_km": 11.7,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "El Corcovado el Torreon": {
+   "km": 38.3,
+   "max_dbz": 56,
+   "tope_km": 9.4,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "Santa Mónica": {
+   "km": 25.5,
+   "max_dbz": 56,
+   "tope_km": 9.4,
+   "cuenca_de": "Río Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "Las Tapias": {
+   "km": 9.4,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "muy intensa"
+  },
+  "Las Chacras Norte": {
+   "km": 3.7,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo Los Hornillos",
+   "nivel": "muy intensa"
+  },
+  "El Corcovado": {
+   "km": 37.6,
+   "max_dbz": 56,
+   "tope_km": 9.4,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "Villa de las Rosas": {
+   "km": 4.0,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "nivel": "muy intensa"
+  },
+  "El Durazno": {
+   "km": 9.6,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "cuenca_de": "Arroyo Sombra de Toro",
+   "nivel": "intensa"
+  },
+  "El Gateado": {
+   "km": 8.0,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Los Hornillos": {
+   "km": 3.7,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "nivel": "muy intensa"
+  },
+  "Parque Norte": {
+   "km": 3.8,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "nivel": "muy intensa"
+  },
+  "Quebrada de los Pozos": {
+   "km": 4.2,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 19
+ "minutos": 16
 }
