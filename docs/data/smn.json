@@ -1,7 +1,47 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-12 14:15",
+ "consultado": "2026-12-12 14:30",
  "alertas": [
+  {
+   "id": "2026_12_12_1713_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS",
+   "desde": "2026-12-12T17:13:00-03:00",
+   "hasta": "2026-12-12T18:13:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "zona": "SANTA FE: LA CAPITAL - SAN JERONIMO. ENTRE RIOS: DIAMANTE - PARANA.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_12_1713_cap_es.xml",
+   "desde_local": "12/12 17:13",
+   "hasta_local": "12/12 18:13",
+   "localidades": 5,
+   "poligonos": [
+    [
+     [
+      -60.98,
+      -32.02
+     ],
+     [
+      -60.8,
+      -31.62
+     ],
+     [
+      -60.17,
+      -31.71
+     ],
+     [
+      -60.35,
+      -32.23
+     ],
+     [
+      -60.98,
+      -32.02
+     ]
+    ]
+   ]
+  },
   {
    "id": "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_8",
    "tipo": "alerta",
@@ -23405,12 +23445,14 @@
    "CAP_20261212162508_Tormenta_Llanura_alertas_alertas_41"
   ],
   "Coronda": [
+   "2026_12_12_1713_cap_es",
    "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_41",
    "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_92",
    "CAP_20261212162508_Tormenta_Llanura_alertas_alertas_92",
    "CAP_20261212162508_Tormenta_Llanura_alertas_alertas_41"
   ],
   "Desvío Arijón": [
+   "2026_12_12_1713_cap_es",
    "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_41",
    "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_92",
    "CAP_20261212162508_Tormenta_Llanura_alertas_alertas_92",
@@ -23549,6 +23591,7 @@
    "CAP_20261212162508_Tormenta_Llanura_alertas_alertas_41"
   ],
   "Santa Fe": [
+   "2026_12_12_1713_cap_es",
    "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_41",
    "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_92",
    "CAP_20261212162508_Tormenta_Llanura_alertas_alertas_92",
@@ -23561,12 +23604,14 @@
    "CAP_20261212162508_Tormenta_Llanura_alertas_alertas_41"
   ],
   "Santo Tomé": [
+   "2026_12_12_1713_cap_es",
    "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_41",
    "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_92",
    "CAP_20261212162508_Tormenta_Llanura_alertas_alertas_92",
    "CAP_20261212162508_Tormenta_Llanura_alertas_alertas_41"
   ],
   "Sauce Viejo": [
+   "2026_12_12_1713_cap_es",
    "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_41",
    "CAP_20261212162509_Tormenta_Patagonia_alertas_alertas_92",
    "CAP_20261212162508_Tormenta_Llanura_alertas_alertas_92",
