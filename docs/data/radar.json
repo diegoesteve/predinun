@@ -1,20 +1,34 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 07:30",
+ "consultado": "2026-12-12 07:45",
  "radar": "RMA1",
- "observacion": "2026-12-12 07:13",
+ "observacion": "2026-12-12 07:22",
  "nucleos": [
   {
-   "lat": -30.9714,
-   "lon": -65.0095,
+   "lat": -30.7357,
+   "lon": -64.8804,
+   "dbz": 52,
+   "max_dbz": 59,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -30.6449,
+   "lon": -64.59,
    "dbz": 51,
-   "max_dbz": 54,
-   "tope_km": 11.1
+   "max_dbz": 58,
+   "tope_km": 8.2
   },
   {
    "lat": -30.6176,
-   "lon": -64.7621,
-   "dbz": 50,
+   "lon": -64.676,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -31.0347,
+   "lon": -64.9988,
+   "dbz": 49,
    "max_dbz": 56,
    "tope_km": 7.0
   }
@@ -22,25 +36,26 @@
  "cuencas": {},
  "localidades": {
   "Tres Árboles": {
-   "km": 7.4,
-   "max_dbz": 54,
-   "tope_km": 11.1,
-   "cuenca_de": "Arroyo Orcoyana",
-   "nivel": "intensa"
-  },
-  "Olivares de San Nicolás": {
-   "km": 8.8,
+   "km": 15.2,
    "max_dbz": 56,
    "tope_km": 7.0,
+   "cuenca_de": "Arroyo Orcoyana",
+   "nivel": "muy intensa"
+  },
+  "Olivares de San Nicolás": {
+   "km": 25.3,
+   "max_dbz": 58,
+   "tope_km": 8.2,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
   "Huascha": {
-   "km": 2.7,
-   "max_dbz": 56,
-   "tope_km": 7.0,
+   "km": 6.4,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 23
 }
