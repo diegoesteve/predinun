@@ -1,19 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 06:15",
+ "consultado": "2026-12-12 06:30",
  "radar": "RMA17",
- "observacion": "2026-12-12 06:05",
+ "observacion": "2026-12-12 06:21",
  "nucleos": [
   {
-   "lat": -32.5378,
-   "lon": -64.8908,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "lat": -32.1739,
+   "lon": -65.0007,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 11
+ "localidades": {
+  "Luyaba": {
+   "km": 5.7,
+   "max_dbz": 51,
+   "tope_km": 8.2,
+   "cuenca_de": "Acc Privado",
+   "nivel": "intensa"
+  },
+  "Los Romeros": {
+   "km": 21.2,
+   "max_dbz": 51,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 9
 }
