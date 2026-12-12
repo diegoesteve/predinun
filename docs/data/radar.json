@@ -1,116 +1,129 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 10:45",
+ "consultado": "2026-12-12 11:00",
  "radar": "RMA1",
- "observacion": "2026-12-12 10:26",
+ "observacion": "2026-12-12 10:44",
  "nucleos": [
   {
-   "lat": -31.2065,
-   "lon": -64.2134,
-   "dbz": 52,
-   "max_dbz": 61,
+   "lat": -32.2305,
+   "lon": -64.5039,
+   "dbz": 54,
+   "max_dbz": 63,
    "tope_km": 10.0
   },
   {
-   "lat": -31.1342,
-   "lon": -64.4824,
+   "lat": -31.2968,
+   "lon": -64.0843,
    "dbz": 51,
    "max_dbz": 58,
-   "tope_km": 10.0
+   "tope_km": 11.7
+  },
+  {
+   "lat": -32.1053,
+   "lon": -64.5362,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 10.6
   },
   {
    "lat": -31.2336,
-   "lon": -64.009,
-   "dbz": 50,
-   "max_dbz": 57,
-   "tope_km": 10.0
+   "lon": -64.3963,
+   "dbz": 51,
+   "max_dbz": 60,
+   "tope_km": 11.1
   },
   {
    "lat": -31.2787,
-   "lon": -63.7078,
-   "dbz": 49,
+   "lon": -63.8046,
+   "dbz": 50,
    "max_dbz": 56,
-   "tope_km": 12.3
+   "tope_km": 9.4
   },
   {
-   "lat": -32.4713,
-   "lon": -64.1489,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -31.1252,
-   "lon": -63.7616,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -31.1252,
+   "lat": -32.0158,
    "lon": -64.3641,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -31.1794,
+   "lon": -63.7401,
    "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 7.6
+   "max_dbz": 53,
+   "tope_km": 6.4
   }
  ],
  "cuencas": {
   "SierrasChicas": {
    "nucleos": 1,
-   "max_dbz": 52
-  },
-  "Cosquin": {
-   "nucleos": 1,
-   "max_dbz": 58
+   "max_dbz": 60
   }
  },
  "localidades": {
-  "Unquillo": {
-   "km": 11.6,
-   "max_dbz": 52,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio Ceballos",
+  "Villa Allende": {
+   "km": 9.3,
+   "max_dbz": 60,
+   "tope_km": 11.1,
+   "cuenca_de": "Arroyo Chico",
+   "nivel": "muy intensa"
+  },
+  "Mendiolaza": {
+   "km": 6.6,
+   "max_dbz": 60,
+   "tope_km": 11.1,
+   "cuenca_de": "Arroyo Santa Lucía",
+   "nivel": "muy intensa"
+  },
+  "Santa Rosa de Calamuchita": {
+   "km": 3.3,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "nivel": "muy intensa"
+  },
+  "Villa Quillinzo": {
+   "km": 1.4,
+   "max_dbz": 63,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "San Agustin": {
+   "km": 4.4,
+   "max_dbz": 50,
+   "tope_km": 8.2,
    "nivel": "intensa"
   },
-  "La Falda": {
-   "km": 4.6,
+  "El Corcovado el Torreon": {
+   "km": 6.3,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "Estación Juárez Celman": {
+   "km": 4.5,
    "max_dbz": 58,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
+  },
+  "Villa la Rivera": {
+   "km": 4.4,
+   "max_dbz": 63,
    "tope_km": 10.0,
    "nivel": "muy intensa"
   },
-  "Santa María de Punilla": {
-   "km": 14.4,
-   "max_dbz": 58,
-   "tope_km": 10.0,
-   "cuenca_de": "Río Cosquín",
+  "El Corcovado": {
+   "km": 3.8,
+   "max_dbz": 56,
+   "tope_km": 10.6,
    "nivel": "muy intensa"
   },
-  "Valle Hermoso": {
-   "km": 1.5,
+  "El Gateado": {
+   "km": 2.2,
    "max_dbz": 58,
-   "tope_km": 10.0,
-   "nivel": "muy intensa"
-  },
-  "Casa Grande": {
-   "km": 2.8,
-   "max_dbz": 58,
-   "tope_km": 10.0,
-   "nivel": "muy intensa"
-  },
-  "El Sauce": {
-   "km": 3.6,
-   "max_dbz": 52,
-   "tope_km": 7.6,
-   "nivel": "intensa"
-  },
-  "San Roque": {
-   "km": 22.5,
-   "max_dbz": 58,
-   "tope_km": 10.0,
-   "cuenca_de": "Lago San Roque",
+   "tope_km": 11.7,
    "nivel": "muy intensa"
   }
  },
- "minutos": 20
+ "minutos": 16
 }
