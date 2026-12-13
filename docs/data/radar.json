@@ -1,78 +1,53 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 07:45",
+ "consultado": "2026-12-13 08:00",
  "radar": "RMA1",
- "observacion": "2026-12-13 07:35",
+ "observacion": "2026-12-13 07:45",
  "nucleos": [
   {
-   "lat": -32.6582,
-   "lon": -64.7729,
-   "dbz": 52,
-   "max_dbz": 59,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -32.3733,
-   "lon": -64.9773,
-   "dbz": 50,
-   "max_dbz": 57,
+   "lat": -32.6938,
+   "lon": -64.6976,
+   "dbz": 49,
+   "max_dbz": 49,
    "tope_km": 6.4
   },
   {
-   "lat": -30.6085,
-   "lon": -63.7186,
-   "dbz": 49,
+   "lat": -30.2078,
+   "lon": -65.2139,
+   "dbz": 48,
    "max_dbz": 52,
-   "tope_km": 11.7
+   "tope_km": 14.1
+  },
+  {
+   "lat": -30.4084,
+   "lon": -64.0843,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 9.4
   }
  ],
  "cuencas": {},
  "localidades": {
   "Alpa Corral": {
-   "km": 4.2,
-   "max_dbz": 59,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio Barrancas",
-   "nivel": "muy intensa"
-  },
-  "Carpintería": {
-   "km": 4.2,
-   "max_dbz": 57,
+   "km": 2.5,
+   "max_dbz": 49,
    "tope_km": 6.4,
-   "nivel": "muy intensa"
-  },
-  "Villa de Merlo": {
-   "km": 4.2,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
   "Paso del Río Seco": {
-   "km": 26.6,
-   "max_dbz": 59,
-   "tope_km": 7.6,
-   "cuenca_de": "Río de las Barrancas",
-   "nivel": "muy intensa"
-  },
-  "Cerro de Oro": {
-   "km": 1.9,
-   "max_dbz": 57,
+   "km": 18.8,
+   "max_dbz": 49,
    "tope_km": 6.4,
-   "nivel": "muy intensa"
+   "cuenca_de": "Río de las Barrancas",
+   "nivel": "intensa"
   },
   "Santa Rita": {
-   "km": 37.9,
-   "max_dbz": 59,
-   "tope_km": 7.6,
+   "km": 30.5,
+   "max_dbz": 49,
+   "tope_km": 6.4,
    "cuenca_de": "Río Cuarto (Chocancharava)",
-   "nivel": "muy intensa"
-  },
-  "Unión de los Rios": {
-   "km": 1.1,
-   "max_dbz": 59,
-   "tope_km": 7.6,
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   }
  },
- "minutos": 10
+ "minutos": 16
 }
