@@ -1,97 +1,70 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 11:16",
+ "consultado": "2026-12-13 11:30",
  "radar": "RMA1",
- "observacion": "2026-12-13 10:57",
+ "observacion": "2026-12-13 11:16",
  "nucleos": [
   {
-   "lat": -31.0528,
-   "lon": -65.0956,
-   "dbz": 50,
+   "lat": -31.0981,
+   "lon": -65.0311,
+   "dbz": 52,
+   "max_dbz": 61,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.414,
+   "lon": -63.7401,
+   "dbz": 49,
+   "max_dbz": 55,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -31.2065,
+   "lon": -64.0628,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -31.08,
+   "lon": -64.0951,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -30.1987,
+   "lon": -64.4609,
+   "dbz": 49,
    "max_dbz": 51,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -30.9714,
-   "lon": -65.1494,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -30.9714,
-   "lon": -64.1274,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -31.1704,
-   "lon": -63.7508,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -30.8808,
-   "lon": -63.7401,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -31.387,
-   "lon": -63.7293,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -31.2697,
-   "lon": -63.7508,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -30.554,
-   "lon": -63.9552,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 4.1,
-   "descartado": "tope bajo (4.1 km)"
-  },
-  {
    "lat": -31.0166,
-   "lon": -64.235,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -30.9533,
-   "lon": -63.9015,
-   "dbz": 47,
+   "lon": -63.7616,
+   "dbz": 48,
    "max_dbz": 48,
    "tope_km": 7.6
+  },
+  {
+   "lat": -30.1713,
+   "lon": -64.3641,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Jesús María": {
-   "km": 3.0,
-   "max_dbz": 55,
-   "tope_km": 9.4,
-   "nivel": "muy intensa"
-  },
-  "Sinsacate": {
-   "km": 4.9,
-   "max_dbz": 55,
-   "tope_km": 9.4,
+  "Agua de Crespin": {
+   "km": 7.0,
+   "max_dbz": 61,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo Áspero",
    "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 15
 }
