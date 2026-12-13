@@ -1,79 +1,67 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 08:30",
+ "consultado": "2026-12-13 08:45",
  "radar": "RMA1",
- "observacion": "2026-12-13 08:12",
+ "observacion": "2026-12-13 08:30",
  "nucleos": [
   {
-   "lat": -32.1232,
-   "lon": -65.257,
-   "dbz": 51,
-   "max_dbz": 51,
+   "lat": -30.5085,
+   "lon": -64.8159,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -30.016,
+   "lon": -63.8584,
+   "dbz": 49,
+   "max_dbz": 59,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -30.5813,
+   "lon": -64.1274,
+   "dbz": 49,
+   "max_dbz": 52,
    "tope_km": 8.2
   },
   {
-   "lat": -32.4535,
-   "lon": -65.0311,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -30.4994,
-   "lon": -63.923,
+   "lat": -30.372,
+   "lon": -65.0633,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 11.1
+   "max_dbz": 52,
+   "tope_km": 10.0
   },
   {
-   "lat": -30.7175,
-   "lon": -63.7401,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -30.2808,
-   "lon": -65.1064,
+   "lat": -30.5722,
+   "lon": -63.8154,
    "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -30.3355,
-   "lon": -65.2247,
-   "dbz": 48,
-   "max_dbz": 50,
+   "max_dbz": 51,
    "tope_km": 13.5
   },
   {
-   "lat": -29.952,
-   "lon": -64.0198,
+   "lat": -30.4175,
+   "lon": -65.2247,
    "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 11.7
+   "max_dbz": 49,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.3446,
+   "lon": -65.2032,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 12.9
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Los Molles": {
-   "km": 3.7,
-   "max_dbz": 56,
-   "tope_km": 7.0,
-   "nivel": "muy intensa"
-  },
-  "Los Romeros": {
-   "km": 3.7,
-   "max_dbz": 51,
-   "tope_km": 8.2,
-   "nivel": "intensa"
-  },
-  "Conlara": {
-   "km": 3.0,
-   "max_dbz": 51,
-   "tope_km": 8.2,
+  "San Antonio": {
+   "km": 4.8,
+   "max_dbz": 52,
+   "tope_km": 10.0,
    "nivel": "intensa"
   }
  },
- "minutos": 18
+ "minutos": 15
 }
