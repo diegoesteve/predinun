@@ -1,82 +1,61 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 12:00",
+ "consultado": "2026-12-13 12:15",
  "radar": "RMA1",
- "observacion": "2026-12-13 11:43",
+ "observacion": "2026-12-13 12:02",
  "nucleos": [
   {
-   "lat": -31.8545,
-   "lon": -65.0203,
-   "dbz": 53,
-   "max_dbz": 61,
-   "tope_km": 7.0
+   "lat": -31.2065,
+   "lon": -64.9988,
+   "dbz": 52,
+   "max_dbz": 58,
+   "tope_km": 10.0
   },
   {
-   "lat": -31.2878,
-   "lon": -63.9983,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -31.5491,
-   "lon": -63.8154,
-   "dbz": 49,
+   "lat": -29.9245,
+   "lon": -64.7298,
+   "dbz": 52,
    "max_dbz": 56,
-   "tope_km": 7.0
+   "tope_km": 9.4
   },
   {
-   "lat": -31.2155,
-   "lon": -64.902,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -31.1704,
-   "lon": -63.9875,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.0438,
-   "lon": -64.0413,
-   "dbz": 48,
-   "max_dbz": 48,
+   "lat": -31.8545,
+   "lon": -64.9127,
+   "dbz": 51,
+   "max_dbz": 58,
    "tope_km": 6.4
   },
   {
-   "lat": -31.396,
-   "lon": -63.8046,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 7.0
+   "lat": -31.4591,
+   "lon": -63.9983,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
  "localidades": {
+  "San Carlos Minas": {
+   "km": 9.1,
+   "max_dbz": 58,
+   "tope_km": 10.0,
+   "cuenca_de": "Arroyo Los Barreales",
+   "nivel": "muy intensa"
+  },
   "Villa Dolores": {
-   "km": 13.7,
-   "max_dbz": 61,
-   "tope_km": 7.0,
+   "km": 22.8,
+   "max_dbz": 58,
+   "tope_km": 6.4,
    "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Las Rabonas": {
-   "km": 3.8,
-   "max_dbz": 61,
-   "tope_km": 7.0,
-   "nivel": "muy intensa"
-  },
-  "El Pantanillo": {
-   "km": 4.0,
-   "max_dbz": 61,
-   "tope_km": 7.0,
+  "Las Calles": {
+   "km": 5.9,
+   "max_dbz": 58,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo Las Heritas",
    "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 14
 }
