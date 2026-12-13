@@ -1,60 +1,73 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 09:00",
+ "consultado": "2026-12-13 09:16",
  "radar": "RMA1",
- "observacion": "2026-12-13 08:49",
+ "observacion": "2026-12-13 08:58",
  "nucleos": [
   {
-   "lat": -32.3465,
-   "lon": -65.1171,
-   "dbz": 53,
-   "max_dbz": 62,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -30.5176,
-   "lon": -64.6976,
+   "lat": -30.5449,
+   "lon": -64.6868,
    "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": null
+   "max_dbz": 58,
+   "tope_km": 14.1
   },
   {
-   "lat": -30.372,
-   "lon": -65.0633,
+   "lat": -30.5267,
+   "lon": -64.8374,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 15.2
+  },
+  {
+   "lat": -32.4,
+   "lon": -65.0526,
    "dbz": 50,
-   "max_dbz": 56,
+   "max_dbz": 54,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -30.5813,
+   "lon": -64.5147,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -30.4084,
+   "lon": -65.0526,
+   "dbz": 50,
+   "max_dbz": 52,
    "tope_km": 11.7
   },
   {
-   "lat": -30.016,
-   "lon": -63.7831,
-   "dbz": 49,
-   "max_dbz": 56,
-   "tope_km": 14.1
+   "lat": -30.0526,
+   "lon": -63.7401,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 13.5
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Santa Rosa del Conlara": {
-   "km": 5.2,
-   "max_dbz": 62,
-   "tope_km": 9.4,
-   "cuenca_de": "sin nombre",
-   "nivel": "muy intensa"
+  "Carpintería": {
+   "km": 4.5,
+   "max_dbz": 54,
+   "tope_km": 8.8,
+   "nivel": "intensa"
   },
   "Las Palmas": {
-   "km": 22.4,
-   "max_dbz": 60,
-   "tope_km": null,
+   "km": 25.1,
+   "max_dbz": 58,
+   "tope_km": 14.1,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
   "San Antonio": {
-   "km": 4.8,
-   "max_dbz": 56,
+   "km": 1.6,
+   "max_dbz": 52,
    "tope_km": 11.7,
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   }
  },
- "minutos": 11
+ "minutos": 18
 }
