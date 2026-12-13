@@ -1,53 +1,60 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 20:45",
+ "consultado": "2026-12-12 21:00",
  "radar": "RMA1",
- "observacion": "2026-12-12 20:36",
+ "observacion": "2026-12-12 20:45",
  "nucleos": [
   {
-   "lat": -32.8713,
-   "lon": -64.9127,
-   "dbz": 53,
-   "max_dbz": 64,
-   "tope_km": null
+   "lat": -32.8359,
+   "lon": -64.7621,
+   "dbz": 52,
+   "max_dbz": 65,
+   "tope_km": 14.7
   },
   {
-   "lat": -33.19,
-   "lon": -64.3641,
+   "lat": -33.2077,
+   "lon": -64.3963,
    "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 11.1
+   "max_dbz": 56,
+   "tope_km": 8.8
   },
   {
-   "lat": -33.1282,
-   "lon": -65.3538,
-   "dbz": 47,
-   "max_dbz": 48,
+   "lat": -33.137,
+   "lon": -64.8697,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -33.3842,
+   "lon": -64.7191,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -33.3048,
+   "lon": -64.7621,
+   "dbz": 48,
+   "max_dbz": 50,
    "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Tilisarao": {
-   "km": 42.1,
-   "max_dbz": 48,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "Villa el Chacay": {
-   "km": 4.7,
-   "max_dbz": 64,
-   "tope_km": null,
+  "Santa Catalina": {
+   "km": 3.2,
+   "max_dbz": 56,
+   "tope_km": 8.8,
    "nivel": "muy intensa"
   },
   "Santa Rita": {
-   "km": 37.7,
-   "max_dbz": 64,
-   "tope_km": null,
+   "km": 25.1,
+   "max_dbz": 65,
+   "tope_km": 14.7,
    "cuenca_de": "Río Cuarto (Chocancharava)",
    "nivel": "muy intensa"
   }
  },
- "minutos": 10
+ "minutos": 15
 }
