@@ -1,74 +1,103 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 21:16",
+ "consultado": "2026-12-12 21:30",
  "radar": "RMA1",
- "observacion": "2026-12-12 21:03",
+ "observacion": "2026-12-12 21:21",
  "nucleos": [
   {
-   "lat": -32.7116,
-   "lon": -64.6868,
-   "dbz": 54,
-   "max_dbz": 65,
-   "tope_km": null
+   "lat": -33.1635,
+   "lon": -63.7293,
+   "dbz": 53,
+   "max_dbz": 57,
+   "tope_km": 7.6
   },
   {
-   "lat": -33.2254,
-   "lon": -64.2995,
-   "dbz": 50,
-   "max_dbz": 53,
+   "lat": -32.5248,
+   "lon": -64.676,
+   "dbz": 53,
+   "max_dbz": 60,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -33.2431,
+   "lon": -64.0951,
+   "dbz": 52,
+   "max_dbz": 55,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -32.676,
+   "lon": -64.5254,
+   "dbz": 52,
+   "max_dbz": 65,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -32.4179,
+   "lon": -64.7406,
+   "dbz": 51,
+   "max_dbz": 60,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -33.1812,
+   "lon": -63.9445,
+   "dbz": 51,
+   "max_dbz": 59,
    "tope_km": 9.4
   },
   {
    "lat": -33.0308,
-   "lon": -64.5039,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -33.19,
-   "lon": -64.3856,
+   "lon": -64.3425,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 8.8
+   "max_dbz": 54,
+   "tope_km": 13.5
   },
   {
-   "lat": -33.1547,
-   "lon": -64.6653,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 14.1
+   "lat": -33.1635,
+   "lon": -64.3748,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 13.5
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Alpa Corral": {
-   "km": 4.5,
-   "max_dbz": 65,
-   "tope_km": null,
+  "La Cruz": {
+   "km": 26.6,
+   "max_dbz": 60,
+   "tope_km": 13.5,
+   "cuenca_de": "Río de la Cruz",
    "nivel": "muy intensa"
   },
-  "Santa Catalina": {
-   "km": 19.3,
-   "max_dbz": 56,
-   "tope_km": 12.9,
-   "cuenca_de": "Arroyo Santa Catalina",
+  "Rio de los Sauces": {
+   "km": 7.7,
+   "max_dbz": 60,
+   "tope_km": 13.5,
+   "cuenca_de": "Rio De Los Sauces",
    "nivel": "muy intensa"
   },
-  "Paso del Río Seco": {
-   "km": 16.7,
-   "max_dbz": 65,
-   "tope_km": null,
-   "cuenca_de": "Río de las Barrancas",
+  "Cañada del Sauce": {
+   "km": 10.2,
+   "max_dbz": 60,
+   "tope_km": 8.2,
+   "cuenca_de": "Rio Quillinzo",
    "nivel": "muy intensa"
   },
-  "Santa Rita": {
-   "km": 28.3,
-   "max_dbz": 65,
-   "tope_km": null,
-   "cuenca_de": "Río Cuarto (Chocancharava)",
+  "Paso Cabral": {
+   "km": 20.6,
+   "max_dbz": 60,
+   "tope_km": 13.5,
+   "cuenca_de": "Río de la Cruz",
+   "nivel": "muy intensa"
+  },
+  "Villa la Rivera": {
+   "km": 25.4,
+   "max_dbz": 60,
+   "tope_km": 8.2,
+   "cuenca_de": "Rio Quillinzo",
    "nivel": "muy intensa"
   }
  },
- "minutos": 13
+ "minutos": 9
 }
