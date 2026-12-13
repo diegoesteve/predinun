@@ -1,54 +1,34 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 12:31",
+ "consultado": "2026-12-13 12:45",
  "radar": "RMA1",
- "observacion": "2026-12-13 12:11",
+ "observacion": "2026-12-13 12:29",
  "nucleos": [
   {
-   "lat": -31.2517,
-   "lon": -64.988,
-   "dbz": 53,
-   "max_dbz": 61,
-   "tope_km": 9.4
+   "lat": -32.0427,
+   "lon": -63.7508,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -31.8814,
-   "lon": -64.8159,
-   "dbz": 53,
-   "max_dbz": 60,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "lat": -31.2968,
+   "lon": -64.9127,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -29.9337,
-   "lon": -64.6653,
-   "dbz": 53,
-   "max_dbz": 61,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -31.4951,
-   "lon": -63.9552,
+   "lat": -29.9794,
+   "lon": -64.5362,
    "dbz": 49,
-   "max_dbz": 56,
-   "tope_km": 7.0
+   "max_dbz": 54,
+   "tope_km": 11.1
   }
  ],
  "cuencas": {},
- "localidades": {
-  "San Carlos Minas": {
-   "km": 13.0,
-   "max_dbz": 61,
-   "tope_km": 9.4,
-   "cuenca_de": "Noguinet",
-   "nivel": "muy intensa"
-  },
-  "Sauce de los Quevedos": {
-   "km": 3.0,
-   "max_dbz": 61,
-   "tope_km": 9.4,
-   "nivel": "muy intensa"
-  }
- },
- "minutos": 20
+ "localidades": {},
+ "minutos": 16
 }
