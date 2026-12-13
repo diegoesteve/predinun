@@ -1,47 +1,7 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-13 05:39",
+ "consultado": "2026-12-13 05:45",
  "alertas": [
-  {
-   "id": "2026_12_13_0640_cap_es",
-   "tipo": "aviso a corto plazo",
-   "evento": "Tormentas fuertes",
-   "nivel": "naranja",
-   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "desde": "2026-12-13T06:40:00-03:00",
-   "hasta": "2026-12-13T08:40:00-03:00",
-   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
-   "zona": "CHACO: SAN FERNANDO. SANTA FE: GRAL OBLIGADO. CORRIENTES: BELLA VISTA - CONCEPCION - CORRIENTES - EMPEDRADO - GRAL PAZ - MBURUCUYA - SALADAS - SAN COSME - SAN LUIS DEL PALMAR - SAN ROQUE.",
-   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_0640_cap_es.xml",
-   "desde_local": "13/12 06:40",
-   "hasta_local": "13/12 08:40",
-   "localidades": 3,
-   "poligonos": [
-    [
-     [
-      -59.32,
-      -27.59
-     ],
-     [
-      -58.61,
-      -27.44
-     ],
-     [
-      -57.9,
-      -28.22
-     ],
-     [
-      -59.26,
-      -28.48
-     ],
-     [
-      -59.32,
-      -27.59
-     ]
-    ]
-   ]
-  },
   {
    "id": "2026_12_13_0759_cap_es",
    "tipo": "aviso a corto plazo",
@@ -25228,33 +25188,6 @@
   ]
  },
  "localidades_santafe": {
-  "El Rabón": [
-   "2026_12_13_0640_cap_es",
-   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_21",
-   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_21",
-   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_100",
-   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_42",
-   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_100"
-  ],
-  "Florencia": [
-   "2026_12_13_0640_cap_es",
-   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_21",
-   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_21",
-   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_100",
-   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_42",
-   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_100"
-  ],
-  "Las Toscas": [
-   "2026_12_13_0640_cap_es",
-   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_21",
-   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_21",
-   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_100",
-   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_42",
-   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_100"
-  ],
   "Angélica": [
    "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_18",
    "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_18",
@@ -26635,7 +26568,23 @@
    "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_42",
    "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_100"
   ],
+  "El Rabón": [
+   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_21",
+   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_21",
+   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_100",
+   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_42",
+   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_100"
+  ],
   "El Sombrerito": [
+   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_21",
+   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_21",
+   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_100",
+   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_42",
+   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_100"
+  ],
+  "Florencia": [
    "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_21",
    "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_21",
    "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_42",
@@ -26724,6 +26673,14 @@
    "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_100"
   ],
   "Las Garzas": [
+   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_21",
+   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_21",
+   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_100",
+   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_42",
+   "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_100"
+  ],
+  "Las Toscas": [
    "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_21",
    "CAP_20261213032149_Tormenta_Llanura_alertas_alertas_21",
    "CAP_20261213032149_Tormenta_Patagonia_alertas_alertas_42",
