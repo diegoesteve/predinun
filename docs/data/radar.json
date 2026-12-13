@@ -1,103 +1,87 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-12 21:45",
+ "consultado": "2026-12-12 22:00",
  "radar": "RMA1",
- "observacion": "2026-12-12 21:30",
+ "observacion": "2026-12-12 21:49",
  "nucleos": [
   {
-   "lat": -33.1812,
-   "lon": -63.7508,
-   "dbz": 52,
-   "max_dbz": 59,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -32.7027,
-   "lon": -64.4394,
+   "lat": -32.4446,
+   "lon": -64.4931,
    "dbz": 51,
-   "max_dbz": 66,
+   "max_dbz": 61,
    "tope_km": null
   },
   {
-   "lat": -32.4357,
-   "lon": -64.6545,
+   "lat": -33.1458,
+   "lon": -63.7724,
    "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -33.2254,
-   "lon": -63.8799,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -33.0928,
-   "lon": -64.1704,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -33.1282,
-   "lon": -63.9875,
-   "dbz": 50,
-   "max_dbz": 50,
+   "max_dbz": 55,
    "tope_km": 8.8
   },
   {
-   "lat": -33.0131,
-   "lon": -64.235,
+   "lat": -33.0662,
+   "lon": -63.9337,
+   "dbz": 51,
+   "max_dbz": 57,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -32.8359,
+   "lon": -64.1381,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -32.7116,
+   "lon": -64.7621,
    "dbz": 49,
-   "max_dbz": 54,
+   "max_dbz": 56,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -33.0397,
+   "lon": -64.0736,
+   "dbz": 49,
+   "max_dbz": 52,
    "tope_km": 12.9
   },
   {
-   "lat": -32.3108,
-   "lon": -64.7729,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -33.19,
-   "lon": -64.3103,
-   "dbz": 48,
-   "max_dbz": 50,
+   "lat": -33.1812,
+   "lon": -63.8369,
+   "dbz": 49,
+   "max_dbz": 54,
    "tope_km": 11.1
-  },
-  {
-   "lat": -33.296,
-   "lon": -63.9768,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
   "La Cruz": {
-   "km": 18.6,
-   "max_dbz": 57,
-   "tope_km": 10.0,
+   "km": 10.9,
+   "max_dbz": 61,
+   "tope_km": null,
    "cuenca_de": "Río de la Cruz",
+   "nivel": "muy intensa"
+  },
+  "Alpa Corral": {
+   "km": 4.9,
+   "max_dbz": 56,
+   "tope_km": 6.4,
    "nivel": "muy intensa"
   },
   "Paso Cabral": {
-   "km": 14.6,
-   "max_dbz": 57,
-   "tope_km": 10.0,
-   "cuenca_de": "Río de la Cruz",
+   "km": 3.6,
+   "max_dbz": 61,
+   "tope_km": null,
    "nivel": "muy intensa"
   },
-  "Chucul": {
-   "km": 4.7,
-   "max_dbz": 54,
-   "tope_km": 12.9,
-   "nivel": "intensa"
+  "Santa Rita": {
+   "km": 32.8,
+   "max_dbz": 56,
+   "tope_km": 6.4,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "muy intensa"
   }
  },
- "minutos": 15
+ "minutos": 12
 }
