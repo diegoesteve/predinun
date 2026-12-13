@@ -1,68 +1,68 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 10:30",
+ "consultado": "2026-12-13 10:45",
  "radar": "RMA1",
- "observacion": "2026-12-13 10:02",
+ "observacion": "2026-12-13 10:30",
  "nucleos": [
   {
-   "lat": -30.4084,
-   "lon": -64.5792,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 9.4
+   "lat": -30.8355,
+   "lon": -63.9768,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 12.9
   },
   {
-   "lat": -30.9442,
-   "lon": -63.8046,
+   "lat": -31.3238,
+   "lon": -63.8692,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -30.8899,
+   "lon": -64.1919,
    "dbz": 49,
    "max_dbz": 54,
    "tope_km": 6.4
   },
   {
-   "lat": -30.8264,
-   "lon": -64.2027,
+   "lat": -30.5267,
+   "lon": -64.3533,
    "dbz": 49,
    "max_dbz": 51,
-   "tope_km": 9.4
+   "tope_km": 10.6
   },
   {
-   "lat": -30.7357,
-   "lon": -64.2242,
+   "lat": -31.0619,
+   "lon": -65.1386,
    "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 10.0
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -30.372,
-   "lon": -64.676,
+   "lat": -30.463,
+   "lon": -64.4394,
    "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.7811,
-   "lon": -64.1059,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -30.8808,
-   "lon": -64.2672,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 4.7,
-   "descartado": "tope bajo (4.7 km)"
+   "max_dbz": 49,
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Las Manzanas": {
-   "km": 3.7,
+  "Cañada de Rio Pinto": {
+   "km": 9.4,
    "max_dbz": 51,
-   "tope_km": 10.0,
+   "tope_km": 10.6,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "San Pedro de Toyos": {
+   "km": 1.2,
+   "max_dbz": 49,
+   "tope_km": 8.8,
    "nivel": "intensa"
   }
  },
- "minutos": 28
+ "minutos": 15
 }
