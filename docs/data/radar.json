@@ -1,10 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 20:30",
+ "consultado": "2026-12-13 20:45",
  "radar": "RMA1",
- "observacion": "2026-12-13 20:16",
- "nucleos": [],
+ "observacion": "2026-12-13 20:25",
+ "nucleos": [
+  {
+   "lat": -31.5581,
+   "lon": -65.0526,
+   "dbz": 51,
+   "max_dbz": 57,
+   "tope_km": 6.4
+  }
+ ],
  "cuencas": {},
- "localidades": {},
- "minutos": 14
+ "localidades": {
+  "Villa Dolores": {
+   "km": 41.5,
+   "max_dbz": 57,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo De Las Tapias",
+   "nivel": "muy intensa"
+  },
+  "San Lorenzo": {
+   "km": 11.6,
+   "max_dbz": 57,
+   "tope_km": 6.4,
+   "cuenca_de": "Río Panaholma",
+   "nivel": "muy intensa"
+  },
+  "Panaholma": {
+   "km": 5.7,
+   "max_dbz": 57,
+   "tope_km": 6.4,
+   "cuenca_de": "Río Panaholma",
+   "nivel": "muy intensa"
+  },
+  "Mina Clavero": {
+   "km": 19.9,
+   "max_dbz": 57,
+   "tope_km": 6.4,
+   "cuenca_de": "Panaholma",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 20
 }
