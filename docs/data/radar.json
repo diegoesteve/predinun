@@ -1,61 +1,54 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 12:15",
+ "consultado": "2026-12-13 12:31",
  "radar": "RMA1",
- "observacion": "2026-12-13 12:02",
+ "observacion": "2026-12-13 12:11",
  "nucleos": [
   {
-   "lat": -31.2065,
-   "lon": -64.9988,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -29.9245,
-   "lon": -64.7298,
-   "dbz": 52,
-   "max_dbz": 56,
+   "lat": -31.2517,
+   "lon": -64.988,
+   "dbz": 53,
+   "max_dbz": 61,
    "tope_km": 9.4
   },
   {
-   "lat": -31.8545,
-   "lon": -64.9127,
-   "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 6.4
+   "lat": -31.8814,
+   "lon": -64.8159,
+   "dbz": 53,
+   "max_dbz": 60,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -31.4591,
-   "lon": -63.9983,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 6.4
+   "lat": -29.9337,
+   "lon": -64.6653,
+   "dbz": 53,
+   "max_dbz": 61,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.4951,
+   "lon": -63.9552,
+   "dbz": 49,
+   "max_dbz": 56,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
   "San Carlos Minas": {
-   "km": 9.1,
-   "max_dbz": 58,
-   "tope_km": 10.0,
-   "cuenca_de": "Arroyo Los Barreales",
+   "km": 13.0,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "cuenca_de": "Noguinet",
    "nivel": "muy intensa"
   },
-  "Villa Dolores": {
-   "km": 22.8,
-   "max_dbz": 58,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo De Las Tapias",
-   "nivel": "muy intensa"
-  },
-  "Las Calles": {
-   "km": 5.9,
-   "max_dbz": 58,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo Las Heritas",
+  "Sauce de los Quevedos": {
+   "km": 3.0,
+   "max_dbz": 61,
+   "tope_km": 9.4,
    "nivel": "muy intensa"
   }
  },
- "minutos": 14
+ "minutos": 20
 }
