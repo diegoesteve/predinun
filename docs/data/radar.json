@@ -1,95 +1,67 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 23:00",
+ "consultado": "2026-12-13 23:15",
  "radar": "RMA1",
- "observacion": "2026-12-13 22:52",
+ "observacion": "2026-12-13 23:01",
  "nucleos": [
   {
    "lat": -31.9711,
-   "lon": -64.5039,
+   "lon": -64.4178,
    "dbz": 53,
-   "max_dbz": 63,
-   "tope_km": 11.1
+   "max_dbz": 66,
+   "tope_km": 8.8
   },
   {
-   "lat": -32.0338,
-   "lon": -65.4937,
+   "lat": -32.0517,
+   "lon": -65.1924,
    "dbz": 50,
-   "max_dbz": 56,
+   "max_dbz": 59,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -32.0517,
+   "lon": -65.4183,
+   "dbz": 50,
+   "max_dbz": 55,
    "tope_km": 11.7
   },
   {
-   "lat": -31.8097,
-   "lon": -64.6976,
-   "dbz": 49,
+   "lat": -31.8007,
+   "lon": -64.633,
+   "dbz": 48,
    "max_dbz": 53,
-   "tope_km": 6.4
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
    "lat": -32.1411,
-   "lon": -64.4716,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 8.8
+   "lon": -64.4178,
+   "dbz": 47,
+   "max_dbz": 49,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Santa Rosa de Calamuchita": {
-   "km": 9.4,
-   "max_dbz": 63,
-   "tope_km": 11.1,
-   "cuenca_de": "Arroyo El Sauce",
-   "nivel": "muy intensa"
-  },
-  "Villa General Belgrano": {
-   "km": 2.9,
-   "max_dbz": 63,
-   "tope_km": 11.1,
-   "cuenca_de": "Arroyo La Barranca De Los Loros",
-   "nivel": "muy intensa"
-  },
-  "Potrero de Garay": {
-   "km": 12.1,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio San Pedro",
-   "nivel": "intensa"
-  },
-  "El Corcovado el Torreon": {
-   "km": 20.8,
-   "max_dbz": 63,
-   "tope_km": 11.1,
-   "cuenca_de": "Rio Santa Rosa",
-   "nivel": "muy intensa"
-  },
-  "El Corcovado": {
-   "km": 17.8,
-   "max_dbz": 63,
-   "tope_km": 11.1,
-   "cuenca_de": "Rio Santa Rosa",
-   "nivel": "muy intensa"
-  },
-  "La Boca del Río": {
-   "km": 27.1,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
-  },
-  "Villa la Merced": {
-   "km": 18.3,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
-  },
-  "Villa Rumipal": {
-   "km": 4.3,
-   "max_dbz": 52,
+  "San Agustin": {
+   "km": 4.2,
+   "max_dbz": 66,
    "tope_km": 8.8,
-   "nivel": "intensa"
+   "nivel": "muy intensa"
+  },
+  "Los Molinos": {
+   "km": 12.2,
+   "max_dbz": 66,
+   "tope_km": 8.8,
+   "cuenca_de": "Rio Los Molinos",
+   "nivel": "muy intensa"
+  },
+  "Los Cajones": {
+   "km": 4.1,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 8
+ "minutos": 14
 }
