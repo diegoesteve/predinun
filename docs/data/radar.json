@@ -1,134 +1,106 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 01:45",
+ "consultado": "2026-12-14 02:00",
  "radar": "RMA1",
- "observacion": "2026-12-14 01:28",
+ "observacion": "2026-12-14 01:47",
  "nucleos": [
   {
-   "lat": -31.675,
-   "lon": -64.7083,
+   "lat": -32.0874,
+   "lon": -65.1171,
    "dbz": 51,
    "max_dbz": 56,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -32.7915,
-   "lon": -64.9773,
+   "lat": -31.5851,
+   "lon": -64.7513,
    "dbz": 50,
-   "max_dbz": 57,
-   "tope_km": 9.4
+   "max_dbz": 52,
+   "tope_km": 8.2
   },
   {
-   "lat": -32.1322,
-   "lon": -65.2462,
+   "lat": -31.7199,
+   "lon": -63.7616,
    "dbz": 49,
    "max_dbz": 52,
    "tope_km": 5.3,
    "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -31.4771,
-   "lon": -64.988,
+   "lat": -32.0964,
+   "lon": -65.5905,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 4.7,
-   "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -31.7648,
-   "lon": -65.1602,
-   "dbz": 49,
-   "max_dbz": 49,
+   "max_dbz": 54,
    "tope_km": 8.2
   },
   {
-   "lat": -31.621,
-   "lon": -64.8051,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.7019,
-   "lon": -63.9875,
-   "dbz": 49,
-   "max_dbz": 49,
+   "lat": -31.684,
+   "lon": -63.9337,
+   "dbz": 48,
+   "max_dbz": 51,
    "tope_km": 6.4
   },
   {
-   "lat": -31.5131,
-   "lon": -64.8912,
+   "lat": -32.4268,
+   "lon": -64.0736,
    "dbz": 48,
-   "max_dbz": 55,
-   "tope_km": 8.2
+   "max_dbz": 50,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -32.2751,
+   "lon": -64.2134,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -32.3644,
+   "lon": -64.1381,
+   "dbz": 47,
+   "max_dbz": 48,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "SanAntonio_CPaz": {
+   "nucleos": 1,
+   "max_dbz": 52
+  }
+ },
  "localidades": {
-  "Villa Dolores": {
-   "km": 51.4,
-   "max_dbz": 55,
+  "Villa Carlos Paz": {
+   "km": 31.4,
+   "max_dbz": 52,
    "tope_km": 8.2,
-   "cuenca_de": "Arroyo De Las Tapias",
-   "nivel": "muy intensa"
-  },
-  "San Lorenzo": {
-   "km": 21.3,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "cuenca_de": "Río Panaholma",
-   "nivel": "muy intensa"
-  },
-  "Anisacate": {
-   "km": 38.3,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "cuenca_de": "Río Anizacate",
+   "cuenca_de": "Rio San Antonio",
    "nivel": "intensa"
   },
-  "Panaholma": {
-   "km": 18.7,
-   "max_dbz": 55,
+  "Cuesta Blanca": {
+   "km": 19.4,
+   "max_dbz": 52,
    "tope_km": 8.2,
-   "cuenca_de": "Río Panaholma",
-   "nivel": "muy intensa"
-  },
-  "Mina Clavero": {
-   "km": 27.8,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "cuenca_de": "Panaholma",
-   "nivel": "muy intensa"
-  },
-  "La Serranita": {
-   "km": 35.1,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "cuenca_de": "Río Anizacate",
+   "cuenca_de": "Rio San Antonio",
    "nivel": "intensa"
   },
-  "Altautina": {
-   "km": 2.8,
-   "max_dbz": 49,
+  "Mayu Sumaj": {
+   "km": 23.7,
+   "max_dbz": 52,
    "tope_km": 8.2,
-   "cuenca_de": "Arroyo de Altautina",
+   "cuenca_de": "Rio San Antonio",
    "nivel": "intensa"
   },
-  "La Cortadera": {
-   "km": 20.8,
-   "max_dbz": 49,
+  "Tala Huasi": {
+   "km": 21.1,
+   "max_dbz": 52,
    "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "La Paisanita": {
-   "km": 32.4,
-   "max_dbz": 53,
-   "tope_km": 7.0,
-   "cuenca_de": "Río Anizacate",
+   "cuenca_de": "Rio San Antonio",
    "nivel": "intensa"
   }
  },
- "minutos": 17
+ "minutos": 14
 }
