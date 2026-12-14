@@ -1,136 +1,159 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 00:15",
+ "consultado": "2026-12-14 00:30",
  "radar": "RMA1",
- "observacion": "2026-12-13 23:57",
+ "observacion": "2026-12-14 00:15",
  "nucleos": [
   {
-   "lat": -31.989,
-   "lon": -63.9552,
-   "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -32.3911,
-   "lon": -65.0311,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -31.9263,
-   "lon": -65.4291,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -32.4981,
-   "lon": -65.2462,
-   "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -31.8097,
-   "lon": -65.4829,
-   "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -31.8994,
-   "lon": -64.1166,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -32.6671,
-   "lon": -65.1817,
-   "dbz": 50,
-   "max_dbz": 52,
+   "lat": -31.9621,
+   "lon": -65.1709,
+   "dbz": 52,
+   "max_dbz": 59,
    "tope_km": 9.4
   },
   {
-   "lat": -31.7289,
-   "lon": -64.7298,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -32.6049,
-   "lon": -65.0956,
-   "dbz": 48,
+   "lat": -31.8366,
+   "lon": -65.3861,
+   "dbz": 51,
    "max_dbz": 51,
    "tope_km": 8.2
   },
   {
-   "lat": -32.3019,
-   "lon": -65.3215,
-   "dbz": 48,
-   "max_dbz": 50,
+   "lat": -31.7019,
+   "lon": -65.4291,
+   "dbz": 51,
+   "max_dbz": 56,
    "tope_km": 7.6
   },
   {
-   "lat": -32.3108,
-   "lon": -63.7401,
-   "dbz": 48,
-   "max_dbz": 48,
+   "lat": -31.9532,
+   "lon": -65.0203,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -32.2662,
+   "lon": -65.1817,
+   "dbz": 50,
+   "max_dbz": 51,
    "tope_km": 8.8
   },
   {
-   "lat": -32.4535,
-   "lon": -65.1709,
+   "lat": -32.4624,
+   "lon": -64.988,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.9442,
+   "lon": -65.257,
+   "dbz": 49,
+   "max_dbz": 55,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.8276,
+   "lon": -65.4721,
    "dbz": 48,
    "max_dbz": 50,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -32.0517,
+   "lon": -65.1494,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.7738,
+   "lon": -64.6115,
+   "dbz": 47,
+   "max_dbz": 49,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -33.2077,
+   "lon": -63.9445,
+   "dbz": 46,
+   "max_dbz": 46,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Carpintería": {
-   "km": 2.9,
-   "max_dbz": 57,
-   "tope_km": 8.8,
+  "Villa Dolores": {
+   "km": 2.6,
+   "max_dbz": 59,
+   "tope_km": 9.4,
    "nivel": "muy intensa"
   },
-  "Anisacate": {
-   "km": 29.5,
-   "max_dbz": 54,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Anizacate",
+  "Los Molles": {
+   "km": 3.6,
+   "max_dbz": 53,
+   "tope_km": 10.0,
    "nivel": "intensa"
   },
-  "La Serranita": {
-   "km": 25.7,
-   "max_dbz": 54,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Anizacate",
+  "Cortaderas": {
+   "km": 2.6,
+   "max_dbz": 53,
+   "tope_km": 10.0,
    "nivel": "intensa"
   },
-  "Cerro de Oro": {
+  "Las Tapias": {
+   "km": 7.2,
+   "max_dbz": 50,
+   "tope_km": 6.4,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "intensa"
+  },
+  "Las Chacras Norte": {
+   "km": 2.7,
+   "max_dbz": 50,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  },
+  "Villa de las Rosas": {
+   "km": 1.9,
+   "max_dbz": 50,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  },
+  "Pueblito": {
    "km": 4.8,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "nivel": "muy intensa"
-  },
-  "La Paisanita": {
-   "km": 23.3,
-   "max_dbz": 54,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Anizacate",
+   "max_dbz": 50,
+   "tope_km": 6.4,
    "nivel": "intensa"
   },
-  "Concarán": {
-   "km": 3.1,
-   "max_dbz": 58,
-   "tope_km": 11.1,
+  "Los Cajones": {
+   "km": 21.4,
+   "max_dbz": 59,
+   "tope_km": 9.4,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Los Callejones": {
+   "km": 3.0,
+   "max_dbz": 55,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
+  },
+  "Quebrada de los Pozos": {
+   "km": 4.5,
+   "max_dbz": 50,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  },
+  "Villa Sarmiento": {
+   "km": 3.9,
+   "max_dbz": 59,
+   "tope_km": 9.4,
    "nivel": "muy intensa"
   }
  },
- "minutos": 19
+ "minutos": 15
 }
