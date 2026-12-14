@@ -1,67 +1,121 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 23:15",
+ "consultado": "2026-12-13 23:30",
  "radar": "RMA1",
- "observacion": "2026-12-13 23:01",
+ "observacion": "2026-12-13 23:11",
  "nucleos": [
   {
-   "lat": -31.9711,
-   "lon": -64.4178,
-   "dbz": 53,
-   "max_dbz": 66,
-   "tope_km": 8.8
-  },
-  {
    "lat": -32.0517,
-   "lon": -65.1924,
-   "dbz": 50,
-   "max_dbz": 59,
+   "lon": -65.1171,
+   "dbz": 53,
+   "max_dbz": 58,
    "tope_km": 7.6
   },
   {
-   "lat": -32.0517,
-   "lon": -65.4183,
+   "lat": -31.9711,
+   "lon": -64.3425,
+   "dbz": 52,
+   "max_dbz": 63,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -32.2215,
+   "lon": -65.4291,
    "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 11.7
+   "max_dbz": 54,
+   "tope_km": 10.0
   },
   {
-   "lat": -31.8007,
-   "lon": -64.633,
+   "lat": -32.0696,
+   "lon": -65.3323,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -32.2126,
+   "lon": -65.2785,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -31.8187,
+   "lon": -64.5147,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -32.1501,
+   "lon": -65.4076,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -32.1858,
+   "lon": -64.321,
    "dbz": 48,
-   "max_dbz": 53,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "max_dbz": 51,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -32.1411,
-   "lon": -64.4178,
-   "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 8.2
+   "lat": -32.0248,
+   "lon": -64.4286,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
   "San Agustin": {
-   "km": 4.2,
-   "max_dbz": 66,
+   "km": 3.0,
+   "max_dbz": 63,
    "tope_km": 8.8,
    "nivel": "muy intensa"
   },
+  "Potrero de Garay": {
+   "km": 4.3,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  },
   "Los Molinos": {
-   "km": 12.2,
-   "max_dbz": 66,
+   "km": 12.0,
+   "max_dbz": 63,
    "tope_km": 8.8,
    "cuenca_de": "Rio Los Molinos",
    "nivel": "muy intensa"
   },
-  "Los Cajones": {
-   "km": 4.1,
-   "max_dbz": 55,
-   "tope_km": 11.7,
-   "nivel": "muy intensa"
+  "Parque Calmayo": {
+   "km": 3.5,
+   "max_dbz": 50,
+   "tope_km": 7.0,
+   "nivel": "intensa"
+  },
+  "La Boca del Río": {
+   "km": 10.0,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "intensa"
+  },
+  "Villa la Merced": {
+   "km": 1.1,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "intensa"
+  },
+  "Villa Ciudad de America": {
+   "km": 3.4,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "nivel": "intensa"
   }
  },
- "minutos": 14
+ "minutos": 20
 }
