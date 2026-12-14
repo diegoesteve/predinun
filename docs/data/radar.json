@@ -1,19 +1,66 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 08:15",
+ "consultado": "2026-12-14 08:30",
  "radar": "RMA1",
- "observacion": "2026-12-14 08:02",
+ "observacion": "2026-12-14 08:20",
  "nucleos": [
   {
-   "lat": -30.7085,
-   "lon": -64.4071,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
+   "lat": -30.7448,
+   "lon": -64.5685,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -30.6085,
+   "lon": -63.8046,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -30.5722,
+   "lon": -64.3856,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 13
+ "localidades": {
+  "Cañada de Rio Pinto": {
+   "km": 14.7,
+   "max_dbz": 52,
+   "tope_km": 6.4,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Los Sauces": {
+   "km": 11.3,
+   "max_dbz": 57,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo Los Sauces",
+   "nivel": "muy intensa"
+  },
+  "El Carrizal": {
+   "km": 6.5,
+   "max_dbz": 57,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo del Carrizal",
+   "nivel": "muy intensa"
+  },
+  "Charbonier": {
+   "km": 2.1,
+   "max_dbz": 57,
+   "tope_km": 7.0,
+   "nivel": "muy intensa"
+  },
+  "Ischilín": {
+   "km": 2.3,
+   "max_dbz": 52,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 10
 }
