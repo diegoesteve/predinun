@@ -1,34 +1,25 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 03:15",
+ "consultado": "2026-12-14 03:30",
  "radar": "RMA1",
- "observacion": "2026-12-14 03:00",
+ "observacion": "2026-12-14 03:19",
  "nucleos": [
   {
-   "lat": -31.5761,
-   "lon": -64.0198,
+   "lat": -31.5671,
+   "lon": -65.3968,
    "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -31.5401,
-   "lon": -65.5905,
-   "dbz": 49,
-   "max_dbz": 54,
+   "max_dbz": 56,
    "tope_km": 9.4
-  },
-  {
-   "lat": -31.648,
-   "lon": -63.7186,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 4.7,
-   "descartado": "tope bajo (4.7 km)"
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 15
+ "localidades": {
+  "El Medanito": {
+   "km": 4.6,
+   "max_dbz": 56,
+   "tope_km": 9.4,
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 12
 }
