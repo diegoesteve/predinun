@@ -1,25 +1,65 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 03:30",
+ "consultado": "2026-12-14 03:47",
  "radar": "RMA1",
- "observacion": "2026-12-14 03:19",
+ "observacion": "2026-12-14 03:37",
  "nucleos": [
   {
-   "lat": -31.5671,
-   "lon": -65.3968,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 9.4
+   "lat": -31.5581,
+   "lon": -65.1924,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -32.3911,
+   "lon": -65.0095,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -31.7019,
+   "lon": -65.1817,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 10.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "El Medanito": {
+  "San Carlos Minas": {
+   "km": 41.3,
+   "max_dbz": 53,
+   "tope_km": 7.6,
+   "cuenca_de": "Jaime",
+   "nivel": "intensa"
+  },
+  "Salsacate": {
+   "km": 27.7,
+   "max_dbz": 53,
+   "tope_km": 7.6,
+   "cuenca_de": "Arroyo Salsacate",
+   "nivel": "intensa"
+  },
+  "Carpintería": {
+   "km": 1.5,
+   "max_dbz": 51,
+   "tope_km": 8.8,
+   "nivel": "intensa"
+  },
+  "Los Molles": {
    "km": 4.6,
-   "max_dbz": 56,
-   "tope_km": 9.4,
-   "nivel": "muy intensa"
+   "max_dbz": 51,
+   "tope_km": 8.8,
+   "nivel": "intensa"
+  },
+  "Cerro de Oro": {
+   "km": 3.5,
+   "max_dbz": 51,
+   "tope_km": 8.8,
+   "nivel": "intensa"
   }
  },
- "minutos": 12
+ "minutos": 10
 }
