@@ -1,54 +1,106 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 21:45",
+ "consultado": "2026-12-13 22:00",
  "radar": "RMA1",
- "observacion": "2026-12-13 21:29",
+ "observacion": "2026-12-13 21:48",
  "nucleos": [
   {
-   "lat": -32.3019,
-   "lon": -65.3323,
+   "lat": -32.3733,
+   "lon": -65.1924,
    "dbz": 53,
-   "max_dbz": 64,
-   "tope_km": 12.3
+   "max_dbz": 61,
+   "tope_km": 11.7
   },
   {
-   "lat": -31.9979,
-   "lon": -65.2677,
+   "lat": -31.98,
+   "lon": -65.0741,
    "dbz": 51,
-   "max_dbz": 58,
+   "max_dbz": 62,
    "tope_km": 8.2
   },
   {
-   "lat": -32.0785,
-   "lon": -65.0741,
-   "dbz": 50,
-   "max_dbz": 59,
-   "tope_km": 8.8
+   "lat": -32.1143,
+   "lon": -64.9342,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 10.6
   },
   {
-   "lat": -32.2037,
-   "lon": -65.5367,
-   "dbz": 50,
-   "max_dbz": 60,
-   "tope_km": 11.1
+   "lat": -32.3108,
+   "lon": -65.4614,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 10.6
   },
   {
-   "lat": -32.0606,
-   "lon": -65.5152,
+   "lat": -31.9711,
+   "lon": -65.1709,
    "dbz": 50,
-   "max_dbz": 52,
-   "tope_km": 11.7
+   "max_dbz": 57,
+   "tope_km": null
+  },
+  {
+   "lat": -32.0338,
+   "lon": -65.5259,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 7.6
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Conlara": {
-   "km": 15.2,
-   "max_dbz": 59,
-   "tope_km": 8.8,
+  "Villa Dolores": {
+   "km": 13.8,
+   "max_dbz": 62,
+   "tope_km": 8.2,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "muy intensa"
+  },
+  "Chuchiras": {
+   "km": 0.7,
+   "max_dbz": 62,
+   "tope_km": 8.2,
+   "cuenca_de": "Arroyo Chuchiras",
+   "nivel": "muy intensa"
+  },
+  "Las Tapias": {
+   "km": 3.4,
+   "max_dbz": 62,
+   "tope_km": 8.2,
+   "nivel": "muy intensa"
+  },
+  "Santa Rosa del Conlara": {
+   "km": 4.5,
+   "max_dbz": 61,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
+  },
+  "El Durazno": {
+   "km": 14.9,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "cuenca_de": "Arroyo Sombra de Toro",
+   "nivel": "muy intensa"
+  },
+  "Pueblito": {
+   "km": 2.0,
+   "max_dbz": 62,
+   "tope_km": 8.2,
+   "nivel": "muy intensa"
+  },
+  "Los Cajones": {
+   "km": 21.0,
+   "max_dbz": 57,
+   "tope_km": null,
    "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Villa Sarmiento": {
+   "km": 4.8,
+   "max_dbz": 57,
+   "tope_km": null,
    "nivel": "muy intensa"
   }
  },
- "minutos": 16
+ "minutos": 13
 }
