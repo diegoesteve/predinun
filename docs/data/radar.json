@@ -1,49 +1,42 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 02:45",
+ "consultado": "2026-12-14 03:00",
  "radar": "RMA1",
- "observacion": "2026-12-14 02:33",
+ "observacion": "2026-12-14 02:51",
  "nucleos": [
   {
-   "lat": -31.5491,
-   "lon": -63.9337,
+   "lat": -31.8725,
+   "lon": -65.0956,
    "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "max_dbz": 56,
+   "tope_km": 6.4
   },
   {
-   "lat": -31.4681,
-   "lon": -64.4178,
+   "lat": -31.621,
+   "lon": -63.7724,
    "dbz": 50,
-   "max_dbz": 59,
+   "max_dbz": 52,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
   },
   {
    "lat": -31.5311,
-   "lon": -64.3425,
+   "lon": -64.0951,
    "dbz": 50,
-   "max_dbz": 55,
+   "max_dbz": 50,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -31.5131,
-   "lon": -64.2134,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -32.2215,
-   "lon": -65.3215,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 7.0
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 13
+ "localidades": {
+  "Villa Dolores": {
+   "km": 7.1,
+   "max_dbz": 56,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo De Las Tapias",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 9
 }
