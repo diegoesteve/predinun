@@ -1,33 +1,48 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 05:00",
+ "consultado": "2026-12-14 05:15",
  "radar": "RMA1",
- "observacion": "2026-12-14 04:50",
+ "observacion": "2026-12-14 04:59",
  "nucleos": [
   {
-   "lat": -31.405,
-   "lon": -64.4071,
-   "dbz": 50,
-   "max_dbz": 57,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
+   "lat": -31.1071,
+   "lon": -64.1596,
+   "dbz": 51,
+   "max_dbz": 58,
+   "tope_km": 7.6
   },
   {
-   "lat": -31.0709,
-   "lon": -64.2457,
+   "lat": -31.4591,
+   "lon": -64.2672,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.3779,
+   "lon": -64.2995,
    "dbz": 49,
-   "max_dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.2426,
+   "lon": -64.0198,
+   "dbz": 48,
+   "max_dbz": 53,
    "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Agua de Oro": {
-   "km": 5.0,
-   "max_dbz": 49,
-   "tope_km": 7.0,
-   "nivel": "intensa"
+  "General Paz": {
+   "km": 3.4,
+   "max_dbz": 58,
+   "tope_km": 7.6,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 10
+ "minutos": 16
 }
