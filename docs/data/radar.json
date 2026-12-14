@@ -1,133 +1,152 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 00:45",
+ "consultado": "2026-12-14 01:01",
  "radar": "RMA1",
- "observacion": "2026-12-14 00:33",
+ "observacion": "2026-12-14 00:43",
  "nucleos": [
   {
-   "lat": -31.8904,
-   "lon": -65.0741,
-   "dbz": 52,
-   "max_dbz": 64,
-   "tope_km": 10.6
-  },
-  {
    "lat": -31.7379,
-   "lon": -64.9235,
-   "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -31.8635,
-   "lon": -65.257,
-   "dbz": 50,
-   "max_dbz": 59,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -32.1769,
-   "lon": -65.1064,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -32.6049,
-   "lon": -64.633,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -32.4446,
-   "lon": -64.9127,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.7199,
-   "lon": -64.2134,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -31.9263,
-   "lon": -63.8477,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -31.7558,
-   "lon": -64.1274,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -32.5337,
-   "lon": -65.2462,
-   "dbz": 48,
-   "max_dbz": 49,
+   "lon": -65.0203,
+   "dbz": 55,
+   "max_dbz": 67,
    "tope_km": 8.2
   },
   {
-   "lat": -32.6671,
-   "lon": -65.0741,
-   "dbz": 47,
-   "max_dbz": 49,
+   "lat": -31.7738,
+   "lon": -65.1602,
+   "dbz": 53,
+   "max_dbz": 63,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.7116,
+   "lon": -64.278,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.7648,
+   "lon": -64.8589,
+   "dbz": 50,
+   "max_dbz": 54,
    "tope_km": 7.0
+  },
+  {
+   "lat": -31.8366,
+   "lon": -65.1279,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -31.8814,
+   "lon": -64.9988,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -32.7382,
+   "lon": -64.1704,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -32.5871,
+   "lon": -64.5685,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.7648,
+   "lon": -64.0305,
+   "dbz": 48,
+   "max_dbz": 53,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -32.5426,
+   "lon": -64.3641,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 7.2,
-   "max_dbz": 64,
-   "tope_km": 10.6,
+   "km": 23.6,
+   "max_dbz": 67,
+   "tope_km": 8.2,
    "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Cañada del Sauce": {
-   "km": 26.3,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "cuenca_de": "Rio Quillinzo",
+  "Sauce Arriba": {
+   "km": 9.0,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "Villa la Rivera": {
-   "km": 40.7,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "intensa"
+  "Las Rabonas": {
+   "km": 3.1,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
   },
-  "Concarán": {
-   "km": 1.5,
-   "max_dbz": 49,
+  "Mina Clavero": {
+   "km": 1.7,
+   "max_dbz": 67,
+   "tope_km": 8.2,
+   "nivel": "muy intensa"
+  },
+  "Altautina": {
+   "km": 1.8,
+   "max_dbz": 63,
+   "tope_km": 11.1,
+   "nivel": "muy intensa"
+  },
+  "La Cortadera": {
+   "km": 21.2,
+   "max_dbz": 63,
+   "tope_km": 11.1,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Los Hornillos": {
+   "km": 2.7,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "Dos Arroyos": {
+   "km": 1.8,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "El Pantanillo": {
+   "km": 1.1,
+   "max_dbz": 55,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "Elena": {
+   "km": 4.3,
+   "max_dbz": 47,
    "tope_km": 8.2,
    "nivel": "intensa"
   },
-  "Pueblo Escondido": {
-   "km": 4.3,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "cuenca_de": "Arroyo del Medio",
-   "nivel": "intensa"
-  },
-  "Quebrada de los Pozos": {
-   "km": 4.5,
-   "max_dbz": 64,
-   "tope_km": 10.6,
+  "Villa Cura Brochero": {
+   "km": 3.0,
+   "max_dbz": 67,
+   "tope_km": 8.2,
    "nivel": "muy intensa"
   }
  },
- "minutos": 12
+ "minutos": 18
 }
