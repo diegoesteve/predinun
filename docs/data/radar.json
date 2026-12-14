@@ -1,10 +1,26 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 07:15",
- "radar": "RMA1",
- "observacion": "2026-12-14 06:41",
- "nucleos": [],
+ "consultado": "2026-12-14 07:30",
+ "radar": "RMA17",
+ "observacion": "2026-12-14 07:11",
+ "nucleos": [
+  {
+   "lat": -32.1557,
+   "lon": -64.9127,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 6.4
+  }
+ ],
  "cuencas": {},
- "localidades": {},
- "minutos": 35
+ "localidades": {
+  "El Durazno": {
+   "km": 12.2,
+   "max_dbz": 56,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo Sombra de Toro",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 20
 }
