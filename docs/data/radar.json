@@ -1,159 +1,133 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 00:30",
+ "consultado": "2026-12-14 00:45",
  "radar": "RMA1",
- "observacion": "2026-12-14 00:15",
+ "observacion": "2026-12-14 00:33",
  "nucleos": [
   {
-   "lat": -31.9621,
-   "lon": -65.1709,
+   "lat": -31.8904,
+   "lon": -65.0741,
    "dbz": 52,
+   "max_dbz": 64,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -31.7379,
+   "lon": -64.9235,
+   "dbz": 51,
+   "max_dbz": 58,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.8635,
+   "lon": -65.257,
+   "dbz": 50,
    "max_dbz": 59,
    "tope_km": 9.4
   },
   {
-   "lat": -31.8366,
-   "lon": -65.3861,
-   "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -31.7019,
-   "lon": -65.4291,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -31.9532,
-   "lon": -65.0203,
+   "lat": -32.1769,
+   "lon": -65.1064,
    "dbz": 50,
-   "max_dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -32.6049,
+   "lon": -64.633,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -32.4446,
+   "lon": -64.9127,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.7199,
+   "lon": -64.2134,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.9263,
+   "lon": -63.8477,
+   "dbz": 48,
+   "max_dbz": 51,
    "tope_km": 6.4
   },
   {
-   "lat": -32.2662,
-   "lon": -65.1817,
-   "dbz": 50,
-   "max_dbz": 51,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -32.4624,
-   "lon": -64.988,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -31.9442,
-   "lon": -65.257,
-   "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.8276,
-   "lon": -65.4721,
+   "lat": -31.7558,
+   "lon": -64.1274,
    "dbz": 48,
    "max_dbz": 50,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -32.0517,
-   "lon": -65.1494,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -31.7738,
-   "lon": -64.6115,
-   "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -33.2077,
-   "lon": -63.9445,
-   "dbz": 46,
-   "max_dbz": 46,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -32.5337,
+   "lon": -65.2462,
+   "dbz": 48,
+   "max_dbz": 49,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -32.6671,
+   "lon": -65.0741,
+   "dbz": 47,
+   "max_dbz": 49,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 2.6,
-   "max_dbz": 59,
-   "tope_km": 9.4,
-   "nivel": "muy intensa"
-  },
-  "Los Molles": {
-   "km": 3.6,
-   "max_dbz": 53,
-   "tope_km": 10.0,
-   "nivel": "intensa"
-  },
-  "Cortaderas": {
-   "km": 2.6,
-   "max_dbz": 53,
-   "tope_km": 10.0,
-   "nivel": "intensa"
-  },
-  "Las Tapias": {
    "km": 7.2,
-   "max_dbz": 50,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio De Los Sauces",
-   "nivel": "intensa"
-  },
-  "Las Chacras Norte": {
-   "km": 2.7,
-   "max_dbz": 50,
-   "tope_km": 6.4,
-   "nivel": "intensa"
-  },
-  "Villa de las Rosas": {
-   "km": 1.9,
-   "max_dbz": 50,
-   "tope_km": 6.4,
-   "nivel": "intensa"
-  },
-  "Pueblito": {
-   "km": 4.8,
-   "max_dbz": 50,
-   "tope_km": 6.4,
-   "nivel": "intensa"
-  },
-  "Los Cajones": {
-   "km": 21.4,
-   "max_dbz": 59,
-   "tope_km": 9.4,
-   "cuenca_de": "sin nombre",
+   "max_dbz": 64,
+   "tope_km": 10.6,
+   "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Los Callejones": {
-   "km": 3.0,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
+  "Cañada del Sauce": {
+   "km": 26.3,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "intensa"
+  },
+  "Villa la Rivera": {
+   "km": 40.7,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "intensa"
+  },
+  "Concarán": {
+   "km": 1.5,
+   "max_dbz": 49,
+   "tope_km": 8.2,
+   "nivel": "intensa"
+  },
+  "Pueblo Escondido": {
+   "km": 4.3,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo del Medio",
+   "nivel": "intensa"
   },
   "Quebrada de los Pozos": {
    "km": 4.5,
-   "max_dbz": 50,
-   "tope_km": 6.4,
-   "nivel": "intensa"
-  },
-  "Villa Sarmiento": {
-   "km": 3.9,
-   "max_dbz": 59,
-   "tope_km": 9.4,
+   "max_dbz": 64,
+   "tope_km": 10.6,
    "nivel": "muy intensa"
   }
  },
- "minutos": 15
+ "minutos": 12
 }
