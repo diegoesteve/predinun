@@ -1,58 +1,52 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 04:30",
+ "consultado": "2026-12-14 04:45",
  "radar": "RMA1",
- "observacion": "2026-12-14 04:14",
+ "observacion": "2026-12-14 04:32",
  "nucleos": [
   {
-   "lat": -31.3689,
-   "lon": -64.8051,
+   "lat": -31.2426,
+   "lon": -63.8799,
    "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.3779,
-   "lon": -64.3856,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -31.1704,
-   "lon": -64.7836,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -31.6031,
-   "lon": -64.7621,
-   "dbz": 49,
-   "max_dbz": 57,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -31.8276,
-   "lon": -64.7836,
-   "dbz": 49,
-   "max_dbz": 52,
+   "max_dbz": 58,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -32.4446,
-   "lon": -65.0095,
+   "lat": -31.2517,
+   "lon": -64.6545,
+   "dbz": 51,
+   "max_dbz": 62,
+   "tope_km": null
+  },
+  {
+   "lat": -31.1704,
+   "lon": -63.8907,
    "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 7.0
+   "max_dbz": 49,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.63,
+   "lon": -64.5362,
+   "dbz": 48,
+   "max_dbz": 54,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -30.9985,
+   "lon": -64.7191,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
    "lat": -31.1794,
-   "lon": -65.0418,
-   "dbz": 48,
-   "max_dbz": 48,
+   "lon": -64.6976,
+   "dbz": 47,
+   "max_dbz": 49,
    "tope_km": 5.3,
    "descartado": "tope bajo (5.3 km)"
   }
@@ -60,81 +54,38 @@
  "cuencas": {
   "Cosquin": {
    "nucleos": 1,
-   "max_dbz": 60
-  },
-  "SanAntonio_CPaz": {
-   "nucleos": 1,
-   "max_dbz": 57
+   "max_dbz": 62
   }
  },
  "localidades": {
-  "Villa Carlos Paz": {
-   "km": 33.4,
-   "max_dbz": 57,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
-  },
-  "Cuesta Blanca": {
-   "km": 21.5,
-   "max_dbz": 57,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
+  "Alta Gracia": {
+   "km": 7.3,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "cuenca_de": "Chicamtoltina",
+   "nivel": "intensa"
   },
   "Santa María de Punilla": {
-   "km": 35.2,
-   "max_dbz": 60,
-   "tope_km": 7.0,
+   "km": 18.8,
+   "max_dbz": 62,
+   "tope_km": null,
    "cuenca_de": "Río Cosquín",
    "nivel": "muy intensa"
   },
-  "Carpintería": {
-   "km": 4.6,
-   "max_dbz": 52,
-   "tope_km": 7.0,
-   "nivel": "intensa"
-  },
-  "Los Molles": {
-   "km": 1.6,
-   "max_dbz": 52,
-   "tope_km": 7.0,
-   "nivel": "intensa"
-  },
-  "Cortaderas": {
-   "km": 4.8,
-   "max_dbz": 52,
-   "tope_km": 7.0,
-   "nivel": "intensa"
-  },
-  "Mayu Sumaj": {
-   "km": 25.7,
-   "max_dbz": 57,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
-  },
-  "Tala Huasi": {
-   "km": 23.1,
-   "max_dbz": 57,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
-  },
   "San Roque": {
-   "km": 32.6,
-   "max_dbz": 60,
-   "tope_km": 7.0,
+   "km": 20.3,
+   "max_dbz": 62,
+   "tope_km": null,
    "cuenca_de": "Lago San Roque",
    "nivel": "muy intensa"
   },
-  "Characato": {
-   "km": 4.3,
-   "max_dbz": 53,
+  "Pozo del Tala": {
+   "km": 4.4,
+   "max_dbz": 54,
    "tope_km": 6.4,
-   "cuenca_de": "Río Ávalos",
+   "cuenca_de": "Arroyo de la Buena Esperanza",
    "nivel": "intensa"
   }
  },
- "minutos": 17
+ "minutos": 13
 }
