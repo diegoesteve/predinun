@@ -1,32 +1,46 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 21:11",
+ "consultado": "2026-12-13 21:17",
  "radar": "RMA1",
- "observacion": "2026-12-13 20:53",
+ "observacion": "2026-12-13 21:02",
  "nucleos": [
   {
-   "lat": -32.0964,
-   "lon": -65.5044,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 12.3
+   "lat": -32.1232,
+   "lon": -65.4721,
+   "dbz": 53,
+   "max_dbz": 61,
+   "tope_km": 10.0
   },
   {
-   "lat": -31.9621,
-   "lon": -65.4937,
-   "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 11.1
+   "lat": -32.2483,
+   "lon": -65.5582,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 8.2
   },
   {
-   "lat": -32.0606,
-   "lon": -65.4399,
+   "lat": -32.0338,
+   "lon": -65.5474,
    "dbz": 48,
    "max_dbz": 51,
-   "tope_km": 9.4
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.9979,
+   "lon": -65.4506,
+   "dbz": 47,
+   "max_dbz": 48,
+   "tope_km": 11.1
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 18
+ "localidades": {
+  "Los Cerrillos": {
+   "km": 2.8,
+   "max_dbz": 48,
+   "tope_km": 11.1,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 15
 }
