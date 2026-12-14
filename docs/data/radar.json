@@ -1,112 +1,71 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 04:00",
+ "consultado": "2026-12-14 04:15",
  "radar": "RMA1",
- "observacion": "2026-12-14 03:46",
+ "observacion": "2026-12-14 03:55",
  "nucleos": [
   {
-   "lat": -31.5491,
-   "lon": -65.1064,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -31.7109,
-   "lon": -65.0203,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -31.3058,
-   "lon": -64.5469,
-   "dbz": 49,
-   "max_dbz": 54,
+   "lat": -31.3148,
+   "lon": -64.5039,
+   "dbz": 52,
+   "max_dbz": 52,
    "tope_km": 6.4
   },
   {
-   "lat": -31.4681,
-   "lon": -65.1064,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.3329,
-   "lon": -65.3108,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.2697,
-   "lon": -65.4076,
-   "dbz": 47,
-   "max_dbz": 48,
+   "lat": -31.5671,
+   "lon": -64.9773,
+   "dbz": 51,
+   "max_dbz": 59,
    "tope_km": 7.6
   }
  ],
  "cuencas": {
   "Cosquin": {
    "nucleos": 1,
-   "max_dbz": 54
+   "max_dbz": 52
   }
  },
  "localidades": {
-  "San Carlos Minas": {
-   "km": 39.6,
-   "max_dbz": 56,
-   "tope_km": 8.8,
-   "cuenca_de": "Jaime",
-   "nivel": "muy intensa"
-  },
-  "Salsacate": {
-   "km": 25.0,
-   "max_dbz": 56,
-   "tope_km": 8.8,
-   "cuenca_de": "Arroyo Salsacate",
-   "nivel": "muy intensa"
-  },
   "Villa Dolores": {
-   "km": 26.2,
-   "max_dbz": 53,
-   "tope_km": 8.8,
+   "km": 42.6,
+   "max_dbz": 59,
+   "tope_km": 7.6,
    "cuenca_de": "Arroyo De Las Tapias",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
+  },
+  "San Lorenzo": {
+   "km": 11.7,
+   "max_dbz": 59,
+   "tope_km": 7.6,
+   "cuenca_de": "Río Panaholma",
+   "nivel": "muy intensa"
+  },
+  "Panaholma": {
+   "km": 8.6,
+   "max_dbz": 59,
+   "tope_km": 7.6,
+   "cuenca_de": "Río Panaholma",
+   "nivel": "muy intensa"
   },
   "Mina Clavero": {
-   "km": 2.5,
-   "max_dbz": 53,
-   "tope_km": 8.8,
-   "nivel": "intensa"
-  },
-  "Chancaní": {
-   "km": 14.6,
-   "max_dbz": 49,
-   "tope_km": 7.0,
-   "cuenca_de": "Río del Norte (Chancani)",
-   "nivel": "intensa"
-  },
-  "Alto Grande": {
-   "km": 3.9,
-   "max_dbz": 56,
-   "tope_km": 8.8,
+   "km": 19.3,
+   "max_dbz": 59,
+   "tope_km": 7.6,
+   "cuenca_de": "Panaholma",
    "nivel": "muy intensa"
   },
   "Bialet Masse": {
-   "km": 3.6,
-   "max_dbz": 54,
+   "km": 2.9,
+   "max_dbz": 52,
    "tope_km": 6.4,
-   "cuenca_de": "Arroyo Mallín",
    "nivel": "intensa"
   },
-  "Villa Cura Brochero": {
-   "km": 0.1,
-   "max_dbz": 53,
-   "tope_km": 8.8,
+  "Villa Parque Siquiman": {
+   "km": 4.7,
+   "max_dbz": 52,
+   "tope_km": 6.4,
    "nivel": "intensa"
   }
  },
- "minutos": 14
+ "minutos": 20
 }
