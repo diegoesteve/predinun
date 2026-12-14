@@ -1,136 +1,95 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 22:45",
+ "consultado": "2026-12-13 23:00",
  "radar": "RMA1",
- "observacion": "2026-12-13 22:25",
+ "observacion": "2026-12-13 22:52",
  "nucleos": [
   {
-   "lat": -31.7828,
-   "lon": -64.9665,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 10.0
+   "lat": -31.9711,
+   "lon": -64.5039,
+   "dbz": 53,
+   "max_dbz": 63,
+   "tope_km": 11.1
   },
   {
-   "lat": -31.98,
-   "lon": -64.7191,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -32.4179,
-   "lon": -65.2355,
+   "lat": -32.0338,
+   "lon": -65.4937,
    "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 10.0
+   "max_dbz": 56,
+   "tope_km": 11.7
   },
   {
-   "lat": -32.0696,
-   "lon": -65.2893,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -32.3822,
-   "lon": -64.8697,
-   "dbz": 50,
+   "lat": -31.8097,
+   "lon": -64.6976,
+   "dbz": 49,
    "max_dbz": 53,
-   "tope_km": 8.2
+   "tope_km": 6.4
   },
   {
-   "lat": -32.1232,
-   "lon": -64.6653,
-   "dbz": 48,
+   "lat": -32.1411,
+   "lon": -64.4716,
+   "dbz": 49,
    "max_dbz": 52,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -32.2483,
-   "lon": -64.8374,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -32.3198,
-   "lon": -64.8804,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 7.6
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa Dolores": {
-   "km": 22.7,
-   "max_dbz": 57,
-   "tope_km": 10.0,
-   "cuenca_de": "Arroyo De Las Tapias",
+  "Santa Rosa de Calamuchita": {
+   "km": 9.4,
+   "max_dbz": 63,
+   "tope_km": 11.1,
+   "cuenca_de": "Arroyo El Sauce",
    "nivel": "muy intensa"
   },
-  "Amboy": {
-   "km": 9.9,
-   "max_dbz": 52,
-   "tope_km": 7.0,
-   "cuenca_de": "Arroyo Amboy",
+  "Villa General Belgrano": {
+   "km": 2.9,
+   "max_dbz": 63,
+   "tope_km": 11.1,
+   "cuenca_de": "Arroyo La Barranca De Los Loros",
+   "nivel": "muy intensa"
+  },
+  "Potrero de Garay": {
+   "km": 12.1,
+   "max_dbz": 53,
+   "tope_km": 6.4,
+   "cuenca_de": "Rio San Pedro",
    "nivel": "intensa"
   },
   "El Corcovado el Torreon": {
-   "km": 27.8,
-   "max_dbz": 59,
-   "tope_km": 8.8,
+   "km": 20.8,
+   "max_dbz": 63,
+   "tope_km": 11.1,
    "cuenca_de": "Rio Santa Rosa",
-   "nivel": "muy intensa"
-  },
-  "Nono": {
-   "km": 1.9,
-   "max_dbz": 57,
-   "tope_km": 10.0,
-   "cuenca_de": "Arroyo de los Sanjuaninos",
-   "nivel": "muy intensa"
-  },
-  "Santa Mónica": {
-   "km": 11.6,
-   "max_dbz": 59,
-   "tope_km": 8.8,
-   "cuenca_de": "Río Santa Rosa",
-   "nivel": "muy intensa"
-  },
-  "Las Calles": {
-   "km": 4.8,
-   "max_dbz": 57,
-   "tope_km": 10.0,
-   "nivel": "muy intensa"
-  },
-  "Intiyaco": {
-   "km": 2.0,
-   "max_dbz": 59,
-   "tope_km": 8.8,
    "nivel": "muy intensa"
   },
   "El Corcovado": {
-   "km": 25.9,
-   "max_dbz": 59,
-   "tope_km": 8.8,
+   "km": 17.8,
+   "max_dbz": 63,
+   "tope_km": 11.1,
    "cuenca_de": "Rio Santa Rosa",
    "nivel": "muy intensa"
   },
-  "Villa Amancay": {
-   "km": 12.0,
-   "max_dbz": 52,
-   "tope_km": 7.0,
-   "cuenca_de": "Arroyo Amboy",
+  "La Boca del Río": {
+   "km": 27.1,
+   "max_dbz": 53,
+   "tope_km": 6.4,
+   "cuenca_de": "Río de los Molinos",
    "nivel": "intensa"
   },
-  "Pueblo Escondido": {
-   "km": 4.7,
+  "Villa la Merced": {
+   "km": 18.3,
    "max_dbz": 53,
-   "tope_km": 8.2,
+   "tope_km": 6.4,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "intensa"
+  },
+  "Villa Rumipal": {
+   "km": 4.3,
+   "max_dbz": 52,
+   "tope_km": 8.8,
    "nivel": "intensa"
   }
  },
- "minutos": 21
+ "minutos": 8
 }
