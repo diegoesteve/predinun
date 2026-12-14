@@ -1,102 +1,49 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 02:30",
+ "consultado": "2026-12-14 02:45",
  "radar": "RMA1",
- "observacion": "2026-12-14 02:14",
+ "observacion": "2026-12-14 02:33",
  "nucleos": [
   {
-   "lat": -31.3599,
-   "lon": -64.6438,
+   "lat": -31.5491,
+   "lon": -63.9337,
    "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.4681,
+   "lon": -64.4178,
+   "dbz": 50,
+   "max_dbz": 59,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.5311,
+   "lon": -64.3425,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.5131,
+   "lon": -64.2134,
+   "dbz": 50,
    "max_dbz": 55,
    "tope_km": 6.4
   },
   {
-   "lat": -31.5671,
-   "lon": -63.9875,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.4951,
-   "lon": -64.5469,
-   "dbz": 50,
-   "max_dbz": 59,
+   "lat": -32.2215,
+   "lon": -65.3215,
+   "dbz": 49,
+   "max_dbz": 49,
    "tope_km": 7.0
   }
  ],
- "cuencas": {
-  "SanAntonio_CPaz": {
-   "nucleos": 1,
-   "max_dbz": 59
-  }
- },
- "localidades": {
-  "Villa Carlos Paz": {
-   "km": 10.9,
-   "max_dbz": 59,
-   "tope_km": 7.0,
-   "cuenca_de": "Rio San Antonio",
-   "nivel": "muy intensa"
-  },
-  "Cuesta Blanca": {
-   "km": 4.2,
-   "max_dbz": 59,
-   "tope_km": 7.0,
-   "nivel": "muy intensa"
-  },
-  "Cabalango": {
-   "km": 8.0,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Río Los Chorrillos",
-   "nivel": "muy intensa"
-  },
-  "San Antonio de Arredondo": {
-   "km": 3.4,
-   "max_dbz": 59,
-   "tope_km": 7.0,
-   "nivel": "muy intensa"
-  },
-  "Mayu Sumaj": {
-   "km": 2.9,
-   "max_dbz": 59,
-   "tope_km": 7.0,
-   "nivel": "muy intensa"
-  },
-  "Tala Huasi": {
-   "km": 2.9,
-   "max_dbz": 59,
-   "tope_km": 7.0,
-   "nivel": "muy intensa"
-  },
-  "Estancia Vieja": {
-   "km": 10.9,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio Los Chorrillos",
-   "nivel": "muy intensa"
-  },
-  "Villa Flor Serrana": {
-   "km": 5.2,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo Toro Muerto",
-   "nivel": "muy intensa"
-  },
-  "Las Jarillas": {
-   "km": 4.3,
-   "max_dbz": 59,
-   "tope_km": 7.0,
-   "nivel": "muy intensa"
-  },
-  "Villa Rio Icho Cruz": {
-   "km": 2.4,
-   "max_dbz": 59,
-   "tope_km": 7.0,
-   "nivel": "muy intensa"
-  }
- },
- "minutos": 16
+ "cuencas": {},
+ "localidades": {},
+ "minutos": 13
 }
