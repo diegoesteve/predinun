@@ -1,106 +1,143 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 22:00",
+ "consultado": "2026-12-13 22:15",
  "radar": "RMA1",
- "observacion": "2026-12-13 21:48",
+ "observacion": "2026-12-13 22:06",
  "nucleos": [
   {
-   "lat": -32.3733,
-   "lon": -65.1924,
-   "dbz": 53,
-   "max_dbz": 61,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -31.98,
+   "lat": -32.4179,
    "lon": -65.0741,
-   "dbz": 51,
-   "max_dbz": 62,
-   "tope_km": 8.2
+   "dbz": 52,
+   "max_dbz": 60,
+   "tope_km": 11.1
   },
   {
-   "lat": -32.1143,
-   "lon": -64.9342,
+   "lat": -31.8994,
+   "lon": -65.0956,
    "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -32.3108,
-   "lon": -65.4614,
-   "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.9711,
-   "lon": -65.1709,
-   "dbz": 50,
    "max_dbz": 57,
-   "tope_km": null
+   "tope_km": 6.4
   },
   {
-   "lat": -32.0338,
-   "lon": -65.5259,
+   "lat": -31.9621,
+   "lon": -64.8912,
+   "dbz": 51,
+   "max_dbz": 61,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.2305,
+   "lon": -64.9773,
    "dbz": 50,
    "max_dbz": 54,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -32.1769,
+   "lon": -65.4291,
+   "dbz": 50,
+   "max_dbz": 55,
    "tope_km": 7.6
+  },
+  {
+   "lat": -32.293,
+   "lon": -64.6545,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -32.0517,
+   "lon": -65.5474,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -32.1769,
+   "lon": -64.7406,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -32.3465,
+   "lon": -65.0741,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 13.8,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "cuenca_de": "Rio De Los Sauces",
+   "km": 5.0,
+   "max_dbz": 57,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Chuchiras": {
-   "km": 0.7,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "cuenca_de": "Arroyo Chuchiras",
+  "El Corcovado el Torreon": {
+   "km": 41.8,
+   "max_dbz": 61,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio Santa Rosa",
    "nivel": "muy intensa"
   },
-  "Las Tapias": {
-   "km": 3.4,
-   "max_dbz": 62,
-   "tope_km": 8.2,
+  "Santa Mónica": {
+   "km": 27.0,
+   "max_dbz": 61,
+   "tope_km": 12.3,
+   "cuenca_de": "Río Santa Rosa",
    "nivel": "muy intensa"
+  },
+  "El Corcovado": {
+   "km": 40.6,
+   "max_dbz": 61,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "Villa San Antonio": {
+   "km": 5.6,
+   "max_dbz": 49,
+   "tope_km": 8.8,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
   },
   "Santa Rosa del Conlara": {
-   "km": 4.5,
-   "max_dbz": 61,
-   "tope_km": 11.7,
-   "nivel": "muy intensa"
+   "km": 9.2,
+   "max_dbz": 51,
+   "tope_km": 8.8,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
   },
   "El Durazno": {
-   "km": 14.9,
-   "max_dbz": 56,
-   "tope_km": 10.6,
-   "cuenca_de": "Arroyo Sombra de Toro",
-   "nivel": "muy intensa"
-  },
-  "Pueblito": {
-   "km": 2.0,
-   "max_dbz": 62,
-   "tope_km": 8.2,
-   "nivel": "muy intensa"
-  },
-  "Los Cajones": {
-   "km": 21.0,
-   "max_dbz": 57,
-   "tope_km": null,
-   "cuenca_de": "sin nombre",
-   "nivel": "muy intensa"
-  },
-  "Villa Sarmiento": {
    "km": 4.8,
-   "max_dbz": 57,
-   "tope_km": null,
+   "max_dbz": 53,
+   "tope_km": 10.0,
+   "nivel": "intensa"
+  },
+  "San Miguel de los Ríos": {
+   "km": 13.3,
+   "max_dbz": 61,
+   "tope_km": 12.3,
+   "cuenca_de": "Arroyo Las Socabonas (Las Mesillas)",
    "nivel": "muy intensa"
+  },
+  "Paraje las Chacras": {
+   "km": 4.7,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "nivel": "intensa"
+  },
+  "Loma Bola": {
+   "km": 5.1,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "cuenca_de": "Arroyo El Arenal",
+   "nivel": "intensa"
   }
  },
- "minutos": 13
+ "minutos": 9
 }
