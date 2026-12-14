@@ -1,39 +1,54 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-13 21:30",
+ "consultado": "2026-12-13 21:45",
  "radar": "RMA1",
- "observacion": "2026-12-13 21:11",
+ "observacion": "2026-12-13 21:29",
  "nucleos": [
   {
-   "lat": -32.1769,
-   "lon": -65.4076,
+   "lat": -32.3019,
+   "lon": -65.3323,
    "dbz": 53,
-   "max_dbz": 63,
+   "max_dbz": 64,
    "tope_km": 12.3
   },
   {
    "lat": -31.9979,
-   "lon": -65.4829,
+   "lon": -65.2677,
    "dbz": 51,
-   "max_dbz": 57,
+   "max_dbz": 58,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -32.0785,
+   "lon": -65.0741,
+   "dbz": 50,
+   "max_dbz": 59,
    "tope_km": 8.8
   },
   {
-   "lat": -32.2483,
-   "lon": -65.4937,
-   "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 8.8
+   "lat": -32.2037,
+   "lon": -65.5367,
+   "dbz": 50,
+   "max_dbz": 60,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.0606,
+   "lon": -65.5152,
+   "dbz": 50,
+   "max_dbz": 52,
+   "tope_km": 11.7
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Los Cerrillos": {
-   "km": 4.6,
-   "max_dbz": 57,
+  "Conlara": {
+   "km": 15.2,
+   "max_dbz": 59,
    "tope_km": 8.8,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   }
  },
- "minutos": 19
+ "minutos": 16
 }
