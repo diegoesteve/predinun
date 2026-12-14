@@ -1,71 +1,140 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 04:15",
+ "consultado": "2026-12-14 04:30",
  "radar": "RMA1",
- "observacion": "2026-12-14 03:55",
+ "observacion": "2026-12-14 04:14",
  "nucleos": [
   {
-   "lat": -31.3148,
-   "lon": -64.5039,
-   "dbz": 52,
-   "max_dbz": 52,
+   "lat": -31.3689,
+   "lon": -64.8051,
+   "dbz": 51,
+   "max_dbz": 60,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.3779,
+   "lon": -64.3856,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.1704,
+   "lon": -64.7836,
+   "dbz": 50,
+   "max_dbz": 53,
    "tope_km": 6.4
   },
   {
-   "lat": -31.5671,
-   "lon": -64.9773,
-   "dbz": 51,
-   "max_dbz": 59,
+   "lat": -31.6031,
+   "lon": -64.7621,
+   "dbz": 49,
+   "max_dbz": 57,
    "tope_km": 7.6
+  },
+  {
+   "lat": -31.8276,
+   "lon": -64.7836,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -32.4446,
+   "lon": -65.0095,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.1794,
+   "lon": -65.0418,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   }
  ],
  "cuencas": {
   "Cosquin": {
    "nucleos": 1,
-   "max_dbz": 52
+   "max_dbz": 60
+  },
+  "SanAntonio_CPaz": {
+   "nucleos": 1,
+   "max_dbz": 57
   }
  },
  "localidades": {
-  "Villa Dolores": {
-   "km": 42.6,
-   "max_dbz": 59,
+  "Villa Carlos Paz": {
+   "km": 33.4,
+   "max_dbz": 57,
    "tope_km": 7.6,
-   "cuenca_de": "Arroyo De Las Tapias",
+   "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
-  "San Lorenzo": {
-   "km": 11.7,
-   "max_dbz": 59,
+  "Cuesta Blanca": {
+   "km": 21.5,
+   "max_dbz": 57,
    "tope_km": 7.6,
-   "cuenca_de": "Río Panaholma",
+   "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
-  "Panaholma": {
-   "km": 8.6,
-   "max_dbz": 59,
-   "tope_km": 7.6,
-   "cuenca_de": "Río Panaholma",
+  "Santa María de Punilla": {
+   "km": 35.2,
+   "max_dbz": 60,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Cosquín",
    "nivel": "muy intensa"
   },
-  "Mina Clavero": {
-   "km": 19.3,
-   "max_dbz": 59,
-   "tope_km": 7.6,
-   "cuenca_de": "Panaholma",
-   "nivel": "muy intensa"
-  },
-  "Bialet Masse": {
-   "km": 2.9,
+  "Carpintería": {
+   "km": 4.6,
    "max_dbz": 52,
-   "tope_km": 6.4,
+   "tope_km": 7.0,
    "nivel": "intensa"
   },
-  "Villa Parque Siquiman": {
-   "km": 4.7,
+  "Los Molles": {
+   "km": 1.6,
    "max_dbz": 52,
+   "tope_km": 7.0,
+   "nivel": "intensa"
+  },
+  "Cortaderas": {
+   "km": 4.8,
+   "max_dbz": 52,
+   "tope_km": 7.0,
+   "nivel": "intensa"
+  },
+  "Mayu Sumaj": {
+   "km": 25.7,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
+  "Tala Huasi": {
+   "km": 23.1,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
+  "San Roque": {
+   "km": 32.6,
+   "max_dbz": 60,
+   "tope_km": 7.0,
+   "cuenca_de": "Lago San Roque",
+   "nivel": "muy intensa"
+  },
+  "Characato": {
+   "km": 4.3,
+   "max_dbz": 53,
    "tope_km": 6.4,
+   "cuenca_de": "Río Ávalos",
    "nivel": "intensa"
   }
  },
- "minutos": 20
+ "minutos": 17
 }
