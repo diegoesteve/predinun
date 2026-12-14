@@ -1,65 +1,112 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-14 03:47",
+ "consultado": "2026-12-14 04:00",
  "radar": "RMA1",
- "observacion": "2026-12-14 03:37",
+ "observacion": "2026-12-14 03:46",
  "nucleos": [
   {
-   "lat": -31.5581,
-   "lon": -65.1924,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -32.3911,
-   "lon": -65.0095,
-   "dbz": 48,
-   "max_dbz": 51,
+   "lat": -31.5491,
+   "lon": -65.1064,
+   "dbz": 50,
+   "max_dbz": 56,
    "tope_km": 8.8
   },
   {
-   "lat": -31.7019,
-   "lon": -65.1817,
+   "lat": -31.7109,
+   "lon": -65.0203,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -31.3058,
+   "lon": -64.5469,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -31.4681,
+   "lon": -65.1064,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.3329,
+   "lon": -65.3108,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.2697,
+   "lon": -65.4076,
    "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 10.0
+   "max_dbz": 48,
+   "tope_km": 7.6
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "Cosquin": {
+   "nucleos": 1,
+   "max_dbz": 54
+  }
+ },
  "localidades": {
   "San Carlos Minas": {
-   "km": 41.3,
-   "max_dbz": 53,
-   "tope_km": 7.6,
+   "km": 39.6,
+   "max_dbz": 56,
+   "tope_km": 8.8,
    "cuenca_de": "Jaime",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Salsacate": {
-   "km": 27.7,
-   "max_dbz": 53,
-   "tope_km": 7.6,
+   "km": 25.0,
+   "max_dbz": 56,
+   "tope_km": 8.8,
    "cuenca_de": "Arroyo Salsacate",
+   "nivel": "muy intensa"
+  },
+  "Villa Dolores": {
+   "km": 26.2,
+   "max_dbz": 53,
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "intensa"
   },
-  "Carpintería": {
-   "km": 1.5,
-   "max_dbz": 51,
+  "Mina Clavero": {
+   "km": 2.5,
+   "max_dbz": 53,
    "tope_km": 8.8,
    "nivel": "intensa"
   },
-  "Los Molles": {
-   "km": 4.6,
-   "max_dbz": 51,
-   "tope_km": 8.8,
+  "Chancaní": {
+   "km": 14.6,
+   "max_dbz": 49,
+   "tope_km": 7.0,
+   "cuenca_de": "Río del Norte (Chancani)",
    "nivel": "intensa"
   },
-  "Cerro de Oro": {
-   "km": 3.5,
-   "max_dbz": 51,
+  "Alto Grande": {
+   "km": 3.9,
+   "max_dbz": 56,
+   "tope_km": 8.8,
+   "nivel": "muy intensa"
+  },
+  "Bialet Masse": {
+   "km": 3.6,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo Mallín",
+   "nivel": "intensa"
+  },
+  "Villa Cura Brochero": {
+   "km": 0.1,
+   "max_dbz": 53,
    "tope_km": 8.8,
    "nivel": "intensa"
   }
  },
- "minutos": 10
+ "minutos": 14
 }
