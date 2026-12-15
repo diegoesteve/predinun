@@ -1,9 +1,41 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-15 16:15",
- "radar": null,
- "observacion": null,
- "nucleos": [],
+ "consultado": "2026-12-15 16:30",
+ "radar": "RMA1",
+ "observacion": "2026-12-15 16:16",
+ "nucleos": [
+  {
+   "lat": -31.432,
+   "lon": -64.6438,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -31.5041,
+   "lon": -64.6007,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 4.7,
+   "descartado": "tope bajo (4.7 km)"
+  }
+ ],
  "cuencas": {},
- "localidades": {}
+ "localidades": {
+  "Cabalango": {
+   "km": 8.2,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "cuenca_de": "Río Los Chorrillos",
+   "nivel": "muy intensa"
+  },
+  "Estancia Vieja": {
+   "km": 11.4,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "cuenca_de": "Rio Los Chorrillos",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 14
 }
