@@ -1,40 +1,61 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-16 07:15",
+ "consultado": "2026-12-16 07:30",
  "radar": "RMA17",
- "observacion": "2026-12-16 07:00",
+ "observacion": "2026-12-16 07:16",
  "nucleos": [
   {
-   "lat": -32.0463,
-   "lon": -64.9457,
+   "lat": -31.8727,
+   "lon": -64.8578,
    "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 6.4
+   "max_dbz": 55,
+   "tope_km": 8.8
   },
   {
-   "lat": -32.1922,
-   "lon": -64.9457,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 7.6
+   "lat": -32.0463,
+   "lon": -64.9567,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
+  "Potrero de Garay": {
+   "km": 27.6,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "cuenca_de": "Rio San Pedro",
+   "nivel": "muy intensa"
+  },
   "San Javier Y Yacanto": {
-   "km": 6.7,
-   "max_dbz": 54,
-   "tope_km": 6.4,
+   "km": 5.7,
+   "max_dbz": 55,
+   "tope_km": 8.2,
    "cuenca_de": "Arroyo El Molle",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Conlara": {
-   "km": 27.8,
-   "max_dbz": 54,
-   "tope_km": 6.4,
+   "km": 26.8,
+   "max_dbz": 55,
+   "tope_km": 8.2,
    "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
+  },
+  "La Boca del Río": {
+   "km": 42.1,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "muy intensa"
+  },
+  "Villa la Merced": {
+   "km": 34.1,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "muy intensa"
   }
  },
- "minutos": 15
+ "minutos": 14
 }
