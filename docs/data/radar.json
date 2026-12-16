@@ -1,61 +1,66 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-16 09:00",
+ "consultado": "2026-12-16 09:15",
  "radar": "RMA17",
- "observacion": "2026-12-16 08:45",
+ "observacion": "2026-12-16 09:01",
  "nucleos": [
   {
-   "lat": -32.0371,
-   "lon": -64.9567,
-   "dbz": 54,
-   "max_dbz": 63,
-   "tope_km": 8.2
+   "lat": -31.9915,
+   "lon": -65.0007,
+   "dbz": 55,
+   "max_dbz": 64,
+   "tope_km": 8.8
   },
   {
-   "lat": -31.9001,
-   "lon": -64.9127,
-   "dbz": 50,
+   "lat": -32.3106,
+   "lon": -64.9457,
+   "dbz": 48,
    "max_dbz": 50,
-   "tope_km": 8.8
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Potrero de Garay": {
-   "km": 33.3,
-   "max_dbz": 50,
+  "Villa Dolores": {
+   "km": 20.8,
+   "max_dbz": 64,
    "tope_km": 8.8,
-   "cuenca_de": "Rio San Pedro",
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "muy intensa"
+  },
+  "Villa de Merlo": {
+   "km": 3.5,
+   "max_dbz": 50,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo Piedras Blancas",
    "nivel": "intensa"
+  },
+  "Chuchiras": {
+   "km": 7.7,
+   "max_dbz": 64,
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo Chuchiras",
+   "nivel": "muy intensa"
   },
   "San Javier Y Yacanto": {
-   "km": 5.6,
-   "max_dbz": 63,
-   "tope_km": 8.2,
-   "cuenca_de": "Arroyo El Molle",
+   "km": 4.9,
+   "max_dbz": 64,
+   "tope_km": 8.8,
    "nivel": "muy intensa"
   },
-  "Conlara": {
-   "km": 27.1,
-   "max_dbz": 63,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
+  "Pueblito": {
+   "km": 5.0,
+   "max_dbz": 64,
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo Hondo",
    "nivel": "muy intensa"
   },
-  "La Boca del Río": {
-   "km": 47.6,
-   "max_dbz": 50,
+  "San Javier": {
+   "km": 1.9,
+   "max_dbz": 64,
    "tope_km": 8.8,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
-  },
-  "Villa la Merced": {
-   "km": 39.8,
-   "max_dbz": 50,
-   "tope_km": 8.8,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   }
  },
- "minutos": 16
+ "minutos": 14
 }
