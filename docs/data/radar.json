@@ -1,18 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 03:31",
+ "consultado": "2026-12-17 03:45",
  "radar": "RMA1",
- "observacion": "2026-12-17 03:11",
+ "observacion": "2026-12-17 03:29",
  "nucleos": [
   {
-   "lat": -33.0397,
-   "lon": -65.5259,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 10.6
+   "lat": -32.9866,
+   "lon": -65.343,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -32.8447,
+   "lon": -65.4183,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -33.0485,
+   "lon": -65.3968,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 10.0
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 20
+ "localidades": {
+  "Tilisarao": {
+   "km": 16.2,
+   "max_dbz": 53,
+   "tope_km": 11.1,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Naschel": {
+   "km": 15.2,
+   "max_dbz": 53,
+   "tope_km": 10.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 16
 }
