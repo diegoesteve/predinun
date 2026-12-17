@@ -1,39 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 06:00",
- "radar": "RMA1",
- "observacion": "2026-12-17 05:27",
+ "consultado": "2026-12-17 06:15",
+ "radar": "RMA17",
+ "observacion": "2026-12-17 06:01",
  "nucleos": [
   {
-   "lat": -32.4624,
-   "lon": -65.0526,
-   "dbz": 49,
+   "lat": -32.1284,
+   "lon": -64.9677,
+   "dbz": 50,
    "max_dbz": 54,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -32.5604,
-   "lon": -65.1279,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -33.0485,
-   "lon": -64.1704,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 10.0
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Chucul": {
-   "km": 4.7,
-   "max_dbz": 49,
-   "tope_km": 10.0,
+  "La Travesía": {
+   "km": 7.0,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "cuenca_de": "Arroyo de la Cal",
+   "nivel": "intensa"
+  },
+  "Los Romeros": {
+   "km": 23.9,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   }
  },
- "minutos": 33
+ "minutos": 15
 }
