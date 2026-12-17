@@ -1,25 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 18:15",
+ "consultado": "2026-12-17 18:30",
  "radar": "RMA1",
- "observacion": "2026-12-17 18:00",
+ "observacion": "2026-12-17 18:18",
  "nucleos": [
   {
-   "lat": -32.159,
-   "lon": -63.966,
-   "dbz": 52,
-   "max_dbz": 59,
-   "tope_km": 12.9
+   "lat": -32.0338,
+   "lon": -64.009,
+   "dbz": 51,
+   "max_dbz": 58,
+   "tope_km": 9.4
   },
   {
-   "lat": -32.0517,
-   "lon": -64.1704,
+   "lat": -31.9979,
+   "lon": -64.0843,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -32.1858,
+   "lon": -63.7939,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.3198,
+   "lon": -64.5039,
    "dbz": 49,
-   "max_dbz": 53,
+   "max_dbz": 52,
    "tope_km": 8.2
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 15
+ "localidades": {
+  "La Cruz": {
+   "km": 2.8,
+   "max_dbz": 52,
+   "tope_km": 8.2,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 12
 }
