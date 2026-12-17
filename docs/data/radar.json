@@ -1,18 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 16:30",
+ "consultado": "2026-12-17 16:45",
  "radar": "RMA1",
- "observacion": "2026-12-17 16:21",
+ "observacion": "2026-12-17 16:30",
  "nucleos": [
   {
-   "lat": -32.3733,
-   "lon": -64.0951,
+   "lat": -32.293,
+   "lon": -64.0198,
    "dbz": 54,
    "max_dbz": 67,
    "tope_km": 17.0
+  },
+  {
+   "lat": -33.0043,
+   "lon": -64.945,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 10.6
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 10
+ "localidades": {
+  "Santa Rita": {
+   "km": 41.5,
+   "max_dbz": 47,
+   "tope_km": 10.6,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 15
 }
