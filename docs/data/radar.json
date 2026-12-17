@@ -1,10 +1,26 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 07:30",
+ "consultado": "2026-12-17 07:45",
  "radar": "RMA17",
- "observacion": "2026-12-17 07:14",
- "nucleos": [],
+ "observacion": "2026-12-17 07:31",
+ "nucleos": [
+  {
+   "lat": -32.101,
+   "lon": -64.9677,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 8.2
+  }
+ ],
  "cuencas": {},
- "localidades": {},
- "minutos": 16
+ "localidades": {
+  "Los Romeros": {
+   "km": 24.2,
+   "max_dbz": 48,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 15
 }
