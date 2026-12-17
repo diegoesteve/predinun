@@ -1,66 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 19:45",
+ "consultado": "2026-12-17 20:01",
  "radar": "RMA1",
- "observacion": "2026-12-17 19:30",
+ "observacion": "2026-12-17 19:48",
  "nucleos": [
   {
-   "lat": -32.0338,
-   "lon": -64.3963,
-   "dbz": 54,
+   "lat": -31.9711,
+   "lon": -64.2242,
+   "dbz": 55,
    "max_dbz": 65,
-   "tope_km": 12.9
+   "tope_km": 11.7
   },
   {
-   "lat": -31.8097,
-   "lon": -64.4931,
-   "dbz": 53,
-   "max_dbz": 65,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -32.2841,
-   "lon": -63.8799,
+   "lat": -32.0964,
+   "lon": -64.2027,
    "dbz": 52,
-   "max_dbz": 59,
-   "tope_km": 8.2
+   "max_dbz": 63,
+   "tope_km": 9.4
   },
   {
-   "lat": -31.675,
-   "lon": -64.1274,
-   "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 6.4
+   "lat": -31.7828,
+   "lon": -64.3425,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 2.3,
+   "descartado": "tope bajo (2.3 km)"
   }
  ],
  "cuencas": {},
- "localidades": {
-  "Las Bajadas": {
-   "km": 7.2,
-   "max_dbz": 65,
-   "tope_km": 12.9,
-   "cuenca_de": "Arroyo Soconcho",
-   "nivel": "muy intensa"
-  },
-  "La Boca del Río": {
-   "km": 8.4,
-   "max_dbz": 65,
-   "tope_km": 11.1,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "muy intensa"
-  },
-  "Villa la Merced": {
-   "km": 1.2,
-   "max_dbz": 65,
-   "tope_km": 11.1,
-   "nivel": "muy intensa"
-  },
-  "Villa Ciudad de America": {
-   "km": 4.0,
-   "max_dbz": 65,
-   "tope_km": 11.1,
-   "nivel": "muy intensa"
-  }
- },
- "minutos": 15
+ "localidades": {},
+ "minutos": 12
 }
