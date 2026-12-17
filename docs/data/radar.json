@@ -1,33 +1,79 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 06:15",
+ "consultado": "2026-12-17 06:30",
  "radar": "RMA17",
- "observacion": "2026-12-17 06:01",
+ "observacion": "2026-12-17 06:17",
  "nucleos": [
   {
    "lat": -32.1284,
-   "lon": -64.9677,
+   "lon": -64.9567,
    "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 6.4
+   "max_dbz": 56,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -31.9458,
+   "lon": -65.0007,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
+  "Villa Dolores": {
+   "km": 13.7,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Canal De Riego",
+   "nivel": "intensa"
+  },
   "La Travesía": {
-   "km": 7.0,
-   "max_dbz": 54,
-   "tope_km": 6.4,
+   "km": 8.1,
+   "max_dbz": 56,
+   "tope_km": 7.6,
    "cuenca_de": "Arroyo de la Cal",
+   "nivel": "muy intensa"
+  },
+  "Las Tapias": {
+   "km": 9.1,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "intensa"
+  },
+  "Las Chacras Norte": {
+   "km": 3.8,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo Los Hornillos",
+   "nivel": "intensa"
+  },
+  "Villa de las Rosas": {
+   "km": 3.6,
+   "max_dbz": 51,
+   "tope_km": 7.0,
    "nivel": "intensa"
   },
   "Los Romeros": {
-   "km": 23.9,
-   "max_dbz": 54,
-   "tope_km": 6.4,
+   "km": 24.9,
+   "max_dbz": 56,
+   "tope_km": 7.6,
    "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Los Hornillos": {
+   "km": 4.9,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "nivel": "intensa"
+  },
+  "Quebrada de los Pozos": {
+   "km": 4.8,
+   "max_dbz": 51,
+   "tope_km": 7.0,
    "nivel": "intensa"
   }
  },
- "minutos": 15
+ "minutos": 13
 }
