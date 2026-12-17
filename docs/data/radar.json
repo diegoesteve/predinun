@@ -1,77 +1,48 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 02:15",
+ "consultado": "2026-12-17 02:30",
  "radar": "RMA17",
- "observacion": "2026-12-17 02:03",
+ "observacion": "2026-12-17 02:11",
  "nucleos": [
   {
-   "lat": -32.2195,
-   "lon": -64.9127,
-   "dbz": 53,
+   "lat": -32.6648,
+   "lon": -64.9018,
+   "dbz": 55,
    "max_dbz": 60,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -32.7101,
-   "lon": -64.8578,
-   "dbz": 52,
-   "max_dbz": 57,
    "tope_km": 5.3,
    "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -32.1101,
-   "lon": -64.9347,
-   "dbz": 52,
-   "max_dbz": 59,
+   "lat": -32.0554,
+   "lon": -64.9127,
+   "dbz": 53,
+   "max_dbz": 67,
    "tope_km": 8.2
   },
   {
-   "lat": -32.5832,
-   "lon": -64.8358,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "lat": -32.1739,
+   "lon": -64.8908,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 7.6
   },
   {
-   "lat": -32.3924,
-   "lon": -64.8358,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -33.459,
-   "lon": -65.4734,
-   "dbz": 50,
-   "max_dbz": 55,
+   "lat": -33.4859,
+   "lon": -65.5063,
+   "dbz": 49,
+   "max_dbz": 53,
    "tope_km": 14.1
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Cañada del Sauce": {
-   "km": 18.0,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "muy intensa"
-  },
-  "Villa la Rivera": {
-   "km": 31.6,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "muy intensa"
-  },
   "El Durazno": {
-   "km": 15.1,
-   "max_dbz": 59,
+   "km": 16.4,
+   "max_dbz": 67,
    "tope_km": 8.2,
    "cuenca_de": "Arroyo Sombra de Toro",
    "nivel": "muy intensa"
   }
  },
- "minutos": 12
+ "minutos": 19
 }
