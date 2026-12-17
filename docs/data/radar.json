@@ -1,60 +1,68 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 15:45",
+ "consultado": "2026-12-17 16:00",
  "radar": "RMA1",
- "observacion": "2026-12-17 15:27",
+ "observacion": "2026-12-17 15:45",
  "nucleos": [
   {
-   "lat": -32.6049,
-   "lon": -63.8692,
+   "lat": -32.5159,
+   "lon": -64.3963,
+   "dbz": 53,
+   "max_dbz": 64,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.6227,
+   "lon": -63.8369,
    "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 8.8
+   "max_dbz": 60,
+   "tope_km": 11.1
   },
   {
-   "lat": -32.5426,
-   "lon": -64.5254,
+   "lat": -32.4535,
+   "lon": -64.0951,
+   "dbz": 52,
+   "max_dbz": 57,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -33.0662,
+   "lon": -65.3108,
    "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 12.3
+   "max_dbz": 55,
+   "tope_km": 11.7
   },
   {
-   "lat": -32.5693,
-   "lon": -64.4071,
-   "dbz": 49,
+   "lat": -33.2431,
+   "lon": -64.8589,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -32.3822,
+   "lon": -64.1381,
+   "dbz": 50,
    "max_dbz": 53,
    "tope_km": 8.8
   },
   {
-   "lat": -33.0751,
-   "lon": -65.4506,
+   "lat": -32.3733,
+   "lon": -64.0521,
    "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -32.5782,
-   "lon": -63.9875,
-   "dbz": 48,
-   "max_dbz": 50,
+   "max_dbz": 57,
    "tope_km": 8.8
-  },
-  {
-   "lat": -33.2431,
-   "lon": -64.9342,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Elena": {
-   "km": 1.4,
-   "max_dbz": 53,
-   "tope_km": 8.8,
-   "nivel": "intensa"
+  "Tilisarao": {
+   "km": 34.6,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 15
 }
