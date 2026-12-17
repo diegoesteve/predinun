@@ -1,41 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 00:00",
+ "consultado": "2026-12-17 00:16",
  "radar": "RMA17",
- "observacion": "2026-12-16 23:44",
+ "observacion": "2026-12-17 00:01",
  "nucleos": [
   {
-   "lat": -32.1284,
-   "lon": -64.9567,
-   "dbz": 53,
-   "max_dbz": 57,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -32.1922,
-   "lon": -64.9457,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "lat": -32.0371,
+   "lon": -64.9677,
+   "dbz": 51,
+   "max_dbz": 60,
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Travesía": {
-   "km": 8.1,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo de la Cal",
+  "San Javier Y Yacanto": {
+   "km": 4.6,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo El Molle",
    "nivel": "muy intensa"
   },
-  "Los Romeros": {
-   "km": 24.9,
-   "max_dbz": 57,
-   "tope_km": 6.4,
+  "Conlara": {
+   "km": 26.1,
+   "max_dbz": 60,
+   "tope_km": 8.8,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   }
  },
- "minutos": 16
+ "minutos": 15
 }
