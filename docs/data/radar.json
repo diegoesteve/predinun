@@ -1,25 +1,32 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 18:45",
+ "consultado": "2026-12-17 19:00",
  "radar": "RMA1",
- "observacion": "2026-12-17 18:27",
+ "observacion": "2026-12-17 18:45",
  "nucleos": [
   {
-   "lat": -32.0338,
-   "lon": -63.9445,
+   "lat": -31.9532,
+   "lon": -63.8477,
    "dbz": 52,
    "max_dbz": 61,
-   "tope_km": 8.8
+   "tope_km": 14.1
   },
   {
-   "lat": -32.0696,
-   "lon": -63.8369,
+   "lat": -32.2305,
+   "lon": -64.278,
    "dbz": 51,
    "max_dbz": 57,
-   "tope_km": 7.0
+   "tope_km": 11.1
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 18
+ "localidades": {
+  "Almafuerte": {
+   "km": 4.2,
+   "max_dbz": 57,
+   "tope_km": 11.1,
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 15
 }
