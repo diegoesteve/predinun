@@ -1,75 +1,66 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 19:30",
+ "consultado": "2026-12-17 19:45",
  "radar": "RMA1",
- "observacion": "2026-12-17 19:21",
+ "observacion": "2026-12-17 19:30",
  "nucleos": [
   {
-   "lat": -32.0874,
-   "lon": -64.0198,
+   "lat": -32.0338,
+   "lon": -64.3963,
+   "dbz": 54,
+   "max_dbz": 65,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -31.8097,
+   "lon": -64.4931,
    "dbz": 53,
-   "max_dbz": 63,
-   "tope_km": 10.0
+   "max_dbz": 65,
+   "tope_km": 11.1
   },
   {
-   "lat": -31.8366,
-   "lon": -64.5577,
+   "lat": -32.2841,
+   "lon": -63.8799,
    "dbz": 52,
-   "max_dbz": 61,
-   "tope_km": 12.3
+   "max_dbz": 59,
+   "tope_km": 8.2
   },
   {
-   "lat": -31.684,
-   "lon": -64.2027,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -32.0696,
-   "lon": -64.4824,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 11.7
+   "lat": -31.675,
+   "lon": -64.1274,
+   "dbz": 49,
+   "max_dbz": 55,
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Santa Rosa de Calamuchita": {
-   "km": 3.8,
-   "max_dbz": 56,
-   "tope_km": 11.7,
-   "cuenca_de": "Arroyo El Porzuelo (Loyola)",
-   "nivel": "muy intensa"
-  },
-  "El Corcovado el Torreon": {
-   "km": 10.2,
-   "max_dbz": 56,
-   "tope_km": 11.7,
-   "cuenca_de": "Rio Santa Rosa",
-   "nivel": "muy intensa"
-  },
-  "El Corcovado": {
-   "km": 7.3,
-   "max_dbz": 56,
-   "tope_km": 11.7,
-   "cuenca_de": "Rio Santa Rosa",
+  "Las Bajadas": {
+   "km": 7.2,
+   "max_dbz": 65,
+   "tope_km": 12.9,
+   "cuenca_de": "Arroyo Soconcho",
    "nivel": "muy intensa"
   },
   "La Boca del Río": {
-   "km": 13.6,
-   "max_dbz": 61,
-   "tope_km": 12.3,
+   "km": 8.4,
+   "max_dbz": 65,
+   "tope_km": 11.1,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 5.6,
-   "max_dbz": 61,
-   "tope_km": 12.3,
-   "cuenca_de": "Río de los Molinos",
+   "km": 1.2,
+   "max_dbz": 65,
+   "tope_km": 11.1,
+   "nivel": "muy intensa"
+  },
+  "Villa Ciudad de America": {
+   "km": 4.0,
+   "max_dbz": 65,
+   "tope_km": 11.1,
    "nivel": "muy intensa"
   }
  },
- "minutos": 9
+ "minutos": 15
 }
