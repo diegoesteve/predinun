@@ -1,75 +1,89 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 00:45",
+ "consultado": "2026-12-17 01:00",
  "radar": "RMA17",
- "observacion": "2026-12-17 00:33",
+ "observacion": "2026-12-17 00:42",
  "nucleos": [
   {
-   "lat": -31.9549,
-   "lon": -64.9018,
-   "dbz": 52,
-   "max_dbz": 52,
+   "lat": -31.9184,
+   "lon": -64.8798,
+   "dbz": 51,
+   "max_dbz": 56,
    "tope_km": 8.8
   },
   {
-   "lat": -31.7995,
-   "lon": -64.7918,
+   "lat": -32.1648,
+   "lon": -64.9018,
    "dbz": 50,
-   "max_dbz": 53,
+   "max_dbz": 52,
    "tope_km": 7.6
   },
   {
-   "lat": -32.2104,
+   "lat": -32.0463,
    "lon": -64.9457,
-   "dbz": 50,
+   "dbz": 49,
    "max_dbz": 54,
-   "tope_km": 7.6
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
   "Los Reartes": {
-   "km": 30.8,
-   "max_dbz": 52,
+   "km": 28.5,
+   "max_dbz": 56,
    "tope_km": 8.8,
    "cuenca_de": "Rio De Los Reartes",
-   "nivel": "intensa"
-  },
-  "Potrero de Garay": {
-   "km": 21.1,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "cuenca_de": "Rio San Pedro",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Intiyaco": {
-   "km": 17.1,
-   "max_dbz": 52,
+   "km": 15.8,
+   "max_dbz": 56,
    "tope_km": 8.8,
    "cuenca_de": "Río de los Reartes",
+   "nivel": "muy intensa"
+  },
+  "San Javier Y Yacanto": {
+   "km": 6.7,
+   "max_dbz": 54,
+   "tope_km": 8.2,
+   "cuenca_de": "Arroyo El Molle",
+   "nivel": "intensa"
+  },
+  "El Durazno": {
+   "km": 11.2,
+   "max_dbz": 52,
+   "tope_km": 7.6,
+   "cuenca_de": "Arroyo Sombra de Toro",
+   "nivel": "intensa"
+  },
+  "Conlara": {
+   "km": 27.8,
+   "max_dbz": 54,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
   "Capilla Vieja": {
-   "km": 28.3,
-   "max_dbz": 52,
+   "km": 26.1,
+   "max_dbz": 56,
    "tope_km": 8.8,
    "cuenca_de": "Rio De Los Reartes",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "La Boca del Río": {
-   "km": 36.1,
-   "max_dbz": 53,
-   "tope_km": 7.6,
+   "km": 44.8,
+   "max_dbz": 56,
+   "tope_km": 8.8,
    "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 27.3,
-   "max_dbz": 53,
-   "tope_km": 7.6,
+   "km": 37.4,
+   "max_dbz": 56,
+   "tope_km": 8.8,
    "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   }
  },
- "minutos": 12
+ "minutos": 19
 }
