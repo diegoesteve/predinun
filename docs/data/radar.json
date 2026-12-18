@@ -1,61 +1,96 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 00:01",
+ "consultado": "2026-12-18 00:16",
  "radar": "RMA1",
- "observacion": "2026-12-17 23:44",
+ "observacion": "2026-12-18 00:02",
  "nucleos": [
   {
-   "lat": -32.6938,
-   "lon": -64.8159,
+   "lat": -32.5604,
+   "lon": -64.7191,
    "dbz": 53,
-   "max_dbz": 64,
-   "tope_km": 17.0
+   "max_dbz": 65,
+   "tope_km": 14.7
   },
   {
-   "lat": -32.7648,
-   "lon": -65.3861,
-   "dbz": 51,
+   "lat": -32.6582,
+   "lon": -65.1709,
+   "dbz": 52,
    "max_dbz": 60,
-   "tope_km": 11.1
+   "tope_km": 11.7
   },
   {
-   "lat": -33.0839,
-   "lon": -63.8799,
-   "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 10.6
+   "lat": -32.7382,
+   "lon": -64.4716,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 12.9
   },
   {
-   "lat": -32.7648,
-   "lon": -64.4286,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 10.6
+   "lat": -32.6582,
+   "lon": -64.0843,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 7.0
   },
   {
-   "lat": -32.7204,
-   "lon": -64.278,
-   "dbz": 50,
-   "max_dbz": 50,
+   "lat": -33.0131,
+   "lon": -63.7293,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -32.676,
+   "lon": -64.2565,
+   "dbz": 49,
+   "max_dbz": 49,
    "tope_km": 7.6
   },
   {
-   "lat": -32.7737,
-   "lon": -64.9665,
+   "lat": -32.8004,
+   "lon": -64.2242,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -32.7116,
+   "lon": -65.3323,
    "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 9.4
+   "max_dbz": 52,
+   "tope_km": 10.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Santa Rita": {
-   "km": 37.9,
-   "max_dbz": 64,
-   "tope_km": 17.0,
-   "cuenca_de": "Río Cuarto (Chocancharava)",
+  "La Cruz": {
+   "km": 32.3,
+   "max_dbz": 65,
+   "tope_km": 14.7,
+   "cuenca_de": "Río de la Cruz",
+   "nivel": "muy intensa"
+  },
+  "Rio de los Sauces": {
+   "km": 11.9,
+   "max_dbz": 65,
+   "tope_km": 14.7,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "muy intensa"
+  },
+  "Paso Cabral": {
+   "km": 26.2,
+   "max_dbz": 65,
+   "tope_km": 14.7,
+   "cuenca_de": "Río de la Cruz",
+   "nivel": "muy intensa"
+  },
+  "Concarán": {
+   "km": 16.0,
+   "max_dbz": 60,
+   "tope_km": 11.7,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 14
 }
