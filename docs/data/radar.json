@@ -1,32 +1,54 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 22:45",
+ "consultado": "2026-12-17 23:00",
  "radar": "RMA1",
- "observacion": "2026-12-17 22:31",
+ "observacion": "2026-12-17 22:49",
  "nucleos": [
   {
-   "lat": -32.9157,
-   "lon": -65.4183,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 11.1
+   "lat": -32.8713,
+   "lon": -65.3108,
+   "dbz": 53,
+   "max_dbz": 61,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -32.8802,
+   "lon": -64.6653,
+   "dbz": 52,
+   "max_dbz": 58,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -32.9334,
+   "lon": -65.0741,
+   "dbz": 51,
+   "max_dbz": 61,
+   "tope_km": 10.6
   }
  ],
  "cuencas": {},
  "localidades": {
   "Tilisarao": {
-   "km": 22.1,
-   "max_dbz": 56,
-   "tope_km": 11.1,
+   "km": 13.4,
+   "max_dbz": 61,
+   "tope_km": 13.5,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "Naschel": {
-   "km": 2.7,
-   "max_dbz": 56,
-   "tope_km": 11.1,
+  "El Tala": {
+   "km": 7.8,
+   "max_dbz": 61,
+   "tope_km": 10.6,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Santa Rita": {
+   "km": 14.9,
+   "max_dbz": 58,
+   "tope_km": 11.7,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
    "nivel": "muy intensa"
   }
  },
- "minutos": 14
+ "minutos": 11
 }
