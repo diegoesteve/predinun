@@ -1,60 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 18:46",
+ "consultado": "2026-12-18 19:01",
  "radar": "RMA1",
- "observacion": "2026-12-18 18:32",
+ "observacion": "2026-12-18 18:41",
  "nucleos": [
   {
-   "lat": -29.8879,
-   "lon": -63.7939,
-   "dbz": 52,
-   "max_dbz": 61,
+   "lat": -30.1165,
+   "lon": -64.5147,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -30.0617,
+   "lon": -64.1166,
+   "dbz": 49,
+   "max_dbz": 55,
    "tope_km": 12.9
   },
   {
-   "lat": -30.2261,
-   "lon": -63.7616,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -30.1165,
-   "lon": -64.633,
-   "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.1713,
-   "lon": -64.6868,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.1713,
-   "lon": -64.0413,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -30.1074,
-   "lon": -64.2027,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -30.1987,
-   "lon": -64.1274,
+   "lat": -30.0343,
+   "lon": -64.5577,
    "dbz": 49,
    "max_dbz": 51,
-   "tope_km": 11.7
+   "tope_km": 8.8
+  },
+  {
+   "lat": -30.1804,
+   "lon": -64.0198,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 9.4
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 14
+ "localidades": {
+  "San José de las Salinas": {
+   "km": 6.5,
+   "max_dbz": 51,
+   "tope_km": 8.8,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 20
 }
