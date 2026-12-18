@@ -1,117 +1,129 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 08:30",
+ "consultado": "2026-12-18 08:45",
  "radar": "RMA1",
- "observacion": "2026-12-18 08:13",
+ "observacion": "2026-12-18 08:31",
  "nucleos": [
   {
-   "lat": -31.3509,
-   "lon": -65.0526,
+   "lat": -31.2968,
+   "lon": -65.1386,
    "dbz": 53,
    "max_dbz": 65,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.3058,
+   "lon": -64.8912,
+   "dbz": 52,
+   "max_dbz": 64,
    "tope_km": 12.3
   },
   {
-   "lat": -31.3329,
-   "lon": -65.2677,
-   "dbz": 53,
-   "max_dbz": 62,
-   "tope_km": 12.9
+   "lat": -30.908,
+   "lon": -64.4716,
+   "dbz": 51,
+   "max_dbz": 54,
+   "tope_km": 6.4
   },
   {
-   "lat": -31.089,
-   "lon": -64.5254,
-   "dbz": 49,
+   "lat": -31.5041,
+   "lon": -64.8051,
+   "dbz": 50,
    "max_dbz": 54,
-   "tope_km": 8.2
+   "tope_km": 8.2,
+   "descartado": "eco fijo del terreno"
+  },
+  {
+   "lat": -31.0347,
+   "lon": -64.7513,
+   "dbz": 50,
+   "max_dbz": 58,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -30.9804,
+   "lon": -64.8912,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -31.1342,
+   "lon": -64.7513,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
- "cuencas": {
-  "Cosquin": {
-   "nucleos": 1,
-   "max_dbz": 54
-  }
- },
+ "cuencas": {},
  "localidades": {
-  "San Carlos Minas": {
-   "km": 18.4,
-   "max_dbz": 65,
+  "Villa de Soto": {
+   "km": 50.9,
+   "max_dbz": 64,
    "tope_km": 12.3,
+   "cuenca_de": "Río Soto",
+   "nivel": "muy intensa"
+  },
+  "San Carlos Minas": {
+   "km": 11.7,
+   "max_dbz": 65,
+   "tope_km": 11.7,
    "cuenca_de": "Jaime",
    "nivel": "muy intensa"
   },
-  "Salsacate": {
-   "km": 4.7,
-   "max_dbz": 65,
+  "San Marcos Sierras": {
+   "km": 20.9,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "cuenca_de": "Rio San Marcos Sierra",
+   "nivel": "intensa"
+  },
+  "Cruz de Caña": {
+   "km": 25.4,
+   "max_dbz": 64,
    "tope_km": 12.3,
-   "cuenca_de": "Rio Salsacate",
+   "cuenca_de": "Río San Guillermo",
    "nivel": "muy intensa"
   },
-  "La Falda": {
-   "km": 3.1,
+  "Capilla del Monte": {
+   "km": 5.9,
    "max_dbz": 54,
-   "tope_km": 8.2,
+   "tope_km": 6.4,
+   "cuenca_de": "Río Calabalumba",
    "nivel": "intensa"
   },
-  "Villa Giardino": {
-   "km": 4.9,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "nivel": "intensa"
-  },
-  "Santa María de Punilla": {
-   "km": 20.3,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "cuenca_de": "Río Cosquín",
-   "nivel": "intensa"
-  },
-  "Huerta Grande": {
-   "km": 3.7,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "nivel": "intensa"
-  },
-  "Casa Grande": {
-   "km": 9.7,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "cuenca_de": "Rio Grande De Punilla",
-   "nivel": "intensa"
-  },
-  "San Roque": {
-   "km": 28.0,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "cuenca_de": "Lago San Roque",
-   "nivel": "intensa"
-  },
-  "Taninga": {
-   "km": 2.2,
-   "max_dbz": 65,
+  "Bañado de Soto": {
+   "km": 55.8,
+   "max_dbz": 64,
    "tope_km": 12.3,
+   "cuenca_de": "San Guillermo De Soto",
    "nivel": "muy intensa"
   },
-  "Chancaní": {
-   "km": 18.3,
-   "max_dbz": 62,
-   "tope_km": 12.9,
-   "cuenca_de": "Río del Norte (Chancani)",
+  "Las Cañadas": {
+   "km": 4.8,
+   "max_dbz": 58,
+   "tope_km": 7.0,
    "nivel": "muy intensa"
   },
-  "Las Palmas": {
-   "km": 5.2,
-   "max_dbz": 62,
-   "tope_km": 12.9,
-   "cuenca_de": "Arroyo Las Palmas",
-   "nivel": "muy intensa"
-  },
-  "Los Talares": {
-   "km": 3.2,
+  "Cañada de Salas": {
+   "km": 4.8,
    "max_dbz": 65,
-   "tope_km": 12.3,
+   "tope_km": 11.7,
    "nivel": "muy intensa"
+  },
+  "El Rincon": {
+   "km": 5.0,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  },
+  "Los Cocos": {
+   "km": 4.1,
+   "max_dbz": 54,
+   "tope_km": 6.4,
+   "nivel": "intensa"
   }
  },
- "minutos": 18
+ "minutos": 14
 }
