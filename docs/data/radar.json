@@ -1,47 +1,52 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 07:00",
+ "consultado": "2026-12-18 07:15",
  "radar": "RMA1",
- "observacion": "2026-12-18 06:42",
+ "observacion": "2026-12-18 07:00",
  "nucleos": [
   {
-   "lat": -31.5581,
-   "lon": -64.945,
-   "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 7.0
+   "lat": -31.5041,
+   "lon": -64.7836,
+   "dbz": 50,
+   "max_dbz": 61,
+   "tope_km": 8.2
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "SanAntonio_CPaz": {
+   "nucleos": 1,
+   "max_dbz": 61
+  }
+ },
  "localidades": {
-  "Villa Dolores": {
-   "km": 44.7,
-   "max_dbz": 55,
-   "tope_km": 7.0,
-   "cuenca_de": "Arroyo De Las Tapias",
+  "Villa Carlos Paz": {
+   "km": 29.4,
+   "max_dbz": 61,
+   "tope_km": 8.2,
+   "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
-  "San Lorenzo": {
-   "km": 14.2,
-   "max_dbz": 55,
-   "tope_km": 7.0,
-   "cuenca_de": "Río Panaholma",
+  "Cuesta Blanca": {
+   "km": 18.7,
+   "max_dbz": 61,
+   "tope_km": 8.2,
+   "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
-  "Panaholma": {
-   "km": 11.7,
-   "max_dbz": 55,
-   "tope_km": 7.0,
-   "cuenca_de": "Río Panaholma",
+  "Mayu Sumaj": {
+   "km": 22.9,
+   "max_dbz": 61,
+   "tope_km": 8.2,
+   "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
-  "Mina Clavero": {
-   "km": 21.2,
-   "max_dbz": 55,
-   "tope_km": 7.0,
-   "cuenca_de": "Panaholma",
+  "Tala Huasi": {
+   "km": 20.5,
+   "max_dbz": 61,
+   "tope_km": 8.2,
+   "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   }
  },
- "minutos": 19
+ "minutos": 15
 }
