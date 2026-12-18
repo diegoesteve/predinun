@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18 02:00",
+ "generado": "2026-12-18 03:00",
  "horas": 48,
  "smap_atraso_dias": 3.3,
  "cuencas": [
@@ -13,6 +13,12 @@
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-18 18:00"
     },
+    "ICON": {
+     "max_3h_mm": 7.8,
+     "umbral_mm": 14.0,
+     "fuente_umbral": "24 h antes",
+     "cuando": "2026-12-18 17:00"
+    },
     "ECMWF": {
      "max_3h_mm": 11.7,
      "umbral_mm": 12.3,
@@ -22,7 +28,7 @@
    },
    "ensambles": {
     "ECMWF ENS": 0.22,
-    "GFS ENS": 0.03,
+    "GFS ENS": 0.0,
     "ICON EPS": 0.17
    },
    "nivel": "amarillo",
@@ -85,8 +91,8 @@
     "smap_percentil": 88,
     "smap_fecha": "2026-12-14 22:30 UTC",
     "estimado_hoy_m3m3": 0.115,
-    "estimado_hoy_percentil": 33,
-    "percentil": 33,
+    "estimado_hoy_percentil": 34,
+    "percentil": 34,
     "es_estimado": true,
     "estado": "normal"
    },
@@ -139,8 +145,8 @@
     "smap_percentil": 89,
     "smap_fecha": "2026-12-14 22:30 UTC",
     "estimado_hoy_m3m3": 0.149,
-    "estimado_hoy_percentil": 49,
-    "percentil": 49,
+    "estimado_hoy_percentil": 50,
+    "percentil": 50,
     "es_estimado": true,
     "estado": "normal"
    },
@@ -186,7 +192,7 @@
     "smap_m3m3": 0.204,
     "smap_percentil": 97,
     "smap_fecha": "2026-12-14 22:30 UTC",
-    "estimado_hoy_m3m3": 0.194,
+    "estimado_hoy_m3m3": 0.195,
     "estimado_hoy_percentil": 94,
     "percentil": 94,
     "es_estimado": true,
@@ -226,26 +232,26 @@
     "nombre": "Sierras Chicas",
     "suelo_saturado": true,
     "prob": [
-     0.52,
+     0.6,
      0.05,
      0.0,
-     0.03,
-     0.19,
-     0.14,
-     0.11,
+     0.01,
+     0.24,
      0.17,
-     0.03,
-     0.01
+     0.09,
+     0.11,
+     0.02,
+     0.0
     ],
     "mm": [
-     17.5,
-     2.0,
-     1.0,
-     2.0,
-     8.0,
-     6.1,
-     5.8,
-     6.5,
+     18.5,
+     1.9,
+     0.5,
+     2.2,
+     8.9,
+     5.6,
+     5.7,
+     5.4,
      0.5,
      0.1
     ]
@@ -259,21 +265,21 @@
      0.0,
      0.0,
      0.05,
+     0.05,
+     0.04,
      0.01,
-     0.02,
-     0.02,
      0.0,
-     0.01
+     0.0
     ],
     "mm": [
-     18.9,
+     20.2,
      2.4,
-     1.2,
-     2.3,
-     8.9,
-     6.7,
-     6.1,
-     7.3,
+     0.8,
+     2.5,
+     9.9,
+     6.2,
+     5.9,
+     6.2,
      0.6,
      0.1
     ]
@@ -287,50 +293,50 @@
      0.01,
      0.0,
      0.06,
-     0.03,
-     0.02,
+     0.06,
      0.05,
+     0.03,
      0.0,
      0.0
     ],
     "mm": [
-     19.0,
+     18.8,
      4.1,
-     1.8,
-     2.6,
-     8.7,
-     6.9,
-     8.0,
-     6.4,
+     1.2,
+     2.7,
+     9.2,
+     6.6,
+     7.4,
+     5.0,
      0.7,
-     0.3
+     0.2
     ]
    },
    "Capital": {
     "nombre": "Capital (experimental)",
     "suelo_saturado": true,
     "prob": [
-     0.54,
-     0.05,
-     0.02,
-     0.06,
-     0.3,
-     0.17,
-     0.22,
+     0.62,
+     0.08,
+     0.04,
+     0.07,
+     0.39,
+     0.35,
      0.26,
-     0.03,
-     0.02
+     0.21,
+     0.04,
+     0.0
     ],
     "mm": [
-     14.2,
-     0.8,
+     16.8,
+     1.5,
+     0.6,
+     3.0,
+     10.0,
+     6.4,
+     7.7,
+     6.2,
      0.5,
-     2.7,
-     8.6,
-     4.5,
-     5.8,
-     4.7,
-     0.0,
      0.0
     ]
    }
