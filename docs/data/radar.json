@@ -1,168 +1,182 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 02:01",
+ "consultado": "2026-12-18 02:15",
  "radar": "RMA1",
- "observacion": "2026-12-18 01:33",
+ "observacion": "2026-12-18 02:00",
  "nucleos": [
   {
-   "lat": -31.9352,
-   "lon": -65.3538,
+   "lat": -31.8187,
+   "lon": -64.7191,
+   "dbz": 54,
+   "max_dbz": 61,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -31.7289,
+   "lon": -64.9773,
    "dbz": 52,
-   "max_dbz": 60,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -30.9985,
-   "lon": -64.7513,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -32.2215,
-   "lon": -64.6222,
-   "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -32.2394,
-   "lon": -64.3748,
-   "dbz": 50,
-   "max_dbz": 57,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -32.1858,
-   "lon": -64.8697,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -32.3287,
-   "lon": -64.0628,
-   "dbz": 50,
-   "max_dbz": 60,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -30.8808,
-   "lon": -64.6007,
-   "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -32.0248,
-   "lon": -65.3861,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -32.2573,
-   "lon": -64.8159,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -32.1411,
-   "lon": -65.3538,
-   "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -30.917,
-   "lon": -64.7406,
-   "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -32.2751,
-   "lon": -65.0526,
-   "dbz": 48,
-   "max_dbz": 53,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -32.3376,
-   "lon": -64.1596,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -30.1987,
-   "lon": -65.0526,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -32.1769,
-   "lon": -65.2355,
-   "dbz": 48,
-   "max_dbz": 49,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -32.2394,
-   "lon": -64.9342,
-   "dbz": 47,
-   "max_dbz": 51,
+   "max_dbz": 64,
    "tope_km": 10.0
   },
   {
-   "lat": -32.3287,
-   "lon": -64.2565,
-   "dbz": 47,
-   "max_dbz": 48,
+   "lat": -32.2037,
+   "lon": -64.2134,
+   "dbz": 51,
+   "max_dbz": 58,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.7379,
+   "lon": -64.8589,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -30.8899,
+   "lon": -64.5469,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.1501,
+   "lon": -64.4609,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.0248,
+   "lon": -64.9235,
+   "dbz": 50,
+   "max_dbz": 58,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -30.0983,
+   "lon": -64.5147,
+   "dbz": 49,
+   "max_dbz": 51,
    "tope_km": 6.4
+  },
+  {
+   "lat": -32.293,
+   "lon": -64.1059,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -32.3376,
+   "lon": -63.7724,
+   "dbz": 49,
+   "max_dbz": 55,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.3287,
+   "lon": -63.9445,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa San Antonio": {
-   "km": 4.3,
-   "max_dbz": 60,
-   "tope_km": 12.3,
+  "San Marcos Sierras": {
+   "km": 14.7,
+   "max_dbz": 56,
+   "tope_km": 11.1,
+   "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "muy intensa"
   },
-  "Los Romeros": {
-   "km": 4.7,
-   "max_dbz": 49,
+  "Almafuerte": {
+   "km": 4.3,
+   "max_dbz": 58,
+   "tope_km": 14.1,
+   "nivel": "muy intensa"
+  },
+  "Villa Dolores": {
+   "km": 26.6,
+   "max_dbz": 64,
+   "tope_km": 10.0,
+   "cuenca_de": "Arroyo De Las Tapias",
+   "nivel": "muy intensa"
+  },
+  "Capilla del Monte": {
+   "km": 2.5,
+   "max_dbz": 56,
    "tope_km": 11.1,
-   "nivel": "intensa"
+   "cuenca_de": "Río Dolores",
+   "nivel": "muy intensa"
   },
-  "Paraje las Chacras": {
-   "km": 4.4,
-   "max_dbz": 53,
-   "tope_km": 12.9,
-   "nivel": "intensa"
+  "Potrero de Garay": {
+   "km": 14.0,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "cuenca_de": "Rio San Pedro",
+   "nivel": "muy intensa"
   },
-  "Los Cajones": {
-   "km": 2.0,
-   "max_dbz": 52,
-   "tope_km": 8.8,
-   "nivel": "intensa"
+  "El Corcovado el Torreon": {
+   "km": 41.5,
+   "max_dbz": 58,
+   "tope_km": 11.7,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
   },
-  "Los Condores": {
-   "km": 2.4,
-   "max_dbz": 48,
-   "tope_km": 6.4,
-   "nivel": "intensa"
+  "Santa Mónica": {
+   "km": 28.6,
+   "max_dbz": 58,
+   "tope_km": 11.7,
+   "cuenca_de": "Río Santa Rosa",
+   "nivel": "muy intensa"
   },
-  "San Jose": {
-   "km": 4.2,
-   "max_dbz": 60,
+  "Mina Clavero": {
+   "km": 2.6,
+   "max_dbz": 64,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "San Esteban": {
+   "km": 4.5,
+   "max_dbz": 56,
+   "tope_km": 11.1,
+   "nivel": "muy intensa"
+  },
+  "El Corcovado": {
+   "km": 40.8,
+   "max_dbz": 58,
+   "tope_km": 11.7,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "muy intensa"
+  },
+  "La Boca del Río": {
+   "km": 29.0,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "muy intensa"
+  },
+  "Villa la Merced": {
+   "km": 20.4,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "cuenca_de": "Río de los Molinos",
+   "nivel": "muy intensa"
+  },
+  "Villa Cura Brochero": {
+   "km": 4.6,
+   "max_dbz": 64,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "Villa Rumipal": {
+   "km": 3.8,
+   "max_dbz": 57,
    "tope_km": 12.3,
    "nivel": "muy intensa"
   }
  },
- "minutos": 28
+ "minutos": 16
 }
