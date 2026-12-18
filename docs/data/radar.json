@@ -1,109 +1,106 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 10:30",
+ "consultado": "2026-12-18 10:45",
  "radar": "RMA1",
- "observacion": "2026-12-18 10:20",
+ "observacion": "2026-12-18 10:29",
  "nucleos": [
   {
-   "lat": -31.2065,
-   "lon": -64.6545,
-   "dbz": 52,
-   "max_dbz": 63,
-   "tope_km": 10.6
-  },
-  {
    "lat": -31.4591,
-   "lon": -65.1709,
-   "dbz": 52,
-   "max_dbz": 55,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -30.7085,
-   "lon": -63.9445,
+   "lon": -65.1064,
    "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -31.432,
-   "lon": -65.2677,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -30.6449,
-   "lon": -64.3425,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -30.7085,
-   "lon": -64.321,
-   "dbz": 48,
-   "max_dbz": 50,
+   "max_dbz": 54,
    "tope_km": 7.0
   },
   {
-   "lat": -31.2426,
-   "lon": -65.0418,
+   "lat": -30.654,
+   "lon": -64.2565,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -30.6812,
+   "lon": -63.8154,
+   "dbz": 49,
+   "max_dbz": 59,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.1794,
+   "lon": -65.0095,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -31.1975,
+   "lon": -64.5685,
    "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 10.6
+   "max_dbz": 55,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -31.3689,
+   "lon": -65.4937,
+   "dbz": 48,
+   "max_dbz": 53,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -31.2426,
+   "lon": -64.9773,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 11.7
   }
  ],
  "cuencas": {
   "Cosquin": {
    "nucleos": 1,
-   "max_dbz": 63
+   "max_dbz": 55
   }
  },
  "localidades": {
   "San Carlos Minas": {
-   "km": 8.5,
-   "max_dbz": 48,
-   "tope_km": 10.6,
-   "cuenca_de": "Noguinet",
+   "km": 29.5,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "cuenca_de": "Jaime",
    "nivel": "intensa"
   },
-  "Cañada de Rio Pinto": {
-   "km": 22.9,
-   "max_dbz": 51,
-   "tope_km": 9.4,
-   "cuenca_de": "sin nombre",
+  "Salsacate": {
+   "km": 15.0,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo Salsacate",
    "nivel": "intensa"
   },
   "Santa María de Punilla": {
-   "km": 19.8,
-   "max_dbz": 63,
-   "tope_km": 10.6,
+   "km": 12.8,
+   "max_dbz": 55,
+   "tope_km": 6.4,
    "cuenca_de": "Río Cosquín",
    "nivel": "muy intensa"
   },
   "San Roque": {
-   "km": 23.1,
-   "max_dbz": 63,
-   "tope_km": 10.6,
+   "km": 18.3,
+   "max_dbz": 55,
+   "tope_km": 6.4,
    "cuenca_de": "Lago San Roque",
    "nivel": "muy intensa"
   },
   "Sauce de los Quevedos": {
-   "km": 2.3,
-   "max_dbz": 48,
-   "tope_km": 10.6,
+   "km": 4.1,
+   "max_dbz": 50,
+   "tope_km": 11.7,
    "nivel": "intensa"
   },
   "Villa Albertina": {
-   "km": 6.4,
-   "max_dbz": 50,
-   "tope_km": 7.0,
-   "cuenca_de": "Río Grande",
+   "km": 3.1,
+   "max_dbz": 54,
+   "tope_km": 11.1,
    "nivel": "intensa"
   }
  },
- "minutos": 10
+ "minutos": 16
 }
