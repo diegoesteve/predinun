@@ -1,102 +1,120 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 09:01",
+ "consultado": "2026-12-18 09:16",
  "radar": "RMA1",
- "observacion": "2026-12-18 08:49",
+ "observacion": "2026-12-18 08:58",
  "nucleos": [
   {
-   "lat": -31.0076,
-   "lon": -64.7836,
+   "lat": -31.387,
+   "lon": -65.4614,
    "dbz": 53,
-   "max_dbz": 61,
+   "max_dbz": 58,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -31.1613,
+   "lon": -64.8482,
+   "dbz": 52,
+   "max_dbz": 64,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.8445,
+   "lon": -64.6868,
+   "dbz": 52,
+   "max_dbz": 60,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -30.9261,
+   "lon": -65.0956,
+   "dbz": 51,
+   "max_dbz": 56,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -31.2787,
+   "lon": -64.7083,
+   "dbz": 51,
+   "max_dbz": 51,
    "tope_km": 8.8
   },
   {
-   "lat": -30.8808,
-   "lon": -64.8159,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 7.0
+   "lat": -31.0076,
+   "lon": -64.7083,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 10.6
   },
   {
-   "lat": -31.2065,
-   "lon": -64.9557,
-   "dbz": 52,
-   "max_dbz": 62,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -30.7992,
-   "lon": -64.7298,
-   "dbz": 52,
-   "max_dbz": 57,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.2426,
-   "lon": -64.7513,
-   "dbz": 52,
-   "max_dbz": 60,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -30.8899,
-   "lon": -64.2995,
+   "lat": -31.0076,
+   "lon": -65.0203,
    "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -31.0347,
-   "lon": -64.8912,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -31.387,
-   "lon": -65.5367,
-   "dbz": 49,
    "max_dbz": 53,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -30.8989,
+   "lon": -64.7298,
+   "dbz": 50,
+   "max_dbz": 55,
    "tope_km": 6.4
+  },
+  {
+   "lat": -30.908,
+   "lon": -64.2242,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 4.7,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -31.414,
+   "lon": -65.3861,
+   "dbz": 47,
+   "max_dbz": 49,
+   "tope_km": 7.6
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "Cosquin": {
+   "nucleos": 1,
+   "max_dbz": 51
+  }
+ },
  "localidades": {
-  "San Carlos Minas": {
-   "km": 12.8,
-   "max_dbz": 62,
-   "tope_km": 12.3,
-   "cuenca_de": "Arroyo Los Barreales",
-   "nivel": "muy intensa"
-  },
-  "Jesús María": {
-   "km": 18.1,
-   "max_dbz": 56,
-   "tope_km": 6.4,
-   "cuenca_de": "Jesus Maria",
-   "nivel": "muy intensa"
-  },
-  "La Paz": {
-   "km": 11.2,
-   "max_dbz": 56,
-   "tope_km": 6.4,
-   "cuenca_de": "sin nombre",
-   "nivel": "muy intensa"
-  },
-  "Las Cañadas": {
-   "km": 2.9,
-   "max_dbz": 61,
+  "Santa María de Punilla": {
+   "km": 24.0,
+   "max_dbz": 51,
    "tope_km": 8.8,
+   "cuenca_de": "Río Cosquín",
+   "nivel": "intensa"
+  },
+  "San Roque": {
+   "km": 24.0,
+   "max_dbz": 51,
+   "tope_km": 8.8,
+   "cuenca_de": "Lago San Roque",
+   "nivel": "intensa"
+  },
+  "Chancaní": {
+   "km": 2.3,
+   "max_dbz": 58,
+   "tope_km": 7.6,
    "nivel": "muy intensa"
   },
-  "Cañada Martel": {
-   "km": 2.6,
+  "Tres Árboles": {
+   "km": 1.8,
    "max_dbz": 56,
    "tope_km": 6.4,
+   "nivel": "muy intensa"
+  },
+  "Canteras Quilpo": {
+   "km": 3.3,
+   "max_dbz": 60,
+   "tope_km": 8.2,
    "nivel": "muy intensa"
   }
  },
- "minutos": 12
+ "minutos": 17
 }
