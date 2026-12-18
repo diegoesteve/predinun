@@ -1,56 +1,66 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 14:45",
+ "consultado": "2026-12-18 14:51",
  "radar": "RMA1",
- "observacion": "2026-12-18 14:26",
+ "observacion": "2026-12-18 14:35",
  "nucleos": [
   {
-   "lat": -29.8696,
-   "lon": -63.7508,
-   "dbz": 53,
-   "max_dbz": 62,
+   "lat": -30.0069,
+   "lon": -64.4394,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -30.1713,
+   "lon": -64.2887,
+   "dbz": 48,
+   "max_dbz": 51,
    "tope_km": 10.6
   },
   {
-   "lat": -32.2662,
-   "lon": -64.8051,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 4.1,
-   "descartado": "tope bajo (4.1 km)"
+   "lat": -30.0891,
+   "lon": -64.4286,
+   "dbz": 48,
+   "max_dbz": 52,
+   "tope_km": 8.2
   },
   {
    "lat": -30.3173,
-   "lon": -64.3748,
+   "lon": -64.2887,
    "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.0617,
-   "lon": -63.7186,
-   "dbz": 48,
-   "max_dbz": 49,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -30.0891,
-   "lon": -64.5147,
-   "dbz": 48,
-   "max_dbz": 49,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.4175,
-   "lon": -64.278,
-   "dbz": 47,
    "max_dbz": 50,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 20
+ "localidades": {
+  "San José de las Salinas": {
+   "km": 20.3,
+   "max_dbz": 52,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Quilino": {
+   "km": 21.2,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Isla de San Antonio": {
+   "km": 3.4,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "nivel": "intensa"
+  },
+  "La Isabela": {
+   "km": 2.2,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 16
 }
