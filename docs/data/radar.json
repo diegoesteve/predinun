@@ -1,47 +1,26 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 22:15",
+ "consultado": "2026-12-17 22:30",
  "radar": "RMA1",
- "observacion": "2026-12-17 22:04",
+ "observacion": "2026-12-17 22:13",
  "nucleos": [
   {
-   "lat": -31.8366,
-   "lon": -64.6868,
+   "lat": -32.3911,
+   "lon": -65.4614,
    "dbz": 50,
    "max_dbz": 55,
-   "tope_km": 6.4
+   "tope_km": 8.8
   },
   {
-   "lat": -32.3733,
-   "lon": -65.5367,
-   "dbz": 48,
-   "max_dbz": 54,
-   "tope_km": 8.8
+   "lat": -31.63,
+   "lon": -64.7191,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
  "cuencas": {},
- "localidades": {
-  "Potrero de Garay": {
-   "km": 11.0,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio San Pedro",
-   "nivel": "muy intensa"
-  },
-  "La Boca del Río": {
-   "km": 25.8,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "muy intensa"
-  },
-  "Villa la Merced": {
-   "km": 17.5,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "muy intensa"
-  }
- },
- "minutos": 11
+ "localidades": {},
+ "minutos": 17
 }
