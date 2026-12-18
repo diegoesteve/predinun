@@ -1,47 +1,7 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-18 02:46",
+ "consultado": "2026-12-18 02:56",
  "alertas": [
-  {
-   "id": "2026_12_18_0350_cap_es",
-   "tipo": "aviso a corto plazo",
-   "evento": "Tormentas fuertes",
-   "nivel": "naranja",
-   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "desde": "2026-12-18T03:50:00-03:00",
-   "hasta": "2026-12-18T05:50:00-03:00",
-   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
-   "zona": "CORDOBA: CALAMUCHITA - GRAL SAN MARTIN - JUAREZ CELMAN - RIO CUARTO - TERCERO ARRIBA - UNION.",
-   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_0350_cap_es.xml",
-   "desde_local": "18/12 03:50",
-   "hasta_local": "18/12 05:50",
-   "localidades": 30,
-   "poligonos": [
-    [
-     [
-      -64.8,
-      -31.92
-     ],
-     [
-      -64.82,
-      -32.52
-     ],
-     [
-      -62.88,
-      -33.27
-     ],
-     [
-      -62.47,
-      -32.42
-     ],
-     [
-      -64.8,
-      -31.92
-     ]
-    ]
-   ]
-  },
   {
    "id": "2026_12_18_0402_cap_es",
    "tipo": "aviso a corto plazo",
@@ -86,6 +46,62 @@
      [
       -61.75,
       -32.51
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "2026_12_18_0545_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-12-18T05:45:00-03:00",
+   "hasta": "2026-12-18T06:45:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
+   "zona": "SANTA FE: IRIONDO - SAN JERONIMO - SAN LORENZO. ENTRE RIOS: DIAMANTE - VICTORIA.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_0545_cap_es.xml",
+   "desde_local": "18/12 05:45",
+   "hasta_local": "18/12 06:45",
+   "localidades": 12,
+   "poligonos": [
+    [
+     [
+      -60.95,
+      -32.4
+     ],
+     [
+      -61.02,
+      -32.63
+     ],
+     [
+      -60.95,
+      -32.82
+     ],
+     [
+      -60.8,
+      -32.77
+     ],
+     [
+      -60.42,
+      -32.96
+     ],
+     [
+      -60.0,
+      -32.77
+     ],
+     [
+      -60.15,
+      -32.33
+     ],
+     [
+      -60.51,
+      -31.98
+     ],
+     [
+      -60.95,
+      -32.4
      ]
     ]
    ]
@@ -17708,160 +17724,6 @@
   }
  ],
  "localidades": {
-  "La Cruz": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Rio de los Sauces": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Santa Rosa de Calamuchita": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Villa General Belgrano": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Almafuerte": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_16",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_16",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_71",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_71"
-  ],
-  "Embalse": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Rio Tercero": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_16",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_16",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_71",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_71"
-  ],
-  "Villa del Dique": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Villa Quillinzo": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Cañada del Sauce": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Amboy": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "El Corcovado el Torreon": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Santa Mónica": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Paso Cabral": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Villa la Rivera": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Intiyaco": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
-  ],
-  "El Corcovado": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Villa San Antonio": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "El Durazno": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
-  ],
-  "Parque Calmayo": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Las Bajadas": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Villa Amancay": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "San Miguel de los Ríos": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
-  ],
-  "Berrotaran": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
-  ],
-  "Elena": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
-  ],
-  "Las Caleras": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Los Condores": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Villa Rumipal": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
-  ],
-  "Villa Yacanto": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
-  ],
-  "Las Peñas Sud": [
-   "2026_12_18_0350_cap_es",
-   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
-   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
-  ],
   "Alpa Corral": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
@@ -17874,7 +17736,19 @@
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
   ],
+  "Intiyaco": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
+  ],
+  "El Durazno": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
+  ],
   "Villa el Chacay": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
+  ],
+  "San Miguel de los Ríos": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
   ],
@@ -17883,6 +17757,10 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
   ],
   "Pueblo Escondido": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
+  ],
+  "Villa Yacanto": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_53",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_53"
   ],
@@ -18300,11 +18178,39 @@
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_55",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_55"
   ],
+  "La Cruz": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Rio de los Sauces": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
   "Alta Gracia": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
+  "Santa Rosa de Calamuchita": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Villa General Belgrano": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
   "Los Reartes": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Embalse": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Villa del Dique": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Villa Quillinzo": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
@@ -18324,11 +18230,35 @@
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
+  "Cañada del Sauce": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Amboy": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "El Corcovado el Torreon": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
   "Villa los Aromos": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
+  "Santa Mónica": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
   "La Serranita": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Paso Cabral": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Villa la Rivera": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
@@ -18337,6 +18267,14 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
   "Dique Chico": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "El Corcovado": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Villa San Antonio": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
@@ -18352,7 +18290,15 @@
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
+  "Parque Calmayo": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
   "Capilla Vieja": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Las Bajadas": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
@@ -18365,6 +18311,10 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
   "Villa la Rancherita": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Villa Amancay": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
@@ -18396,6 +18346,14 @@
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
   ],
+  "Las Caleras": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Los Condores": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
   "Malagueño": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
@@ -18411,6 +18369,22 @@
   "Villa del Prado": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Villa Rumipal": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_51",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_51"
+  ],
+  "Almafuerte": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_16",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_16",
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_71",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_71"
+  ],
+  "Rio Tercero": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_16",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_16",
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_71",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_71"
   ],
   "Carpintería": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_70",
@@ -18668,6 +18642,10 @@
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
   ],
+  "Berrotaran": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
+  ],
   "Chucul": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
@@ -18676,11 +18654,19 @@
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
   ],
+  "Elena": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
+  ],
   "Las Higueras": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
   ],
   "Las Vertientes": [
+   "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
+   "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
+  ],
+  "Las Peñas Sud": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_64",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_64"
   ]
@@ -18857,6 +18843,7 @@
   "Gaboto": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_14",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_14",
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_61",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_61"
   ],
@@ -18917,12 +18904,14 @@
   "Maciel": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_14",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_14",
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_61",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_61"
   ],
   "Monje": [
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_14",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_14",
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_61",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_61"
   ],
@@ -20395,6 +20384,7 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
   "Aldao": [
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_67",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
@@ -20467,6 +20457,7 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
   "Fray Luis Beltrán": [
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_67",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
@@ -20515,6 +20506,7 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
   "Luis Palacios": [
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_67",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
@@ -20523,6 +20515,7 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
   "Oliveros": [
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_67",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
@@ -20543,6 +20536,7 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
   "Pueblo Andino": [
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_67",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
@@ -20555,6 +20549,7 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
   "Puerto General San Martín": [
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_67",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
@@ -20591,6 +20586,7 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
   "San Lorenzo": [
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_67",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
@@ -20603,6 +20599,7 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
   "Serodino": [
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_67",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
@@ -20615,6 +20612,7 @@
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
   "Timbúes": [
+   "2026_12_18_0545_cap_es",
    "CAP_20261218031102_Tormenta_Patagonia_alertas_alertas_67",
    "CAP_20261218031037_Tormenta_Llanura_alertas_alertas_67"
   ],
