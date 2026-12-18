@@ -1,81 +1,88 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 03:48",
+ "consultado": "2026-12-18 04:00",
  "radar": "RMA1",
- "observacion": "2026-12-18 03:30",
+ "observacion": "2026-12-18 03:49",
  "nucleos": [
   {
-   "lat": -31.5311,
-   "lon": -64.3318,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -31.657,
-   "lon": -63.8907,
-   "dbz": 50,
-   "max_dbz": 59,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.7379,
-   "lon": -64.9773,
-   "dbz": 49,
-   "max_dbz": 56,
-   "tope_km": 10.6
-  },
-  {
    "lat": -31.666,
-   "lon": -64.5685,
-   "dbz": 49,
-   "max_dbz": 55,
+   "lon": -65.0956,
+   "dbz": 52,
+   "max_dbz": 56,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.621,
+   "lon": -64.4609,
+   "dbz": 51,
+   "max_dbz": 61,
    "tope_km": 10.6
+  },
+  {
+   "lat": -31.7289,
+   "lon": -64.7944,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.5851,
+   "lon": -63.9122,
+   "dbz": 50,
+   "max_dbz": 62,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -31.684,
+   "lon": -64.9127,
+   "dbz": 50,
+   "max_dbz": 58,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Cordoba": {
-   "km": 8.8,
-   "max_dbz": 59,
-   "tope_km": 9.4,
-   "cuenca_de": "Arroyo La Cañada",
+  "Alta Gracia": {
+   "km": 1.8,
+   "max_dbz": 61,
+   "tope_km": 10.6,
+   "cuenca_de": "Chicamtoltina",
    "nivel": "muy intensa"
   },
   "Villa Dolores": {
-   "km": 25.7,
-   "max_dbz": 56,
-   "tope_km": 10.6,
+   "km": 34.2,
+   "max_dbz": 58,
+   "tope_km": 7.0,
    "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Anisacate": {
-   "km": 15.5,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "cuenca_de": "Río Anizacate",
+  "San Lorenzo": {
+   "km": 6.0,
+   "max_dbz": 56,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Panaholma",
    "nivel": "muy intensa"
   },
   "Mina Clavero": {
-   "km": 2.8,
-   "max_dbz": 56,
+   "km": 6.3,
+   "max_dbz": 58,
+   "tope_km": 7.0,
+   "cuenca_de": "Mina Clavero",
+   "nivel": "muy intensa"
+  },
+  "Falda del Carmen": {
+   "km": 4.5,
+   "max_dbz": 61,
    "tope_km": 10.6,
    "nivel": "muy intensa"
   },
-  "La Serranita": {
-   "km": 12.7,
-   "max_dbz": 55,
+  "Pozo del Tala": {
+   "km": 3.5,
+   "max_dbz": 61,
    "tope_km": 10.6,
-   "cuenca_de": "Río Anizacate",
-   "nivel": "muy intensa"
-  },
-  "La Paisanita": {
-   "km": 10.2,
-   "max_dbz": 55,
-   "tope_km": 10.6,
-   "cuenca_de": "Río Anizacate",
    "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 12
 }
