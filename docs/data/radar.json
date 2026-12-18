@@ -1,72 +1,52 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 05:45",
+ "consultado": "2026-12-18 06:00",
  "radar": "RMA1",
- "observacion": "2026-12-18 05:29",
+ "observacion": "2026-12-18 05:47",
  "nucleos": [
   {
-   "lat": -31.7379,
-   "lon": -65.1924,
-   "dbz": 51,
+   "lat": -30.7085,
+   "lon": -64.4071,
+   "dbz": 50,
    "max_dbz": 57,
-   "tope_km": 8.2
+   "tope_km": 7.0
   },
   {
-   "lat": -30.6903,
-   "lon": -64.6115,
+   "lat": -31.7289,
+   "lon": -64.9773,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -30.7629,
-   "lon": -64.5039,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -30.7629,
-   "lon": -64.6007,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 6.4
+   "max_dbz": 55,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
-  "San Marcos Sierras": {
-   "km": 3.5,
-   "max_dbz": 52,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio San Marcos Sierra",
-   "nivel": "intensa"
+  "Villa Dolores": {
+   "km": 26.6,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "cuenca_de": "Arroyo De Las Tapias",
+   "nivel": "muy intensa"
   },
-  "Quebrada de Luna": {
-   "km": 1.9,
-   "max_dbz": 50,
-   "tope_km": 6.4,
-   "nivel": "intensa"
+  "Mina Clavero": {
+   "km": 2.6,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "nivel": "muy intensa"
   },
-  "Olivares de San Nicolás": {
-   "km": 25.3,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "Copacabana": {
+   "km": 12.5,
+   "max_dbz": 57,
+   "tope_km": 7.0,
+   "cuenca_de": "Rio Copacabana",
+   "nivel": "muy intensa"
   },
-  "El Carrizal": {
-   "km": 4.0,
-   "max_dbz": 53,
-   "tope_km": 7.6,
-   "nivel": "intensa"
-  },
-  "Charbonier": {
-   "km": 3.0,
-   "max_dbz": 52,
-   "tope_km": 6.4,
-   "nivel": "intensa"
+  "Villa Cura Brochero": {
+   "km": 4.6,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 13
 }
