@@ -1,40 +1,68 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-17 21:45",
+ "consultado": "2026-12-17 22:00",
  "radar": "RMA1",
- "observacion": "2026-12-17 21:28",
+ "observacion": "2026-12-17 21:46",
  "nucleos": [
   {
-   "lat": -31.8187,
-   "lon": -64.902,
-   "dbz": 54,
-   "max_dbz": 65,
-   "tope_km": 14.7
+   "lat": -31.8007,
+   "lon": -64.7083,
+   "dbz": 53,
+   "max_dbz": 63,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -31.7109,
+   "lon": -64.8374,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa Dolores": {
-   "km": 25.3,
-   "max_dbz": 65,
-   "tope_km": 14.7,
-   "cuenca_de": "Arroyo De Las Tapias",
+  "Potrero de Garay": {
+   "km": 13.3,
+   "max_dbz": 63,
+   "tope_km": 8.8,
+   "cuenca_de": "Rio San Pedro",
    "nivel": "muy intensa"
   },
-  "Nono": {
-   "km": 7.9,
-   "max_dbz": 65,
-   "tope_km": 14.7,
-   "cuenca_de": "Río Chico de Nono",
+  "Anisacate": {
+   "km": 39.7,
+   "max_dbz": 51,
+   "tope_km": 8.2,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "La Serranita": {
+   "km": 36.0,
+   "max_dbz": 51,
+   "tope_km": 8.2,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "La Paisanita": {
+   "km": 33.5,
+   "max_dbz": 51,
+   "tope_km": 8.2,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
+  },
+  "La Boca del Río": {
+   "km": 28.3,
+   "max_dbz": 63,
+   "tope_km": 8.8,
+   "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
-  "Las Calles": {
-   "km": 4.7,
-   "max_dbz": 65,
-   "tope_km": 14.7,
-   "cuenca_de": "Río Chico de Nono",
+  "Villa la Merced": {
+   "km": 19.4,
+   "max_dbz": 63,
+   "tope_km": 8.8,
+   "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 14
 }
