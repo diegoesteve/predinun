@@ -1,89 +1,147 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 00:46",
+ "consultado": "2026-12-18 01:03",
  "radar": "RMA1",
- "observacion": "2026-12-18 00:29",
+ "observacion": "2026-12-18 00:47",
  "nucleos": [
   {
-   "lat": -32.4981,
-   "lon": -64.9342,
+   "lat": -32.3019,
+   "lon": -64.633,
    "dbz": 53,
-   "max_dbz": 62,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -32.3822,
-   "lon": -65.4506,
-   "dbz": 52,
    "max_dbz": 59,
    "tope_km": 10.6
   },
   {
-   "lat": -32.4179,
-   "lon": -64.6545,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -32.8625,
-   "lon": -63.966,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -32.8979,
-   "lon": -63.7939,
-   "dbz": 49,
-   "max_dbz": 50,
+   "lat": -32.8536,
+   "lon": -63.7831,
+   "dbz": 52,
+   "max_dbz": 60,
    "tope_km": 8.8
   },
   {
-   "lat": -32.5515,
-   "lon": -65.1602,
+   "lat": -32.4624,
+   "lon": -64.7406,
+   "dbz": 51,
+   "max_dbz": 58,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -32.5426,
+   "lon": -65.4937,
+   "dbz": 50,
+   "max_dbz": 52,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -32.5426,
+   "lon": -65.2677,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -32.5693,
+   "lon": -64.1166,
+   "dbz": 50,
+   "max_dbz": 58,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -32.3733,
+   "lon": -64.5147,
+   "dbz": 49,
+   "max_dbz": 57,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -32.4981,
+   "lon": -63.923,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -30.4266,
+   "lon": -65.257,
+   "dbz": 49,
+   "max_dbz": 50,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -32.507,
+   "lon": -65.1279,
    "dbz": 48,
    "max_dbz": 50,
    "tope_km": 8.2
   },
   {
-   "lat": -32.6227,
-   "lon": -65.3323,
+   "lat": -32.5248,
+   "lon": -64.9665,
    "dbz": 48,
    "max_dbz": 50,
    "tope_km": 7.6
-  },
-  {
-   "lat": -30.5904,
-   "lon": -65.3968,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 12.3
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Cortaderas": {
-   "km": 5.4,
-   "max_dbz": 62,
+  "La Cruz": {
+   "km": 4.0,
+   "max_dbz": 57,
    "tope_km": 11.1,
-   "cuenca_de": "sin nombre",
+   "cuenca_de": "Río de la Cruz",
    "nivel": "muy intensa"
   },
   "Cañada del Sauce": {
-   "km": 4.9,
-   "max_dbz": 59,
-   "tope_km": 12.9,
+   "km": 13.3,
+   "max_dbz": 58,
+   "tope_km": 10.0,
    "cuenca_de": "Rio Quillinzo",
    "nivel": "muy intensa"
   },
+  "Paso Cabral": {
+   "km": 4.6,
+   "max_dbz": 57,
+   "tope_km": 11.1,
+   "nivel": "muy intensa"
+  },
   "Villa la Rivera": {
-   "km": 19.6,
-   "max_dbz": 59,
-   "tope_km": 12.9,
+   "km": 28.7,
+   "max_dbz": 58,
+   "tope_km": 10.0,
    "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
+  },
+  "Villa Elena": {
+   "km": 1.8,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "nivel": "intensa"
+  },
+  "Villa San Antonio": {
+   "km": 5.3,
+   "max_dbz": 59,
+   "tope_km": 10.6,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Concarán": {
+   "km": 3.7,
+   "max_dbz": 55,
+   "tope_km": 11.7,
+   "nivel": "muy intensa"
+  },
+  "Las Caleras": {
+   "km": 1.9,
+   "max_dbz": 57,
+   "tope_km": 11.1,
+   "nivel": "muy intensa"
+  },
+  "Las Peñas Sud": {
+   "km": 4.6,
+   "max_dbz": 58,
+   "tope_km": 13.5,
    "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 15
 }
