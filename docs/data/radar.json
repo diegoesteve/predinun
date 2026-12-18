@@ -1,82 +1,97 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 11:15",
+ "consultado": "2026-12-18 11:30",
  "radar": "RMA1",
- "observacion": "2026-12-18 10:57",
+ "observacion": "2026-12-18 11:15",
  "nucleos": [
   {
-   "lat": -31.0166,
-   "lon": -64.676,
-   "dbz": 52,
-   "max_dbz": 60,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -30.5722,
-   "lon": -63.9983,
+   "lat": -30.4721,
+   "lon": -63.8046,
    "dbz": 51,
    "max_dbz": 57,
-   "tope_km": 13.5
+   "tope_km": 15.2
   },
   {
-   "lat": -31.1252,
-   "lon": -64.7621,
+   "lat": -31.089,
+   "lon": -64.4501,
    "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 9.4
+   "max_dbz": 60,
+   "tope_km": 8.8
   },
   {
-   "lat": -31.3058,
-   "lon": -65.3108,
+   "lat": -30.1531,
+   "lon": -64.1704,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.2607,
+   "lon": -65.1386,
    "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.396,
-   "lon": -64.8159,
-   "dbz": 49,
-   "max_dbz": 56,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -31.0709,
-   "lon": -64.3963,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "max_dbz": 52,
+   "tope_km": 11.1
   }
  ],
- "cuencas": {},
- "localidades": {
-  "Villa de Soto": {
-   "km": 62.2,
-   "max_dbz": 56,
-   "tope_km": 6.4,
-   "cuenca_de": "Río Soto",
-   "nivel": "muy intensa"
-  },
-  "Cruz de Caña": {
-   "km": 36.6,
-   "max_dbz": 56,
-   "tope_km": 6.4,
-   "cuenca_de": "Río San Guillermo",
-   "nivel": "muy intensa"
-  },
-  "Bañado de Soto": {
-   "km": 67.4,
-   "max_dbz": 56,
-   "tope_km": 6.4,
-   "cuenca_de": "San Guillermo De Soto",
-   "nivel": "muy intensa"
-  },
-  "Characato": {
-   "km": 2.3,
-   "max_dbz": 58,
-   "tope_km": 9.4,
-   "nivel": "muy intensa"
+ "cuencas": {
+  "Cosquin": {
+   "nucleos": 1,
+   "max_dbz": 60
   }
  },
- "minutos": 19
+ "localidades": {
+  "San Carlos Minas": {
+   "km": 7.8,
+   "max_dbz": 52,
+   "tope_km": 11.1,
+   "cuenca_de": "Jaime",
+   "nivel": "intensa"
+  },
+  "La Falda": {
+   "km": 4.2,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "nivel": "muy intensa"
+  },
+  "Santa María de Punilla": {
+   "km": 19.3,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "cuenca_de": "Río Cosquín",
+   "nivel": "muy intensa"
+  },
+  "Huerta Grande": {
+   "km": 4.5,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "nivel": "muy intensa"
+  },
+  "Valle Hermoso": {
+   "km": 4.9,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "nivel": "muy intensa"
+  },
+  "Casa Grande": {
+   "km": 9.6,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "cuenca_de": "Rio Grande De Punilla",
+   "nivel": "muy intensa"
+  },
+  "San Roque": {
+   "km": 27.5,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "cuenca_de": "Lago San Roque",
+   "nivel": "muy intensa"
+  },
+  "Talaini": {
+   "km": 3.4,
+   "max_dbz": 52,
+   "tope_km": 11.1,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 16
 }
