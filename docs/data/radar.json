@@ -1,109 +1,89 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 00:30",
+ "consultado": "2026-12-18 00:46",
  "radar": "RMA1",
- "observacion": "2026-12-18 00:20",
+ "observacion": "2026-12-18 00:29",
  "nucleos": [
   {
-   "lat": -32.5693,
-   "lon": -64.988,
+   "lat": -32.4981,
+   "lon": -64.9342,
    "dbz": 53,
-   "max_dbz": 61,
-   "tope_km": 15.2
+   "max_dbz": 62,
+   "tope_km": 11.1
   },
   {
-   "lat": -32.4713,
-   "lon": -64.6976,
+   "lat": -32.3822,
+   "lon": -65.4506,
    "dbz": 52,
-   "max_dbz": 61,
-   "tope_km": null
+   "max_dbz": 59,
+   "tope_km": 10.6
   },
   {
-   "lat": -32.3911,
-   "lon": -65.4937,
-   "dbz": 52,
-   "max_dbz": 56,
-   "tope_km": 8.8
+   "lat": -32.4179,
+   "lon": -64.6545,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 12.9
   },
   {
-   "lat": -32.409,
-   "lon": -64.7298,
+   "lat": -32.8625,
+   "lon": -63.966,
    "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 9.4
+   "max_dbz": 56,
+   "tope_km": 11.7
   },
   {
-   "lat": -32.6138,
-   "lon": -65.1279,
+   "lat": -32.8979,
+   "lon": -63.7939,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.5994,
-   "lon": -65.3968,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -32.8713,
-   "lon": -64.0198,
-   "dbz": 49,
-   "max_dbz": 55,
+   "max_dbz": 50,
    "tope_km": 8.8
   },
   {
-   "lat": -32.9157,
-   "lon": -63.923,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -32.6493,
-   "lon": -65.5044,
+   "lat": -32.5515,
+   "lon": -65.1602,
    "dbz": 48,
    "max_dbz": 50,
    "tope_km": 8.2
+  },
+  {
+   "lat": -32.6227,
+   "lon": -65.3323,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -30.5904,
+   "lon": -65.3968,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 12.3
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Cruz": {
-   "km": 24.2,
-   "max_dbz": 61,
-   "tope_km": null,
-   "cuenca_de": "Río de la Cruz",
+  "Cortaderas": {
+   "km": 5.4,
+   "max_dbz": 62,
+   "tope_km": 11.1,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
   "Cañada del Sauce": {
-   "km": 8.8,
-   "max_dbz": 54,
-   "tope_km": 9.4,
+   "km": 4.9,
+   "max_dbz": 59,
+   "tope_km": 12.9,
    "cuenca_de": "Rio Quillinzo",
-   "nivel": "intensa"
-  },
-  "Serrezuela": {
-   "km": 4.5,
-   "max_dbz": 49,
-   "tope_km": 10.0,
-   "nivel": "intensa"
-  },
-  "Paso Cabral": {
-   "km": 19.6,
-   "max_dbz": 61,
-   "tope_km": null,
-   "cuenca_de": "Río de la Cruz",
    "nivel": "muy intensa"
   },
   "Villa la Rivera": {
-   "km": 24.0,
-   "max_dbz": 54,
-   "tope_km": 9.4,
+   "km": 19.6,
+   "max_dbz": 59,
+   "tope_km": 12.9,
    "cuenca_de": "Rio Quillinzo",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   }
  },
- "minutos": 10
+ "minutos": 17
 }
