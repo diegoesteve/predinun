@@ -1,93 +1,77 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 08:02",
+ "consultado": "2026-12-18 08:15",
  "radar": "RMA1",
- "observacion": "2026-12-18 07:45",
+ "observacion": "2026-12-18 07:54",
  "nucleos": [
   {
-   "lat": -31.396,
-   "lon": -65.2677,
-   "dbz": 54,
-   "max_dbz": 63,
-   "tope_km": 12.3
+   "lat": -31.387,
+   "lon": -65.2032,
+   "dbz": 55,
+   "max_dbz": 65,
+   "tope_km": 13.5
   },
   {
-   "lat": -30.8627,
-   "lon": -65.0526,
+   "lat": -31.0257,
+   "lon": -64.7083,
    "dbz": 51,
-   "max_dbz": 55,
+   "max_dbz": 54,
    "tope_km": 6.4
+  },
+  {
+   "lat": -30.9985,
+   "lon": -64.1274,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 4.7,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -31.405,
+   "lon": -65.4291,
+   "dbz": 50,
+   "max_dbz": 52,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -30.8899,
+   "lon": -65.0418,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
    "lat": -30.9442,
-   "lon": -64.8267,
-   "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -31.423,
-   "lon": -65.4829,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -30.9714,
-   "lon": -64.2565,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 6.4
+   "lon": -64.7836,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Ascochinga": {
-   "km": 3.2,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "nivel": "intensa"
-  },
   "San Carlos Minas": {
-   "km": 26.9,
-   "max_dbz": 63,
-   "tope_km": 12.3,
+   "km": 23.2,
+   "max_dbz": 65,
+   "tope_km": 13.5,
    "cuenca_de": "Jaime",
    "nivel": "muy intensa"
   },
   "Salsacate": {
-   "km": 18.8,
-   "max_dbz": 63,
-   "tope_km": 12.3,
+   "km": 12.9,
+   "max_dbz": 65,
+   "tope_km": 13.5,
    "cuenca_de": "Arroyo Salsacate",
    "nivel": "muy intensa"
   },
-  "Jesús María": {
-   "km": 11.5,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "cuenca_de": "Jesus Maria",
-   "nivel": "intensa"
-  },
-  "La Paz": {
-   "km": 3.8,
-   "max_dbz": 53,
-   "tope_km": 6.4,
-   "cuenca_de": "Río Ascochinga",
-   "nivel": "intensa"
-  },
   "Chancaní": {
-   "km": 4.6,
-   "max_dbz": 54,
-   "tope_km": 11.1,
-   "nivel": "intensa"
-  },
-  "La Pampa": {
-   "km": 4.9,
-   "max_dbz": 53,
-   "tope_km": 6.4,
+   "km": 1.4,
+   "max_dbz": 52,
+   "tope_km": 11.7,
    "nivel": "intensa"
   }
  },
- "minutos": 17
+ "minutos": 21
 }
