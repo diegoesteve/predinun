@@ -1,129 +1,102 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 08:45",
+ "consultado": "2026-12-18 09:01",
  "radar": "RMA1",
- "observacion": "2026-12-18 08:31",
+ "observacion": "2026-12-18 08:49",
  "nucleos": [
   {
-   "lat": -31.2968,
-   "lon": -65.1386,
+   "lat": -31.0076,
+   "lon": -64.7836,
    "dbz": 53,
-   "max_dbz": 65,
-   "tope_km": 11.7
+   "max_dbz": 61,
+   "tope_km": 8.8
   },
   {
-   "lat": -31.3058,
-   "lon": -64.8912,
+   "lat": -30.8808,
+   "lon": -64.8159,
    "dbz": 52,
-   "max_dbz": 64,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -30.908,
-   "lon": -64.4716,
-   "dbz": 51,
-   "max_dbz": 54,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -31.5041,
-   "lon": -64.8051,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "descartado": "eco fijo del terreno"
-  },
-  {
-   "lat": -31.0347,
-   "lon": -64.7513,
-   "dbz": 50,
    "max_dbz": 58,
    "tope_km": 7.0
   },
   {
-   "lat": -30.9804,
-   "lon": -64.8912,
+   "lat": -31.2065,
+   "lon": -64.9557,
+   "dbz": 52,
+   "max_dbz": 62,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -30.7992,
+   "lon": -64.7298,
+   "dbz": 52,
+   "max_dbz": 57,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.2426,
+   "lon": -64.7513,
+   "dbz": 52,
+   "max_dbz": 60,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.8899,
+   "lon": -64.2995,
    "dbz": 50,
    "max_dbz": 56,
    "tope_km": 6.4
   },
   {
-   "lat": -31.1342,
-   "lon": -64.7513,
-   "dbz": 48,
-   "max_dbz": 51,
+   "lat": -31.0347,
+   "lon": -64.8912,
+   "dbz": 49,
+   "max_dbz": 52,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -31.387,
+   "lon": -65.5367,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa de Soto": {
-   "km": 50.9,
-   "max_dbz": 64,
-   "tope_km": 12.3,
-   "cuenca_de": "Río Soto",
-   "nivel": "muy intensa"
-  },
   "San Carlos Minas": {
-   "km": 11.7,
-   "max_dbz": 65,
-   "tope_km": 11.7,
-   "cuenca_de": "Jaime",
+   "km": 12.8,
+   "max_dbz": 62,
+   "tope_km": 12.3,
+   "cuenca_de": "Arroyo Los Barreales",
    "nivel": "muy intensa"
   },
-  "San Marcos Sierras": {
-   "km": 20.9,
-   "max_dbz": 54,
+  "Jesús María": {
+   "km": 18.1,
+   "max_dbz": 56,
    "tope_km": 6.4,
-   "cuenca_de": "Rio San Marcos Sierra",
-   "nivel": "intensa"
-  },
-  "Cruz de Caña": {
-   "km": 25.4,
-   "max_dbz": 64,
-   "tope_km": 12.3,
-   "cuenca_de": "Río San Guillermo",
+   "cuenca_de": "Jesus Maria",
    "nivel": "muy intensa"
   },
-  "Capilla del Monte": {
-   "km": 5.9,
-   "max_dbz": 54,
+  "La Paz": {
+   "km": 11.2,
+   "max_dbz": 56,
    "tope_km": 6.4,
-   "cuenca_de": "Río Calabalumba",
-   "nivel": "intensa"
-  },
-  "Bañado de Soto": {
-   "km": 55.8,
-   "max_dbz": 64,
-   "tope_km": 12.3,
-   "cuenca_de": "San Guillermo De Soto",
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
   "Las Cañadas": {
-   "km": 4.8,
-   "max_dbz": 58,
-   "tope_km": 7.0,
+   "km": 2.9,
+   "max_dbz": 61,
+   "tope_km": 8.8,
    "nivel": "muy intensa"
   },
-  "Cañada de Salas": {
-   "km": 4.8,
-   "max_dbz": 65,
-   "tope_km": 11.7,
+  "Cañada Martel": {
+   "km": 2.6,
+   "max_dbz": 56,
+   "tope_km": 6.4,
    "nivel": "muy intensa"
-  },
-  "El Rincon": {
-   "km": 5.0,
-   "max_dbz": 54,
-   "tope_km": 6.4,
-   "nivel": "intensa"
-  },
-  "Los Cocos": {
-   "km": 4.1,
-   "max_dbz": 54,
-   "tope_km": 6.4,
-   "nivel": "intensa"
   }
  },
- "minutos": 14
+ "minutos": 12
 }
