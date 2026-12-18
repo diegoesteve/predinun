@@ -1,76 +1,111 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 12:00",
+ "consultado": "2026-12-18 12:16",
  "radar": "RMA1",
- "observacion": "2026-12-18 11:33",
+ "observacion": "2026-12-18 12:00",
  "nucleos": [
   {
-   "lat": -30.1622,
-   "lon": -63.9983,
+   "lat": -31.089,
+   "lon": -64.6868,
+   "dbz": 52,
+   "max_dbz": 61,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.9261,
+   "lon": -64.1166,
    "dbz": 51,
-   "max_dbz": 57,
+   "max_dbz": 62,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -31.1613,
+   "lon": -65.343,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -30.1348,
+   "lon": -63.7939,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.1071,
+   "lon": -63.8477,
+   "dbz": 49,
+   "max_dbz": 49,
    "tope_km": 7.6
   },
   {
-   "lat": -30.9985,
-   "lon": -64.3856,
-   "dbz": 51,
-   "max_dbz": 62,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.1884,
-   "lon": -64.988,
+   "lat": -30.2443,
+   "lon": -65.0526,
    "dbz": 49,
-   "max_dbz": 60,
-   "tope_km": 13.5
+   "max_dbz": 53,
+   "tope_km": 8.2
   },
   {
-   "lat": -31.396,
-   "lon": -64.8697,
+   "lat": -31.3329,
+   "lon": -65.2139,
    "dbz": 48,
-   "max_dbz": 50,
+   "max_dbz": 51,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -30.9804,
+   "lon": -64.1812,
+   "dbz": 48,
+   "max_dbz": 49,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -29.9611,
-   "lon": -63.7186,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 7.6
+   "lat": -31.1433,
+   "lon": -64.7513,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Granja": {
-   "km": 9.5,
-   "max_dbz": 62,
-   "tope_km": 10.6,
-   "cuenca_de": "Río La Granja",
-   "nivel": "muy intensa"
-  },
   "San Carlos Minas": {
-   "km": 9.3,
-   "max_dbz": 60,
-   "tope_km": 13.5,
-   "cuenca_de": "Arroyo Los Barreales",
+   "km": 18.2,
+   "max_dbz": 51,
+   "tope_km": 10.0,
+   "cuenca_de": "Jaime",
+   "nivel": "intensa"
+  },
+  "La Playa": {
+   "km": 17.1,
+   "max_dbz": 59,
+   "tope_km": 11.1,
+   "cuenca_de": "Rio Guasapampa",
    "nivel": "muy intensa"
   },
-  "Los Molles": {
-   "km": 16.3,
-   "max_dbz": 62,
-   "tope_km": 10.6,
-   "cuenca_de": "Río La Granja",
+  "Characato": {
+   "km": 2.1,
+   "max_dbz": 47,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Characato",
+   "nivel": "intensa"
+  },
+  "Guasapampa": {
+   "km": 6.7,
+   "max_dbz": 59,
+   "tope_km": 11.1,
+   "cuenca_de": "Río Guasapampa",
    "nivel": "muy intensa"
   },
-  "Colonia Caroya": {
-   "km": 27.3,
+  "Sinsacate": {
+   "km": 3.9,
    "max_dbz": 62,
-   "tope_km": 10.6,
-   "cuenca_de": "Río Carnero",
+   "tope_km": 9.4,
    "nivel": "muy intensa"
   }
  },
- "minutos": 28
+ "minutos": 15
 }
