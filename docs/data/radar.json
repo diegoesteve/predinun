@@ -1,62 +1,41 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 04:30",
+ "consultado": "2026-12-18 04:45",
  "radar": "RMA1",
- "observacion": "2026-12-18 04:16",
+ "observacion": "2026-12-18 04:25",
  "nucleos": [
   {
-   "lat": -31.666,
-   "lon": -64.8051,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -30.7629,
-   "lon": -65.0956,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -31.657,
-   "lon": -64.4931,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.63,
-   "lon": -64.6007,
-   "dbz": 48,
-   "max_dbz": 51,
+   "lat": -31.675,
+   "lon": -64.7191,
+   "dbz": 49,
+   "max_dbz": 52,
    "tope_km": 5.3,
    "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.675,
+   "lon": -64.4286,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -30.7538,
+   "lon": -65.0095,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
   "Alta Gracia": {
-   "km": 8.3,
-   "max_dbz": 56,
-   "tope_km": 7.0,
+   "km": 1.9,
+   "max_dbz": 52,
+   "tope_km": 6.4,
    "cuenca_de": "Arroyo Alta Gracia (Chicamtoltina)",
-   "nivel": "muy intensa"
-  },
-  "Bañado de Soto": {
-   "km": 4.4,
-   "max_dbz": 53,
-   "tope_km": 7.6,
    "nivel": "intensa"
-  },
-  "Pozo del Tala": {
-   "km": 1.6,
-   "max_dbz": 56,
-   "tope_km": 7.0,
-   "cuenca_de": "Arroyo Los Paredones",
-   "nivel": "muy intensa"
   }
  },
- "minutos": 15
+ "minutos": 20
 }
