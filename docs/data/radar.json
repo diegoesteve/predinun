@@ -1,52 +1,73 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 07:15",
+ "consultado": "2026-12-18 07:31",
  "radar": "RMA1",
- "observacion": "2026-12-18 07:00",
+ "observacion": "2026-12-18 07:18",
  "nucleos": [
   {
-   "lat": -31.5041,
-   "lon": -64.7836,
-   "dbz": 50,
-   "max_dbz": 61,
+   "lat": -31.45,
+   "lon": -64.6545,
+   "dbz": 52,
+   "max_dbz": 66,
    "tope_km": 8.2
+  },
+  {
+   "lat": -31.45,
+   "lon": -65.4614,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.9533,
+   "lon": -65.0741,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 7.6
   }
  ],
  "cuencas": {
   "SanAntonio_CPaz": {
    "nucleos": 1,
-   "max_dbz": 61
+   "max_dbz": 66
   }
  },
  "localidades": {
   "Villa Carlos Paz": {
-   "km": 29.4,
-   "max_dbz": 61,
+   "km": 15.8,
+   "max_dbz": 66,
    "tope_km": 8.2,
    "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
   "Cuesta Blanca": {
-   "km": 18.7,
-   "max_dbz": 61,
+   "km": 7.0,
+   "max_dbz": 66,
    "tope_km": 8.2,
    "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
   "Mayu Sumaj": {
-   "km": 22.9,
-   "max_dbz": 61,
+   "km": 10.2,
+   "max_dbz": 66,
    "tope_km": 8.2,
    "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
   "Tala Huasi": {
-   "km": 20.5,
-   "max_dbz": 61,
+   "km": 8.4,
+   "max_dbz": 66,
    "tope_km": 8.2,
    "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
+  },
+  "Tres Árboles": {
+   "km": 4.1,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "cuenca_de": "Arroyo Orcoyana",
+   "nivel": "muy intensa"
   }
  },
- "minutos": 15
+ "minutos": 12
 }
