@@ -1,120 +1,144 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 09:16",
+ "consultado": "2026-12-18 09:28",
  "radar": "RMA1",
- "observacion": "2026-12-18 08:58",
+ "observacion": "2026-12-18 09:17",
  "nucleos": [
   {
-   "lat": -31.387,
-   "lon": -65.4614,
-   "dbz": 53,
-   "max_dbz": 58,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -31.1613,
-   "lon": -64.8482,
-   "dbz": 52,
-   "max_dbz": 64,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -30.8445,
-   "lon": -64.6868,
-   "dbz": 52,
-   "max_dbz": 60,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.9261,
-   "lon": -65.0956,
+   "lat": -31.414,
+   "lon": -65.3215,
    "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -31.2787,
-   "lon": -64.7083,
-   "dbz": 51,
-   "max_dbz": 51,
+   "max_dbz": 59,
    "tope_km": 8.8
   },
   {
-   "lat": -31.0076,
-   "lon": -64.7083,
+   "lat": -30.7266,
+   "lon": -64.4824,
    "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.0076,
-   "lon": -65.0203,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -30.8989,
-   "lon": -64.7298,
-   "dbz": 50,
-   "max_dbz": 55,
+   "max_dbz": 51,
    "tope_km": 6.4
   },
   {
-   "lat": -30.908,
-   "lon": -64.2242,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 4.7,
-   "descartado": "tope bajo (4.7 km)"
+   "lat": -31.1433,
+   "lon": -64.6976,
+   "dbz": 51,
+   "max_dbz": 62,
+   "tope_km": 7.6
   },
   {
-   "lat": -31.414,
-   "lon": -65.3861,
-   "dbz": 47,
-   "max_dbz": 49,
-   "tope_km": 7.6
+   "lat": -31.0076,
+   "lon": -64.5147,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.1342,
+   "lon": -64.5147,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -30.8355,
+   "lon": -64.5147,
+   "dbz": 50,
+   "max_dbz": 61,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.9442,
+   "lon": -64.988,
+   "dbz": 50,
+   "max_dbz": 59,
+   "tope_km": null
   }
  ],
  "cuencas": {
   "Cosquin": {
    "nucleos": 1,
-   "max_dbz": 51
+   "max_dbz": 56
   }
  },
  "localidades": {
+  "San Marcos Sierras": {
+   "km": 12.8,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "cuenca_de": "Rio San Marcos Sierra",
+   "nivel": "muy intensa"
+  },
+  "La Falda": {
+   "km": 4.9,
+   "max_dbz": 56,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
   "Santa María de Punilla": {
-   "km": 24.0,
-   "max_dbz": 51,
-   "tope_km": 8.8,
+   "km": 15.3,
+   "max_dbz": 56,
+   "tope_km": 10.0,
    "cuenca_de": "Río Cosquín",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
+  },
+  "Valle Hermoso": {
+   "km": 3.2,
+   "max_dbz": 56,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "Capilla del Monte": {
+   "km": 3.0,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "nivel": "muy intensa"
+  },
+  "Casa Grande": {
+   "km": 4.6,
+   "max_dbz": 56,
+   "tope_km": 10.0,
+   "nivel": "muy intensa"
+  },
+  "Santa Isabel": {
+   "km": 4.2,
+   "max_dbz": 61,
+   "tope_km": 9.4,
+   "nivel": "muy intensa"
   },
   "San Roque": {
-   "km": 24.0,
-   "max_dbz": 51,
-   "tope_km": 8.8,
+   "km": 22.9,
+   "max_dbz": 56,
+   "tope_km": 10.0,
    "cuenca_de": "Lago San Roque",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Chancaní": {
-   "km": 2.3,
-   "max_dbz": 58,
+   "km": 11.6,
+   "max_dbz": 59,
+   "tope_km": 8.8,
+   "cuenca_de": "Río del Norte (Chancani)",
+   "nivel": "muy intensa"
+  },
+  "Quebrada de Luna": {
+   "km": 4.6,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  },
+  "Characato": {
+   "km": 4.2,
+   "max_dbz": 62,
    "tope_km": 7.6,
    "nivel": "muy intensa"
   },
-  "Tres Árboles": {
-   "km": 1.8,
-   "max_dbz": 56,
+  "Copacabana": {
+   "km": 9.5,
+   "max_dbz": 51,
    "tope_km": 6.4,
-   "nivel": "muy intensa"
-  },
-  "Canteras Quilpo": {
-   "km": 3.3,
-   "max_dbz": 60,
-   "tope_km": 8.2,
-   "nivel": "muy intensa"
+   "cuenca_de": "Rio Copacabana",
+   "nivel": "intensa"
   }
  },
- "minutos": 17
+ "minutos": 11
 }

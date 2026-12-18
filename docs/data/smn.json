@@ -1,55 +1,7 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-18 09:16",
+ "consultado": "2026-12-18 09:28",
  "alertas": [
-  {
-   "id": "2026_12_18_1014_cap_es",
-   "tipo": "aviso a corto plazo",
-   "evento": "Tormentas fuertes",
-   "nivel": "naranja",
-   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "desde": "2026-12-18T10:14:00-03:00",
-   "hasta": "2026-12-18T12:14:00-03:00",
-   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
-   "zona": "SANTA FE: CASTELLANOS - GARAY - LA CAPITAL - LAS COLONIAS - SAN CRISTOBAL - SAN JAVIER - SAN JUSTO - VERA. ENTRE RIOS: LA PAZ - PARANA.",
-   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1014_cap_es.xml",
-   "desde_local": "18/12 10:14",
-   "hasta_local": "18/12 12:14",
-   "localidades": 74,
-   "poligonos": [
-    [
-     [
-      -61.76,
-      -30.76
-     ],
-     [
-      -62.04,
-      -30.32
-     ],
-     [
-      -61.64,
-      -29.85
-     ],
-     [
-      -59.95,
-      -30.09
-     ],
-     [
-      -59.34,
-      -30.99
-     ],
-     [
-      -59.86,
-      -31.88
-     ],
-     [
-      -61.76,
-      -30.76
-     ]
-    ]
-   ]
-  },
   {
    "id": "2026_12_18_1129_cap_es",
    "tipo": "aviso a corto plazo",
@@ -141,6 +93,46 @@
      ],
      [
       -59.7,
+      -31.12
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "2026_12_18_1211_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-12-18T12:11:00-03:00",
+   "hasta": "2026-12-18T14:11:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "zona": "CORDOBA: COLON - CRUZ DEL EJE - ISCHILIN - PUNILLA - TOTORAL.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1211_cap_es.xml",
+   "desde_local": "18/12 12:11",
+   "hasta_local": "18/12 14:11",
+   "localidades": 38,
+   "poligonos": [
+    [
+     [
+      -64.07,
+      -31.12
+     ],
+     [
+      -65.02,
+      -31.24
+     ],
+     [
+      -64.81,
+      -30.73
+     ],
+     [
+      -63.91,
+      -30.62
+     ],
+     [
+      -64.07,
       -31.12
      ]
     ]
@@ -14432,6 +14424,7 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_61"
   ],
   "Las Cañadas": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_61",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_61"
   ],
@@ -14448,6 +14441,7 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_61"
   ],
   "Characato": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_61",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_61"
   ],
@@ -14582,10 +14576,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "La Falda": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "Villa Giardino": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
@@ -14599,18 +14595,22 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "Huerta Grande": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "Valle Hermoso": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "Capilla del Monte": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "Casa Grande": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
@@ -14623,10 +14623,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "San Esteban": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "Santa Isabel": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
@@ -14640,6 +14642,7 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "La Cumbre": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
@@ -14649,6 +14652,7 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "Quebrada de Luna": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
@@ -14666,10 +14670,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "San Vicente": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "Cañada Martel": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
@@ -14678,6 +14684,7 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "Charbonier": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
@@ -14691,10 +14698,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "El Rincon": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
   "Los Cocos": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_62",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_62"
   ],
@@ -14729,6 +14738,7 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_63"
   ],
   "Paraje San Pellegrino": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_63",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_63"
   ],
@@ -14769,6 +14779,7 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_63"
   ],
   "Las Manzanas": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_63",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_63"
   ],
@@ -14845,26 +14856,32 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "La Granja": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Salsipuedes": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Ascochinga": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Jesús María": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Villa Cerro Azul": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Agua de Oro": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
@@ -14873,10 +14890,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Colonia Caroya": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Villa del Totoral": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
@@ -14885,10 +14904,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Colonia Hogar": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "El Sauce": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
@@ -14897,14 +14918,17 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "La Pampa": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Canteras el Sauce": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "El Manzano": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
@@ -14917,10 +14941,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Sinsacate": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
   "Villa Gutierrez": [
+   "2026_12_18_1211_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_59",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_59"
   ],
@@ -15131,11 +15157,22 @@
   "El Gateado": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_58",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_58"
+  ],
+  "San Marcos Sierras": [
+   "2026_12_18_1211_cap_es"
+  ],
+  "Cruz del Eje": [
+   "2026_12_18_1211_cap_es"
+  ],
+  "Los Sauces": [
+   "2026_12_18_1211_cap_es"
+  ],
+  "Canteras Quilpo": [
+   "2026_12_18_1211_cap_es"
   ]
  },
  "localidades_santafe": {
   "Aguará Grande": [
-   "2026_12_18_1014_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "2026_12_18_1151_cap_es",
@@ -15143,527 +15180,30 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
   "Ambrosetti": [
-   "2026_12_18_1014_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
   "Angeloni": [
-   "2026_12_18_1014_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Arroyo Aguiar": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
   ],
   "Arrufo": [
-   "2026_12_18_1014_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
-  "Cabal": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
-  "Cacique Ariacaiquín": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_14",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_14",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_43",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_43"
-  ],
-  "Campo Andino": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
   "Capivara": [
-   "2026_12_18_1014_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
   "Cayastacito": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Cayastá": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
-  "Colonia Bossi": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Colonia Clara": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Colonia Dolores": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Colonia Mascías": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
-  "Colonia Maua": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Colonia Raquel": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Colonia Rosa": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Constanza": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Cululú": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Curupaity": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Elisa": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Emilia": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
-  "Esther": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Gobernador Crespo": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Helvecia": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
-  "Hipatía": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Humberto Primo": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Ituzaingó": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Jacinto L. Aráuz": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "La Brava": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_14",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_14",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_43",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_43"
-  ],
-  "La Cabral": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "La Camila": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "La Criolla": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "La Lucila": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "La Pelada": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "La Penca y Caraguatá": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "La Rubia": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Laguna Paiva": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
-  "Las Palmeras": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Llambí Campbell": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
-  "Marcelino Escalada": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "María Luisa": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Moisés Ville": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Monigotes": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Naré": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Nelson": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
-  "Palacios": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Portugalete": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Progreso": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Providencia": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Ramayón": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Saladero Mariano Cabal": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
-  "San Bernardo": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "San Cristóbal": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "San Guillermo": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "San Javier": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_14",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_14",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_43",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_43"
-  ],
-  "San Justo": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "San Martín Norte": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Santa Rosa de Calchines": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
-  ],
-  "Santo Domingo": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Santurce": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Sarmiento": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Silva": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Soledad": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Soutomayor": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Suardi": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Tacural": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Vera y Pintado": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "2026_12_18_1151_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Videla": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Villa Saralegui": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Villa Trinidad": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
-  ],
-  "Virginia": [
-   "2026_12_18_1014_cap_es",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
-   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
-   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
-  ],
-  "Ñanducita": [
-   "2026_12_18_1014_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
@@ -15681,6 +15221,43 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
+  "Colonia Bossi": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Colonia Clara": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Colonia Dolores": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "2026_12_18_1151_cap_es",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Colonia Rosa": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Constanza": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Curupaity": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
   "Dos Rosas y La Legua": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
@@ -15693,9 +15270,22 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
+  "Esther": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
   "Gato Colorado": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Gobernador Crespo": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "2026_12_18_1151_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
@@ -15723,13 +15313,76 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
+  "La Cabral": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "La Camila": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "2026_12_18_1151_cap_es",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "La Criolla": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "2026_12_18_1151_cap_es",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "La Lucila": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "La Penca y Caraguatá": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "2026_12_18_1151_cap_es",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "La Rubia": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
   "Las Avispas": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
+  "Las Palmeras": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
   "Logroño": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Marcelino Escalada": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Moisés Ville": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Monigotes": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
@@ -15747,10 +15400,28 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
+  "Naré": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Palacios": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
   "Pedro Gómez Cello": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "2026_12_18_1151_cap_es",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Portugalete": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
@@ -15760,7 +15431,73 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
+  "Ramayón": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "San Bernardo": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "San Cristóbal": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "San Guillermo": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "San Justo": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "San Martín Norte": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "2026_12_18_1151_cap_es",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
   "Santa Margarita": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Santurce": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Silva": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "2026_12_18_1151_cap_es",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Soledad": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Suardi": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
@@ -15772,13 +15509,50 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
+  "Vera y Pintado": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "2026_12_18_1151_cap_es",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Videla": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
   "Villa Minetti": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
   ],
+  "Villa Saralegui": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Villa Trinidad": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
+  "Ñanducita": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_13",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_13",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_42",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_42"
+  ],
   "Arocena": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
+  "Arroyo Aguiar": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
@@ -15802,6 +15576,18 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
   ],
+  "Cabal": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
+  "Campo Andino": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
   "Campo Piaggio": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
@@ -15820,9 +15606,22 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
   ],
+  "Cayastá": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
   "Centeno": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
+  "Colonia Mascías": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "2026_12_18_1151_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
   ],
@@ -15839,6 +15638,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
   ],
   "Díaz": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
+  "Emilia": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
@@ -15862,13 +15667,31 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
   ],
+  "Helvecia": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
   "Irigoyen": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
   ],
+  "Laguna Paiva": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
   "Larrechea": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
+  "Llambí Campbell": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
@@ -15904,7 +15727,19 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
   ],
+  "Nelson": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
   "Recreo": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
+  "Saladero Mariano Cabal": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
@@ -15935,6 +15770,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
   ],
   "Santa Fe": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_74"
+  ],
+  "Santa Rosa de Calchines": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_10",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_10",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_74",
@@ -16072,6 +15913,18 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
   ],
+  "Colonia Maua": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
+  "Colonia Raquel": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
   "Coronel Fraga": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
@@ -16084,6 +15937,12 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
   ],
+  "Cululú": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
   "Egusquiza": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
@@ -16091,6 +15950,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
   ],
   "El Trébol": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
+  "Elisa": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
@@ -16174,7 +16039,19 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
   ],
+  "Hipatía": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
   "Hugentobler": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
+  "Humberto Primo": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
@@ -16186,7 +16063,25 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
   ],
+  "Ituzaingó": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
+  "Jacinto L. Aráuz": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
   "Josefina": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
+  "La Pelada": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
@@ -16246,6 +16141,12 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
   ],
+  "María Luisa": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
   "María Susana": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
@@ -16289,6 +16190,18 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
   ],
   "Presidente Roca": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
+  "Progreso": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
+  "Providencia": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
@@ -16432,7 +16345,25 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
   ],
+  "Santo Domingo": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
+  "Sarmiento": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
   "Sastre y Ortiz": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
+  "Soutomayor": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
@@ -16445,6 +16376,12 @@
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
   ],
   "Susana": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
+  "Tacural": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
@@ -16480,6 +16417,12 @@
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
   ],
+  "Virginia": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_75",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_75"
+  ],
   "Zenón Pereyra": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_11",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_11",
@@ -16508,6 +16451,13 @@
   "Berna": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_14",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_14",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_43",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_43"
+  ],
+  "Cacique Ariacaiquín": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_14",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_14",
+   "2026_12_18_1151_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_43",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_43"
   ],
@@ -16588,6 +16538,13 @@
   "Intiyaco": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_14",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_14",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_43",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_43"
+  ],
+  "La Brava": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_14",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_14",
+   "2026_12_18_1151_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_43",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_43"
   ],
@@ -16673,6 +16630,13 @@
   "San Antonio de Obligado": [
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_14",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_14",
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_43",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_43"
+  ],
+  "San Javier": [
+   "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_14",
+   "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_14",
+   "2026_12_18_1151_cap_es",
    "CAP_20261218084532_Tormenta_Patagonia_alertas_alertas_43",
    "CAP_20261218084531_Tormenta_Llanura_alertas_alertas_43"
   ],
