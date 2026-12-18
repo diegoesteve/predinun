@@ -1,116 +1,129 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 12:45",
+ "consultado": "2026-12-18 13:01",
  "radar": "RMA1",
- "observacion": "2026-12-18 12:27",
+ "observacion": "2026-12-18 12:46",
  "nucleos": [
   {
-   "lat": -30.8717,
-   "lon": -63.7831,
-   "dbz": 52,
-   "max_dbz": 62,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.08,
-   "lon": -65.0741,
-   "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": 13.5
+   "lat": -30.1804,
+   "lon": -64.6653,
+   "dbz": 54,
+   "max_dbz": 67,
+   "tope_km": 17.0
   },
   {
    "lat": -31.0076,
-   "lon": -64.3748,
+   "lon": -64.8697,
    "dbz": 50,
-   "max_dbz": 62,
-   "tope_km": 12.9
+   "max_dbz": 57,
+   "tope_km": 11.7
   },
   {
-   "lat": -30.2078,
-   "lon": -64.8159,
-   "dbz": 50,
-   "max_dbz": 52,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -30.9352,
-   "lon": -63.8799,
+   "lat": -30.9533,
+   "lon": -64.1704,
    "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 8.2
+   "max_dbz": 55,
+   "tope_km": 8.8
   },
   {
-   "lat": -31.089,
-   "lon": -63.7939,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
+   "lat": -30.8083,
+   "lon": -64.2887,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 7.0
   },
   {
-   "lat": -31.1433,
-   "lon": -64.9127,
+   "lat": -31.0438,
+   "lon": -64.1919,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -30.8627,
+   "lon": -64.5685,
    "dbz": 48,
-   "max_dbz": 49,
-   "tope_km": 12.3
+   "max_dbz": 50,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -30.8717,
+   "lon": -64.2027,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -30.463,
+   "lon": -63.8477,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -30.6903,
+   "lon": -64.5577,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Granja": {
-   "km": 8.3,
-   "max_dbz": 62,
-   "tope_km": 12.9,
-   "cuenca_de": "Río La Granja",
+  "Villa de Soto": {
+   "km": 19.8,
+   "max_dbz": 57,
+   "tope_km": 11.7,
+   "cuenca_de": "Río Soto",
    "nivel": "muy intensa"
   },
-  "Villa de Soto": {
-   "km": 32.7,
-   "max_dbz": 49,
-   "tope_km": 12.3,
-   "cuenca_de": "Río Soto",
+  "San Marcos Sierras": {
+   "km": 11.0,
+   "max_dbz": 50,
+   "tope_km": 7.0,
+   "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "intensa"
   },
-  "Cruz de Caña": {
-   "km": 7.2,
-   "max_dbz": 49,
-   "tope_km": 12.3,
-   "cuenca_de": "Río San Guillermo",
+  "Jesús María": {
+   "km": 3.9,
+   "max_dbz": 55,
+   "tope_km": 8.8,
+   "cuenca_de": "Jesus Maria",
+   "nivel": "muy intensa"
+  },
+  "Capilla del Monte": {
+   "km": 4.0,
+   "max_dbz": 50,
+   "tope_km": 7.0,
    "nivel": "intensa"
   },
   "Bañado de Soto": {
-   "km": 37.8,
-   "max_dbz": 49,
-   "tope_km": 12.3,
+   "km": 25.9,
+   "max_dbz": 57,
+   "tope_km": 11.7,
    "cuenca_de": "San Guillermo De Soto",
-   "nivel": "intensa"
-  },
-  "Los Molles": {
-   "km": 15.2,
-   "max_dbz": 62,
-   "tope_km": 12.9,
-   "cuenca_de": "Río La Granja",
    "nivel": "muy intensa"
   },
   "Colonia Caroya": {
-   "km": 26.1,
-   "max_dbz": 62,
-   "tope_km": 12.9,
+   "km": 8.3,
+   "max_dbz": 53,
+   "tope_km": 6.4,
    "cuenca_de": "Río Carnero",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
-  "Agua de Crespin": {
-   "km": 2.7,
-   "max_dbz": 60,
-   "tope_km": 13.5,
-   "nivel": "muy intensa"
+  "Colonia Hogar": {
+   "km": 4.7,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "nivel": "intensa"
   },
-  "San Vicente": {
-   "km": 4.1,
-   "max_dbz": 62,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
+  "Paraje San Pellegrino": {
+   "km": 0.4,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "nivel": "intensa"
   }
  },
- "minutos": 18
+ "minutos": 15
 }
