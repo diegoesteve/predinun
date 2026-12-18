@@ -1,130 +1,81 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 02:30",
+ "consultado": "2026-12-18 02:46",
  "radar": "RMA1",
- "observacion": "2026-12-18 02:09",
+ "observacion": "2026-12-18 02:27",
  "nucleos": [
   {
-   "lat": -31.7558,
-   "lon": -64.8804,
+   "lat": -31.675,
+   "lon": -64.8159,
    "dbz": 51,
-   "max_dbz": 61,
-   "tope_km": 14.1
+   "max_dbz": 59,
+   "tope_km": null
   },
   {
-   "lat": -31.8366,
-   "lon": -64.6222,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -32.1858,
-   "lon": -64.1919,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -30.8717,
-   "lon": -64.4394,
+   "lat": -31.8187,
+   "lon": -65.2677,
    "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 11.1
+   "max_dbz": 56,
+   "tope_km": 14.7
   },
   {
    "lat": -32.1232,
-   "lon": -64.4394,
+   "lon": -64.0951,
    "dbz": 50,
    "max_dbz": 55,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.8994,
-   "lon": -64.8804,
-   "dbz": 50,
-   "max_dbz": 61,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -32.2573,
-   "lon": -64.0736,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -31.675,
-   "lon": -64.9235,
-   "dbz": 49,
-   "max_dbz": 53,
    "tope_km": 14.1
   },
   {
-   "lat": -32.3287,
-   "lon": -63.8046,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 8.8
+   "lat": -32.0606,
+   "lon": -64.3103,
+   "dbz": 49,
+   "max_dbz": 55,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -32.2305,
+   "lon": -63.9552,
+   "dbz": 47,
+   "max_dbz": 50,
+   "tope_km": 11.7
   }
  ],
  "cuencas": {},
  "localidades": {
-  "San Marcos Sierras": {
-   "km": 21.0,
+  "Anisacate": {
+   "km": 38.0,
+   "max_dbz": 59,
+   "tope_km": null,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
+  },
+  "La Serranita": {
+   "km": 34.5,
+   "max_dbz": 59,
+   "tope_km": null,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
+  },
+  "La Cortadera": {
+   "km": 16.7,
+   "max_dbz": 56,
+   "tope_km": 14.7,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Las Bajadas": {
+   "km": 5.0,
    "max_dbz": 55,
-   "tope_km": 11.1,
-   "cuenca_de": "Rio San Marcos Sierra",
+   "tope_km": 9.4,
    "nivel": "muy intensa"
   },
-  "Villa Dolores": {
-   "km": 30.8,
-   "max_dbz": 61,
-   "tope_km": 14.1,
-   "cuenca_de": "Arroyo De Las Tapias",
-   "nivel": "muy intensa"
-  },
-  "Capilla del Monte": {
-   "km": 5.9,
-   "max_dbz": 55,
-   "tope_km": 11.1,
-   "cuenca_de": "Río Calabalumba",
-   "nivel": "muy intensa"
-  },
-  "Potrero de Garay": {
-   "km": 30.3,
-   "max_dbz": 61,
-   "tope_km": 13.5,
-   "cuenca_de": "Rio San Pedro",
-   "nivel": "muy intensa"
-  },
-  "Mina Clavero": {
-   "km": 9.5,
-   "max_dbz": 61,
-   "tope_km": 14.1,
-   "cuenca_de": "Mina Clavero",
-   "nivel": "muy intensa"
-  },
-  "La Boca del Río": {
-   "km": 44.5,
-   "max_dbz": 61,
-   "tope_km": 13.5,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "muy intensa"
-  },
-  "Villa la Merced": {
-   "km": 36.8,
-   "max_dbz": 61,
-   "tope_km": 13.5,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "muy intensa"
-  },
-  "El Rincon": {
-   "km": 2.5,
-   "max_dbz": 55,
-   "tope_km": 11.1,
+  "La Paisanita": {
+   "km": 31.9,
+   "max_dbz": 59,
+   "tope_km": null,
+   "cuenca_de": "Río Anizacate",
    "nivel": "muy intensa"
   }
  },
- "minutos": 22
+ "minutos": 19
 }
