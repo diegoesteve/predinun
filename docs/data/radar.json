@@ -1,107 +1,109 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 10:16",
+ "consultado": "2026-12-18 10:30",
  "radar": "RMA1",
- "observacion": "2026-12-18 10:02",
+ "observacion": "2026-12-18 10:20",
  "nucleos": [
   {
-   "lat": -30.7811,
-   "lon": -64.1704,
-   "dbz": 49,
+   "lat": -31.2065,
+   "lon": -64.6545,
+   "dbz": 52,
+   "max_dbz": 63,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -31.4591,
+   "lon": -65.1709,
+   "dbz": 52,
    "max_dbz": 55,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -30.7085,
+   "lon": -63.9445,
+   "dbz": 50,
+   "max_dbz": 58,
    "tope_km": 10.0
   },
   {
-   "lat": -30.5904,
-   "lon": -64.2887,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 4.7,
-   "descartado": "tope bajo (4.7 km)"
-  },
-  {
-   "lat": -31.2336,
-   "lon": -64.8589,
+   "lat": -31.432,
+   "lon": -65.2677,
    "dbz": 49,
    "max_dbz": 49,
-   "tope_km": 10.0
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -30.6812,
-   "lon": -64.5254,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -30.8355,
-   "lon": -64.4716,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -30.8899,
-   "lon": -64.5147,
+   "lat": -30.6449,
+   "lon": -64.3425,
    "dbz": 48,
    "max_dbz": 51,
-   "tope_km": 8.2
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.7085,
+   "lon": -64.321,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.2426,
+   "lon": -65.0418,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 10.6
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "Cosquin": {
+   "nucleos": 1,
+   "max_dbz": 63
+  }
+ },
  "localidades": {
-  "San Marcos Sierras": {
-   "km": 16.5,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "cuenca_de": "Rio San Marcos Sierra",
+  "San Carlos Minas": {
+   "km": 8.5,
+   "max_dbz": 48,
+   "tope_km": 10.6,
+   "cuenca_de": "Noguinet",
    "nivel": "intensa"
   },
-  "Capilla del Monte": {
-   "km": 4.0,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "cuenca_de": "Río Calabalumba",
-   "nivel": "intensa"
-  },
-  "San Esteban": {
-   "km": 4.7,
+  "Cañada de Rio Pinto": {
+   "km": 22.9,
    "max_dbz": 51,
-   "tope_km": 8.2,
+   "tope_km": 9.4,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "Los Sauces": {
-   "km": 16.3,
-   "max_dbz": 52,
-   "tope_km": 7.6,
-   "cuenca_de": "Arroyo Los Sauces",
+  "Santa María de Punilla": {
+   "km": 19.8,
+   "max_dbz": 63,
+   "tope_km": 10.6,
+   "cuenca_de": "Río Cosquín",
+   "nivel": "muy intensa"
+  },
+  "San Roque": {
+   "km": 23.1,
+   "max_dbz": 63,
+   "tope_km": 10.6,
+   "cuenca_de": "Lago San Roque",
+   "nivel": "muy intensa"
+  },
+  "Sauce de los Quevedos": {
+   "km": 2.3,
+   "max_dbz": 48,
+   "tope_km": 10.6,
    "nivel": "intensa"
   },
-  "Copacabana": {
-   "km": 4.3,
-   "max_dbz": 52,
-   "tope_km": 7.6,
-   "nivel": "intensa"
-  },
-  "El Carrizal": {
-   "km": 10.8,
-   "max_dbz": 52,
-   "tope_km": 7.6,
-   "cuenca_de": "Arroyo del Carrizal",
-   "nivel": "intensa"
-  },
-  "El Rincon": {
-   "km": 3.2,
-   "max_dbz": 54,
-   "tope_km": 8.2,
-   "nivel": "intensa"
-  },
-  "Los Cocos": {
-   "km": 4.7,
-   "max_dbz": 51,
-   "tope_km": 8.2,
+  "Villa Albertina": {
+   "km": 6.4,
+   "max_dbz": 50,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Grande",
    "nivel": "intensa"
   }
  },
- "minutos": 14
+ "minutos": 10
 }
