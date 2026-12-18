@@ -1,97 +1,93 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 11:30",
+ "consultado": "2026-12-18 11:45",
  "radar": "RMA1",
- "observacion": "2026-12-18 11:15",
+ "observacion": "2026-12-18 11:24",
  "nucleos": [
   {
-   "lat": -30.4721,
-   "lon": -63.8046,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 15.2
-  },
-  {
-   "lat": -31.089,
-   "lon": -64.4501,
-   "dbz": 50,
-   "max_dbz": 60,
-   "tope_km": 8.8
-  },
-  {
    "lat": -30.1531,
-   "lon": -64.1704,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 10.0
+   "lon": -64.0951,
+   "dbz": 52,
+   "max_dbz": 60,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -31.0981,
+   "lon": -64.4286,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 11.1
   },
   {
    "lat": -31.2607,
-   "lon": -65.1386,
+   "lon": -65.0203,
    "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 11.1
+   "max_dbz": 53,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -31.387,
+   "lon": -64.9665,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 7.6
   }
  ],
- "cuencas": {
-  "Cosquin": {
-   "nucleos": 1,
-   "max_dbz": 60
-  }
- },
+ "cuencas": {},
  "localidades": {
   "San Carlos Minas": {
-   "km": 7.8,
-   "max_dbz": 52,
-   "tope_km": 11.1,
-   "cuenca_de": "Jaime",
+   "km": 11.3,
+   "max_dbz": 53,
+   "tope_km": 12.3,
+   "cuenca_de": "Noguinet",
    "nivel": "intensa"
   },
-  "La Falda": {
-   "km": 4.2,
-   "max_dbz": 60,
-   "tope_km": 8.8,
-   "nivel": "muy intensa"
-  },
   "Santa María de Punilla": {
-   "km": 19.3,
-   "max_dbz": 60,
-   "tope_km": 8.8,
+   "km": 18.5,
+   "max_dbz": 59,
+   "tope_km": 11.1,
    "cuenca_de": "Río Cosquín",
    "nivel": "muy intensa"
   },
-  "Huerta Grande": {
-   "km": 4.5,
-   "max_dbz": 60,
-   "tope_km": 8.8,
-   "nivel": "muy intensa"
-  },
   "Valle Hermoso": {
-   "km": 4.9,
-   "max_dbz": 60,
-   "tope_km": 8.8,
+   "km": 3.6,
+   "max_dbz": 59,
+   "tope_km": 11.1,
+   "cuenca_de": "Arroyo Vaquerias",
    "nivel": "muy intensa"
   },
   "Casa Grande": {
    "km": 9.6,
-   "max_dbz": 60,
-   "tope_km": 8.8,
+   "max_dbz": 59,
+   "tope_km": 11.1,
    "cuenca_de": "Rio Grande De Punilla",
    "nivel": "muy intensa"
   },
+  "Tala Cañada": {
+   "km": 3.1,
+   "max_dbz": 50,
+   "tope_km": 7.6,
+   "nivel": "intensa"
+  },
   "San Roque": {
-   "km": 27.5,
-   "max_dbz": 60,
-   "tope_km": 8.8,
+   "km": 26.6,
+   "max_dbz": 59,
+   "tope_km": 11.1,
    "cuenca_de": "Lago San Roque",
    "nivel": "muy intensa"
   },
-  "Talaini": {
-   "km": 3.4,
-   "max_dbz": 52,
-   "tope_km": 11.1,
+  "Sauce de los Quevedos": {
+   "km": 1.2,
+   "max_dbz": 53,
+   "tope_km": 12.3,
+   "nivel": "intensa"
+  },
+  "San Geronimo": {
+   "km": 5.0,
+   "max_dbz": 50,
+   "tope_km": 7.6,
    "nivel": "intensa"
   }
  },
- "minutos": 16
+ "minutos": 22
 }
