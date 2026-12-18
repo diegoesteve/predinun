@@ -1,144 +1,122 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 09:30",
+ "consultado": "2026-12-18 09:46",
  "radar": "RMA1",
- "observacion": "2026-12-18 09:17",
+ "observacion": "2026-12-18 09:35",
  "nucleos": [
   {
-   "lat": -31.414,
-   "lon": -65.3215,
-   "dbz": 51,
-   "max_dbz": 59,
+   "lat": -31.3689,
+   "lon": -65.1494,
+   "dbz": 52,
+   "max_dbz": 60,
    "tope_km": 8.8
   },
   {
-   "lat": -30.7266,
-   "lon": -64.4824,
+   "lat": -30.9261,
+   "lon": -64.8159,
    "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 6.4
+   "max_dbz": 63,
+   "tope_km": 12.9
   },
   {
-   "lat": -31.1433,
-   "lon": -64.6976,
+   "lat": -30.8627,
+   "lon": -64.3856,
    "dbz": 51,
-   "max_dbz": 62,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -31.0076,
-   "lon": -64.5147,
-   "dbz": 50,
-   "max_dbz": 57,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -31.1342,
-   "lon": -64.5147,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -30.8355,
-   "lon": -64.5147,
-   "dbz": 50,
-   "max_dbz": 61,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -30.9442,
-   "lon": -64.988,
-   "dbz": 50,
    "max_dbz": 59,
    "tope_km": null
+  },
+  {
+   "lat": -30.9714,
+   "lon": -64.4824,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -30.7085,
+   "lon": -64.3856,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 8.2
   }
  ],
- "cuencas": {
-  "Cosquin": {
-   "nucleos": 1,
-   "max_dbz": 56
-  }
- },
+ "cuencas": {},
  "localidades": {
+  "San Carlos Minas": {
+   "km": 19.8,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "cuenca_de": "Jaime",
+   "nivel": "muy intensa"
+  },
   "San Marcos Sierras": {
-   "km": 12.8,
-   "max_dbz": 61,
-   "tope_km": 9.4,
+   "km": 25.7,
+   "max_dbz": 50,
+   "tope_km": 8.2,
    "cuenca_de": "Rio San Marcos Sierra",
+   "nivel": "intensa"
+  },
+  "Cañada de Rio Pinto": {
+   "km": 29.9,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Salsacate": {
+   "km": 7.6,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo Salsacate",
    "nivel": "muy intensa"
   },
-  "La Falda": {
-   "km": 4.9,
-   "max_dbz": 56,
-   "tope_km": 10.0,
-   "nivel": "muy intensa"
-  },
-  "Santa María de Punilla": {
-   "km": 15.3,
-   "max_dbz": 56,
-   "tope_km": 10.0,
-   "cuenca_de": "Río Cosquín",
-   "nivel": "muy intensa"
-  },
-  "Valle Hermoso": {
-   "km": 3.2,
-   "max_dbz": 56,
-   "tope_km": 10.0,
+  "Jesús María": {
+   "km": 26.8,
+   "max_dbz": 59,
+   "tope_km": null,
+   "cuenca_de": "Jesus Maria",
    "nivel": "muy intensa"
   },
   "Capilla del Monte": {
-   "km": 3.0,
-   "max_dbz": 61,
-   "tope_km": 9.4,
-   "nivel": "muy intensa"
-  },
-  "Casa Grande": {
-   "km": 4.6,
-   "max_dbz": 56,
-   "tope_km": 10.0,
-   "nivel": "muy intensa"
-  },
-  "Santa Isabel": {
-   "km": 4.2,
-   "max_dbz": 61,
-   "tope_km": 9.4,
-   "nivel": "muy intensa"
-  },
-  "San Roque": {
-   "km": 22.9,
-   "max_dbz": 56,
-   "tope_km": 10.0,
-   "cuenca_de": "Lago San Roque",
-   "nivel": "muy intensa"
-  },
-  "Chancaní": {
-   "km": 11.6,
-   "max_dbz": 59,
-   "tope_km": 8.8,
-   "cuenca_de": "Río del Norte (Chancani)",
-   "nivel": "muy intensa"
-  },
-  "Quebrada de Luna": {
-   "km": 4.6,
-   "max_dbz": 51,
-   "tope_km": 6.4,
+   "km": 13.0,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "cuenca_de": "Río Dolores",
    "nivel": "intensa"
   },
-  "Characato": {
-   "km": 4.2,
-   "max_dbz": 62,
-   "tope_km": 7.6,
+  "San Esteban": {
+   "km": 5.1,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "cuenca_de": "Dolores",
+   "nivel": "intensa"
+  },
+  "Colonia Hogar": {
+   "km": 10.6,
+   "max_dbz": 59,
+   "tope_km": null,
+   "cuenca_de": "Arroyo del Pozo",
    "nivel": "muy intensa"
   },
-  "Copacabana": {
-   "km": 9.5,
-   "max_dbz": 51,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio Copacabana",
+  "La Cumbre": {
+   "km": 0.9,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "nivel": "intensa"
+  },
+  "Ischilín Viejo": {
+   "km": 9.4,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "cuenca_de": "Arroyo Ojo de Agua",
+   "nivel": "intensa"
+  },
+  "Los Cocos": {
+   "km": 4.9,
+   "max_dbz": 50,
+   "tope_km": 8.2,
    "nivel": "intensa"
   }
  },
- "minutos": 14
+ "minutos": 11
 }

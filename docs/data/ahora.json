@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-18 09:30",
- "boletin_generado": "2026-12-18 03:00",
+ "actualizado": "2026-12-18 09:45",
+ "boletin_generado": "2026-12-18 09:00",
  "zonas": [
   {
    "zona": "Córdoba / La Calera",
@@ -8,7 +8,7 @@
   },
   {
    "zona": "Punilla norte",
-   "estado": "normal"
+   "estado": "rojo"
   },
   {
    "zona": "Punilla sur / San Antonio",
@@ -34,30 +34,30 @@
    "cuenca": "Cosquin",
    "nombre": "Cosquín",
    "zona_estaciones": "Punilla norte",
-   "nivel": "verde",
-   "estaciones": "verde",
+   "nivel": "rojo",
+   "estaciones": "rojo",
    "pronostico": "verde",
-   "motivo": "sin lluvias fuertes ni crecidas",
+   "motivo": "estaciones: rojo",
    "suelo": "normal"
   },
   {
    "cuenca": "SanAntonio_CPaz",
    "nombre": "San Antonio / Carlos Paz",
    "zona_estaciones": "Punilla sur / San Antonio",
-   "nivel": "amarillo",
+   "nivel": "naranja",
    "estaciones": "verde",
-   "pronostico": "amarillo",
-   "motivo": "pronóstico 48 h: amarillo",
-   "suelo": "normal"
+   "pronostico": "naranja",
+   "motivo": "pronóstico 48 h: naranja",
+   "suelo": "saturado"
   },
   {
    "cuenca": "Capital",
    "nombre": "Capital (experimental)",
    "zona_estaciones": "Córdoba / La Calera",
-   "nivel": "naranja",
+   "nivel": "amarillo",
    "estaciones": "verde",
-   "pronostico": "naranja",
-   "motivo": "pronóstico 48 h: naranja",
+   "pronostico": "amarillo",
+   "motivo": "pronóstico 48 h: amarillo",
    "suelo": "saturado"
   }
  ],
