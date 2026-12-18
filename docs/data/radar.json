@@ -1,39 +1,72 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 05:30",
+ "consultado": "2026-12-18 05:45",
  "radar": "RMA1",
- "observacion": "2026-12-18 05:20",
+ "observacion": "2026-12-18 05:29",
  "nucleos": [
   {
-   "lat": -30.7992,
-   "lon": -64.676,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 7.0
+   "lat": -31.7379,
+   "lon": -65.1924,
+   "dbz": 51,
+   "max_dbz": 57,
+   "tope_km": 8.2
   },
   {
-   "lat": -31.7648,
-   "lon": -65.2677,
+   "lat": -30.6903,
+   "lon": -64.6115,
    "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -30.7629,
+   "lon": -64.5039,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -30.7629,
+   "lon": -64.6007,
+   "dbz": 48,
    "max_dbz": 52,
-   "tope_km": 8.8
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
  "localidades": {
   "San Marcos Sierras": {
-   "km": 3.9,
+   "km": 3.5,
    "max_dbz": 52,
-   "tope_km": 7.0,
+   "tope_km": 6.4,
+   "cuenca_de": "Rio San Marcos Sierra",
    "nivel": "intensa"
   },
-  "La Cortadera": {
-   "km": 12.1,
-   "max_dbz": 52,
-   "tope_km": 8.8,
+  "Quebrada de Luna": {
+   "km": 1.9,
+   "max_dbz": 50,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  },
+  "Olivares de San Nicolás": {
+   "km": 25.3,
+   "max_dbz": 53,
+   "tope_km": 7.6,
    "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "El Carrizal": {
+   "km": 4.0,
+   "max_dbz": 53,
+   "tope_km": 7.6,
+   "nivel": "intensa"
+  },
+  "Charbonier": {
+   "km": 3.0,
+   "max_dbz": 52,
+   "tope_km": 6.4,
    "nivel": "intensa"
   }
  },
- "minutos": 11
+ "minutos": 17
 }
