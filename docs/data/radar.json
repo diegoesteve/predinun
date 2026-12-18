@@ -1,73 +1,88 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 07:31",
+ "consultado": "2026-12-18 07:45",
  "radar": "RMA1",
- "observacion": "2026-12-18 07:18",
+ "observacion": "2026-12-18 07:36",
  "nucleos": [
   {
-   "lat": -31.45,
-   "lon": -64.6545,
-   "dbz": 52,
-   "max_dbz": 66,
+   "lat": -31.414,
+   "lon": -65.3215,
+   "dbz": 54,
+   "max_dbz": 62,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -30.9442,
+   "lon": -64.9235,
+   "dbz": 53,
+   "max_dbz": 62,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -30.9714,
+   "lon": -64.2995,
+   "dbz": 50,
+   "max_dbz": 57,
    "tope_km": 8.2
   },
   {
    "lat": -31.45,
-   "lon": -65.4614,
+   "lon": -64.5039,
    "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -30.9533,
-   "lon": -65.0741,
-   "dbz": 50,
-   "max_dbz": 56,
-   "tope_km": 7.6
+   "max_dbz": 55,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
- "cuencas": {
-  "SanAntonio_CPaz": {
-   "nucleos": 1,
-   "max_dbz": 66
-  }
- },
+ "cuencas": {},
  "localidades": {
-  "Villa Carlos Paz": {
-   "km": 15.8,
-   "max_dbz": 66,
-   "tope_km": 8.2,
-   "cuenca_de": "Rio San Antonio",
+  "Villa de Soto": {
+   "km": 11.2,
+   "max_dbz": 62,
+   "tope_km": 8.8,
+   "cuenca_de": "Río Soto",
    "nivel": "muy intensa"
   },
-  "Cuesta Blanca": {
-   "km": 7.0,
-   "max_dbz": 66,
+  "Ascochinga": {
+   "km": 2.2,
+   "max_dbz": 57,
    "tope_km": 8.2,
-   "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
-  "Mayu Sumaj": {
-   "km": 10.2,
-   "max_dbz": 66,
+  "Jesús María": {
+   "km": 15.6,
+   "max_dbz": 57,
    "tope_km": 8.2,
-   "cuenca_de": "Rio San Antonio",
+   "cuenca_de": "Jesus Maria",
    "nivel": "muy intensa"
   },
-  "Tala Huasi": {
-   "km": 8.4,
-   "max_dbz": 66,
-   "tope_km": 8.2,
-   "cuenca_de": "Rio San Antonio",
+  "Bañado de Soto": {
+   "km": 17.2,
+   "max_dbz": 62,
+   "tope_km": 8.8,
+   "cuenca_de": "San Guillermo De Soto",
    "nivel": "muy intensa"
   },
-  "Tres Árboles": {
-   "km": 4.1,
-   "max_dbz": 56,
-   "tope_km": 7.6,
-   "cuenca_de": "Arroyo Orcoyana",
+  "La Paz": {
+   "km": 7.8,
+   "max_dbz": 57,
+   "tope_km": 8.2,
+   "cuenca_de": "Río Ascochinga",
+   "nivel": "muy intensa"
+  },
+  "Chancaní": {
+   "km": 11.6,
+   "max_dbz": 62,
+   "tope_km": 8.8,
+   "cuenca_de": "Río del Norte (Chancani)",
+   "nivel": "muy intensa"
+  },
+  "La Pampa": {
+   "km": 4.4,
+   "max_dbz": 57,
+   "tope_km": 8.2,
    "nivel": "muy intensa"
   }
  },
- "minutos": 12
+ "minutos": 9
 }
