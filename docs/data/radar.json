@@ -1,114 +1,80 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 03:30",
+ "consultado": "2026-12-18 03:48",
  "radar": "RMA1",
- "observacion": "2026-12-18 03:12",
+ "observacion": "2026-12-18 03:30",
  "nucleos": [
   {
-   "lat": -31.5671,
-   "lon": -64.5147,
+   "lat": -31.5311,
+   "lon": -64.3318,
    "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 11.7
+   "max_dbz": 59,
+   "tope_km": 9.4
   },
   {
-   "lat": -31.5851,
-   "lon": -64.1919,
+   "lat": -31.657,
+   "lon": -63.8907,
    "dbz": 50,
-   "max_dbz": 57,
+   "max_dbz": 59,
    "tope_km": 10.6
   },
   {
    "lat": -31.7379,
-   "lon": -64.7836,
+   "lon": -64.9773,
    "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 9.4
+   "max_dbz": 56,
+   "tope_km": 10.6
   },
   {
-   "lat": -31.648,
-   "lon": -64.3748,
+   "lat": -31.666,
+   "lon": -64.5685,
    "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -31.657,
-   "lon": -64.2995,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 10.0
-  },
-  {
-   "lat": -31.5761,
-   "lon": -64.3318,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -31.9352,
-   "lon": -63.9445,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "max_dbz": 55,
+   "tope_km": 10.6
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Potrero de Garay": {
-   "km": 22.4,
-   "max_dbz": 53,
+  "Cordoba": {
+   "km": 8.8,
+   "max_dbz": 59,
    "tope_km": 9.4,
-   "cuenca_de": "Rio San Pedro",
-   "nivel": "intensa"
-  },
-  "Dique Chico": {
-   "km": 26.2,
-   "max_dbz": 58,
-   "tope_km": 11.7,
-   "cuenca_de": "sin nombre",
+   "cuenca_de": "Arroyo La Cañada",
    "nivel": "muy intensa"
   },
-  "Falda del Carmen": {
-   "km": 3.6,
-   "max_dbz": 58,
-   "tope_km": 11.7,
+  "Villa Dolores": {
+   "km": 25.7,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Villa Parque Santa Ana": {
-   "km": 14.6,
-   "max_dbz": 58,
-   "tope_km": 11.7,
-   "cuenca_de": "sin nombre",
+  "Anisacate": {
+   "km": 15.5,
+   "max_dbz": 55,
+   "tope_km": 10.6,
+   "cuenca_de": "Río Anizacate",
    "nivel": "muy intensa"
   },
-  "La Boca del Río": {
-   "km": 36.9,
-   "max_dbz": 53,
-   "tope_km": 9.4,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
+  "Mina Clavero": {
+   "km": 2.8,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "nivel": "muy intensa"
   },
-  "Villa la Merced": {
-   "km": 27.8,
-   "max_dbz": 53,
-   "tope_km": 9.4,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "intensa"
+  "La Serranita": {
+   "km": 12.7,
+   "max_dbz": 55,
+   "tope_km": 10.6,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
   },
-  "Rafael Garcia": {
-   "km": 4.0,
-   "max_dbz": 52,
-   "tope_km": 10.0,
-   "nivel": "intensa"
-  },
-  "Villa del Prado": {
-   "km": 4.0,
-   "max_dbz": 51,
-   "tope_km": 7.0,
-   "nivel": "intensa"
+  "La Paisanita": {
+   "km": 10.2,
+   "max_dbz": 55,
+   "tope_km": 10.6,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "muy intensa"
   }
  },
  "minutos": 18
