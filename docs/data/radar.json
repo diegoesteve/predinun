@@ -1,88 +1,93 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 07:45",
+ "consultado": "2026-12-18 08:02",
  "radar": "RMA1",
- "observacion": "2026-12-18 07:36",
+ "observacion": "2026-12-18 07:45",
  "nucleos": [
   {
-   "lat": -31.414,
-   "lon": -65.3215,
+   "lat": -31.396,
+   "lon": -65.2677,
    "dbz": 54,
-   "max_dbz": 62,
-   "tope_km": 8.8
+   "max_dbz": 63,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -30.8627,
+   "lon": -65.0526,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 6.4
   },
   {
    "lat": -30.9442,
-   "lon": -64.9235,
-   "dbz": 53,
-   "max_dbz": 62,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -30.9714,
-   "lon": -64.2995,
-   "dbz": 50,
-   "max_dbz": 57,
+   "lon": -64.8267,
+   "dbz": 51,
+   "max_dbz": 58,
    "tope_km": 8.2
   },
   {
-   "lat": -31.45,
-   "lon": -64.5039,
+   "lat": -31.423,
+   "lon": -65.4829,
    "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "max_dbz": 54,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -30.9714,
+   "lon": -64.2565,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 6.4
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa de Soto": {
-   "km": 11.2,
-   "max_dbz": 62,
-   "tope_km": 8.8,
-   "cuenca_de": "Río Soto",
+  "Ascochinga": {
+   "km": 3.2,
+   "max_dbz": 53,
+   "tope_km": 6.4,
+   "nivel": "intensa"
+  },
+  "San Carlos Minas": {
+   "km": 26.9,
+   "max_dbz": 63,
+   "tope_km": 12.3,
+   "cuenca_de": "Jaime",
    "nivel": "muy intensa"
   },
-  "Ascochinga": {
-   "km": 2.2,
-   "max_dbz": 57,
-   "tope_km": 8.2,
+  "Salsacate": {
+   "km": 18.8,
+   "max_dbz": 63,
+   "tope_km": 12.3,
+   "cuenca_de": "Arroyo Salsacate",
    "nivel": "muy intensa"
   },
   "Jesús María": {
-   "km": 15.6,
-   "max_dbz": 57,
-   "tope_km": 8.2,
+   "km": 11.5,
+   "max_dbz": 53,
+   "tope_km": 6.4,
    "cuenca_de": "Jesus Maria",
-   "nivel": "muy intensa"
-  },
-  "Bañado de Soto": {
-   "km": 17.2,
-   "max_dbz": 62,
-   "tope_km": 8.8,
-   "cuenca_de": "San Guillermo De Soto",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
   "La Paz": {
-   "km": 7.8,
-   "max_dbz": 57,
-   "tope_km": 8.2,
+   "km": 3.8,
+   "max_dbz": 53,
+   "tope_km": 6.4,
    "cuenca_de": "Río Ascochinga",
-   "nivel": "muy intensa"
+   "nivel": "intensa"
   },
   "Chancaní": {
-   "km": 11.6,
-   "max_dbz": 62,
-   "tope_km": 8.8,
-   "cuenca_de": "Río del Norte (Chancani)",
-   "nivel": "muy intensa"
+   "km": 4.6,
+   "max_dbz": 54,
+   "tope_km": 11.1,
+   "nivel": "intensa"
   },
   "La Pampa": {
-   "km": 4.4,
-   "max_dbz": 57,
-   "tope_km": 8.2,
-   "nivel": "muy intensa"
+   "km": 4.9,
+   "max_dbz": 53,
+   "tope_km": 6.4,
+   "nivel": "intensa"
   }
  },
- "minutos": 9
+ "minutos": 17
 }
