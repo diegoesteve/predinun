@@ -1,122 +1,143 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 09:46",
+ "consultado": "2026-12-18 10:01",
  "radar": "RMA1",
- "observacion": "2026-12-18 09:35",
+ "observacion": "2026-12-18 09:44",
  "nucleos": [
   {
    "lat": -31.3689,
-   "lon": -65.1494,
-   "dbz": 52,
-   "max_dbz": 60,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -30.9261,
-   "lon": -64.8159,
+   "lon": -65.0526,
    "dbz": 51,
-   "max_dbz": 63,
-   "tope_km": 12.9
+   "max_dbz": 61,
+   "tope_km": 8.2
   },
   {
-   "lat": -30.8627,
-   "lon": -64.3856,
+   "lat": -30.8808,
+   "lon": -64.321,
    "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": null
+   "max_dbz": 57,
+   "tope_km": 7.6
   },
   {
-   "lat": -30.9714,
+   "lat": -30.7448,
+   "lon": -64.1919,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -30.9442,
+   "lon": -64.6115,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -30.908,
+   "lon": -64.7191,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.7629,
+   "lon": -64.278,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -30.9804,
+   "lon": -64.2242,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -30.7357,
    "lon": -64.4824,
-   "dbz": 50,
+   "dbz": 48,
    "max_dbz": 50,
-   "tope_km": 8.2
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -30.7085,
-   "lon": -64.3856,
-   "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 8.2
+   "lat": -30.9985,
+   "lon": -64.4071,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
+  },
+  {
+   "lat": -30.8355,
+   "lon": -64.2134,
+   "dbz": 47,
+   "max_dbz": 49,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
   "San Carlos Minas": {
-   "km": 19.8,
-   "max_dbz": 60,
-   "tope_km": 8.8,
+   "km": 20.3,
+   "max_dbz": 61,
+   "tope_km": 8.2,
    "cuenca_de": "Jaime",
    "nivel": "muy intensa"
   },
-  "San Marcos Sierras": {
-   "km": 25.7,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "cuenca_de": "Rio San Marcos Sierra",
-   "nivel": "intensa"
-  },
-  "Cañada de Rio Pinto": {
-   "km": 29.9,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
   "Salsacate": {
-   "km": 7.6,
-   "max_dbz": 60,
-   "tope_km": 8.8,
-   "cuenca_de": "Arroyo Salsacate",
+   "km": 6.4,
+   "max_dbz": 61,
+   "tope_km": 8.2,
+   "cuenca_de": "Rio Salsacate",
    "nivel": "muy intensa"
   },
   "Jesús María": {
-   "km": 26.8,
-   "max_dbz": 59,
-   "tope_km": null,
+   "km": 20.4,
+   "max_dbz": 57,
+   "tope_km": 7.6,
    "cuenca_de": "Jesus Maria",
    "nivel": "muy intensa"
   },
-  "Capilla del Monte": {
-   "km": 13.0,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "cuenca_de": "Río Dolores",
-   "nivel": "intensa"
-  },
-  "San Esteban": {
-   "km": 5.1,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "cuenca_de": "Dolores",
-   "nivel": "intensa"
-  },
-  "Colonia Hogar": {
-   "km": 10.6,
-   "max_dbz": 59,
-   "tope_km": null,
-   "cuenca_de": "Arroyo del Pozo",
+  "La Paz": {
+   "km": 13.5,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "La Cumbre": {
-   "km": 0.9,
-   "max_dbz": 50,
+  "Villa del Totoral": {
+   "km": 8.5,
+   "max_dbz": 56,
    "tope_km": 8.2,
-   "nivel": "intensa"
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
   },
-  "Ischilín Viejo": {
-   "km": 9.4,
-   "max_dbz": 50,
+  "Taninga": {
+   "km": 3.3,
+   "max_dbz": 61,
    "tope_km": 8.2,
-   "cuenca_de": "Arroyo Ojo de Agua",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
-  "Los Cocos": {
-   "km": 4.9,
-   "max_dbz": 50,
+  "Los Talares": {
+   "km": 1.3,
+   "max_dbz": 61,
    "tope_km": 8.2,
-   "nivel": "intensa"
+   "nivel": "muy intensa"
+  },
+  "Cañada Martel": {
+   "km": 3.4,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "nivel": "muy intensa"
+  },
+  "Las Manzanas": {
+   "km": 4.1,
+   "max_dbz": 56,
+   "tope_km": 8.2,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 11
+ "minutos": 17
 }
