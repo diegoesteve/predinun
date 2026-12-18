@@ -1,112 +1,116 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-18 12:31",
+ "consultado": "2026-12-18 12:45",
  "radar": "RMA1",
- "observacion": "2026-12-18 12:18",
+ "observacion": "2026-12-18 12:27",
  "nucleos": [
   {
-   "lat": -30.8899,
-   "lon": -63.9015,
+   "lat": -30.8717,
+   "lon": -63.7831,
    "dbz": 52,
-   "max_dbz": 61,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -31.1071,
-   "lon": -65.1494,
-   "dbz": 51,
-   "max_dbz": 61,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -31.1071,
-   "lon": -64.5254,
-   "dbz": 50,
-   "max_dbz": 58,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -30.2261,
-   "lon": -64.9342,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 8.2
+   "max_dbz": 62,
+   "tope_km": 10.6
   },
   {
    "lat": -31.08,
-   "lon": -63.8046,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 7.0
+   "lon": -65.0741,
+   "dbz": 51,
+   "max_dbz": 60,
+   "tope_km": 13.5
   },
   {
-   "lat": -31.2155,
-   "lon": -65.0418,
-   "dbz": 48,
-   "max_dbz": 50,
+   "lat": -31.0076,
+   "lon": -64.3748,
+   "dbz": 50,
+   "max_dbz": 62,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.2078,
+   "lon": -64.8159,
+   "dbz": 50,
+   "max_dbz": 52,
+   "tope_km": 12.9
+  },
+  {
+   "lat": -30.9352,
+   "lon": -63.8799,
+   "dbz": 49,
+   "max_dbz": 52,
    "tope_km": 8.2
   },
   {
-   "lat": -31.2968,
-   "lon": -64.9988,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 7.6
+   "lat": -31.089,
+   "lon": -63.7939,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -31.1433,
+   "lon": -64.9127,
+   "dbz": 48,
+   "max_dbz": 49,
+   "tope_km": 12.3
   }
  ],
- "cuencas": {
-  "Cosquin": {
-   "nucleos": 1,
-   "max_dbz": 58
-  }
- },
+ "cuencas": {},
  "localidades": {
-  "San Carlos Minas": {
-   "km": 6.7,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "cuenca_de": "Arroyo Los Barreales",
+  "La Granja": {
+   "km": 8.3,
+   "max_dbz": 62,
+   "tope_km": 12.9,
+   "cuenca_de": "Río La Granja",
+   "nivel": "muy intensa"
+  },
+  "Villa de Soto": {
+   "km": 32.7,
+   "max_dbz": 49,
+   "tope_km": 12.3,
+   "cuenca_de": "Río Soto",
    "nivel": "intensa"
   },
-  "La Falda": {
-   "km": 3.4,
-   "max_dbz": 58,
+  "Cruz de Caña": {
+   "km": 7.2,
+   "max_dbz": 49,
    "tope_km": 12.3,
+   "cuenca_de": "Río San Guillermo",
+   "nivel": "intensa"
+  },
+  "Bañado de Soto": {
+   "km": 37.8,
+   "max_dbz": 49,
+   "tope_km": 12.3,
+   "cuenca_de": "San Guillermo De Soto",
+   "nivel": "intensa"
+  },
+  "Los Molles": {
+   "km": 15.2,
+   "max_dbz": 62,
+   "tope_km": 12.9,
+   "cuenca_de": "Río La Granja",
    "nivel": "muy intensa"
   },
-  "Santa María de Punilla": {
-   "km": 18.4,
-   "max_dbz": 58,
-   "tope_km": 12.3,
-   "cuenca_de": "Río Cosquín",
-   "nivel": "muy intensa"
-  },
-  "Valle Hermoso": {
-   "km": 4.2,
-   "max_dbz": 58,
-   "tope_km": 12.3,
-   "nivel": "muy intensa"
-  },
-  "Casa Grande": {
-   "km": 7.9,
-   "max_dbz": 58,
-   "tope_km": 12.3,
-   "cuenca_de": "Rio Grande De Punilla",
-   "nivel": "muy intensa"
-  },
-  "San Roque": {
+  "Colonia Caroya": {
    "km": 26.1,
-   "max_dbz": 58,
-   "tope_km": 12.3,
-   "cuenca_de": "Lago San Roque",
+   "max_dbz": 62,
+   "tope_km": 12.9,
+   "cuenca_de": "Río Carnero",
    "nivel": "muy intensa"
   },
-  "Sauce de los Quevedos": {
-   "km": 4.3,
-   "max_dbz": 50,
-   "tope_km": 8.2,
-   "nivel": "intensa"
+  "Agua de Crespin": {
+   "km": 2.7,
+   "max_dbz": 60,
+   "tope_km": 13.5,
+   "nivel": "muy intensa"
+  },
+  "San Vicente": {
+   "km": 4.1,
+   "max_dbz": 62,
+   "tope_km": 12.9,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 13
+ "minutos": 18
 }
