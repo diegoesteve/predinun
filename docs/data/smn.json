@@ -1,7 +1,55 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-19 19:15",
+ "consultado": "2026-12-19 19:30",
  "alertas": [
+  {
+   "id": "2026_12_19_2224_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-12-19T22:24:00-03:00",
+   "hasta": "2026-12-19T23:24:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, no permanezcas en playas, ríos, lagunas o piletas.",
+   "zona": "SAN LUIS: AYACUCHO - BELGRANO - CHACABUCO - JUNIN - LDOR GRAL SAN MARTIN.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2224_cap_es.xml",
+   "desde_local": "19/12 22:24",
+   "hasta_local": "19/12 23:24",
+   "localidades": 1,
+   "poligonos": [
+    [
+     [
+      -66.51,
+      -32.38
+     ],
+     [
+      -66.39,
+      -32.68
+     ],
+     [
+      -66.07,
+      -32.63
+     ],
+     [
+      -65.18,
+      -32.73
+     ],
+     [
+      -65.0,
+      -32.52
+     ],
+     [
+      -65.46,
+      -32.07
+     ],
+     [
+      -66.51,
+      -32.38
+     ]
+    ]
+   ]
+  },
   {
    "id": "CAP_20261219213429_Tormenta_Patagonia_alertas_alertas_2",
    "tipo": "alerta",
@@ -16253,6 +16301,9 @@
   "Villa Santa Cruz del Lago": [
    "CAP_20261219213429_Tormenta_Patagonia_alertas_alertas_26",
    "CAP_20261219213429_Tormenta_Llanura_alertas_alertas_26"
+  ],
+  "Concarán": [
+   "2026_12_19_2224_cap_es"
   ]
  },
  "localidades_santafe": {
