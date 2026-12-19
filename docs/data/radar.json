@@ -1,19 +1,67 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-19 08:45",
- "radar": "RMA1",
- "observacion": "2026-12-19 08:08",
+ "consultado": "2026-12-19 09:00",
+ "radar": "RMA17",
+ "observacion": "2026-12-19 08:48",
  "nucleos": [
   {
-   "lat": -31.3238,
-   "lon": -64.4178,
-   "dbz": 52,
-   "max_dbz": 52,
-   "tope_km": 0.6,
-   "descartado": "tope bajo (0.6 km)"
+   "lat": -32.0645,
+   "lon": -64.9787,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -32.0006,
+   "lon": -64.9897,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 38
+ "localidades": {
+  "Villa Dolores": {
+   "km": 22.1,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "intensa"
+  },
+  "Chuchiras": {
+   "km": 9.0,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo Chuchiras",
+   "nivel": "intensa"
+  },
+  "San Javier Y Yacanto": {
+   "km": 4.8,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "nivel": "intensa"
+  },
+  "Los Romeros": {
+   "km": 24.2,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "La Poblacion": {
+   "km": 1.8,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo Cruz Del Quebracho",
+   "nivel": "intensa"
+  },
+  "San Javier": {
+   "km": 2.1,
+   "max_dbz": 54,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo Achiras",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 13
 }
