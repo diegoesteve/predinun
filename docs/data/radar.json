@@ -1,81 +1,55 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 07:00",
+ "consultado": "2026-12-20 07:15",
  "radar": "RMA17",
- "observacion": "2026-12-20 06:52",
+ "observacion": "2026-12-20 07:00",
  "nucleos": [
   {
-   "lat": -32.1466,
-   "lon": -64.9787,
-   "dbz": 55,
+   "lat": -32.1101,
+   "lon": -64.9457,
+   "dbz": 56,
    "max_dbz": 69,
    "tope_km": 8.2
   },
   {
-   "lat": -32.0006,
-   "lon": -64.9897,
-   "dbz": 54,
-   "max_dbz": 64,
+   "lat": -32.0371,
+   "lon": -64.9567,
+   "dbz": 53,
+   "max_dbz": 55,
    "tope_km": 8.8
   },
   {
-   "lat": -32.0554,
-   "lon": -64.9347,
-   "dbz": 54,
-   "max_dbz": 61,
-   "tope_km": 8.2
+   "lat": -32.6557,
+   "lon": -64.9127,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa Dolores": {
-   "km": 22.1,
-   "max_dbz": 64,
-   "tope_km": 8.8,
-   "cuenca_de": "Rio De Los Sauces",
-   "nivel": "muy intensa"
-  },
-  "Chuchiras": {
-   "km": 9.0,
-   "max_dbz": 64,
-   "tope_km": 8.8,
-   "cuenca_de": "Arroyo Chuchiras",
-   "nivel": "muy intensa"
-  },
-  "Luyaba": {
-   "km": 7.3,
-   "max_dbz": 69,
-   "tope_km": 8.2,
-   "cuenca_de": "Acc Privado",
-   "nivel": "muy intensa"
-  },
   "San Javier Y Yacanto": {
-   "km": 4.8,
-   "max_dbz": 64,
+   "km": 5.6,
+   "max_dbz": 55,
    "tope_km": 8.8,
-   "nivel": "muy intensa"
-  },
-  "El Durazno": {
-   "km": 18.0,
-   "max_dbz": 61,
-   "tope_km": 8.2,
-   "cuenca_de": "Arroyo Sombra de Toro",
+   "cuenca_de": "Arroyo El Molle",
    "nivel": "muy intensa"
   },
   "Los Romeros": {
-   "km": 22.9,
+   "km": 26.1,
    "max_dbz": 69,
    "tope_km": 8.2,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "San Javier": {
-   "km": 2.1,
-   "max_dbz": 64,
+  "Conlara": {
+   "km": 27.1,
+   "max_dbz": 55,
    "tope_km": 8.8,
-   "cuenca_de": "Arroyo Achiras",
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   }
  },
- "minutos": 9
+ "minutos": 16
 }
