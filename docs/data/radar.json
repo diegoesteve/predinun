@@ -1,54 +1,47 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-19 23:00",
- "radar": "RMA17",
- "observacion": "2026-12-19 22:41",
+ "consultado": "2026-12-19 23:13",
+ "radar": "RMA1",
+ "observacion": "2026-12-19 23:00",
  "nucleos": [
   {
-   "lat": -32.7011,
-   "lon": -64.8578,
-   "dbz": 54,
-   "max_dbz": 61,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -32.0736,
-   "lon": -64.9787,
-   "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -32.1192,
-   "lon": -64.8798,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 6.4
+   "lat": -31.5941,
+   "lon": -64.945,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "El Durazno": {
-   "km": 9.9,
-   "max_dbz": 48,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo Sombra de Toro",
-   "nivel": "intensa"
+  "Villa Dolores": {
+   "km": 41.0,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo De Las Tapias",
+   "nivel": "muy intensa"
   },
-  "Los Romeros": {
-   "km": 23.9,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "San Lorenzo": {
+   "km": 11.2,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Panaholma",
+   "nivel": "muy intensa"
   },
-  "La Poblacion": {
-   "km": 4.4,
-   "max_dbz": 49,
-   "tope_km": 8.2,
-   "nivel": "intensa"
+  "Panaholma": {
+   "km": 10.4,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Panaholma",
+   "nivel": "muy intensa"
+  },
+  "Mina Clavero": {
+   "km": 17.5,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "cuenca_de": "Panaholma",
+   "nivel": "muy intensa"
   }
  },
- "minutos": 19
+ "minutos": 14
 }
