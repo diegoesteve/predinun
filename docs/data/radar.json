@@ -1,69 +1,74 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 06:16",
+ "consultado": "2026-12-20 06:30",
  "radar": "RMA17",
- "observacion": "2026-12-20 06:03",
+ "observacion": "2026-12-20 06:19",
  "nucleos": [
   {
-   "lat": -32.0554,
-   "lon": -64.9567,
-   "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -32.6285,
-   "lon": -64.9237,
-   "dbz": 51,
-   "max_dbz": 57,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -32.5378,
-   "lon": -64.8908,
-   "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -32.1375,
+   "lat": -32.0006,
    "lon": -65.0007,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 8.2
+   "dbz": 53,
+   "max_dbz": 60,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -32.6648,
+   "lon": -64.9018,
+   "dbz": 52,
+   "max_dbz": 57,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -32.1557,
+   "lon": -64.9677,
+   "dbz": 52,
+   "max_dbz": 56,
+   "tope_km": 7.6
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Travesía": {
-   "km": 4.6,
-   "max_dbz": 55,
-   "tope_km": 8.2,
+  "Villa Dolores": {
+   "km": 21.1,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "muy intensa"
+  },
+  "Chuchiras": {
+   "km": 8.0,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo Chuchiras",
    "nivel": "muy intensa"
   },
   "Luyaba": {
-   "km": 6.0,
-   "max_dbz": 55,
-   "tope_km": 8.2,
-   "cuenca_de": "sin nombre",
+   "km": 8.3,
+   "max_dbz": 56,
+   "tope_km": 7.6,
+   "cuenca_de": "Acc Privado",
+   "nivel": "muy intensa"
+  },
+  "San Javier Y Yacanto": {
+   "km": 4.1,
+   "max_dbz": 60,
+   "tope_km": 8.8,
    "nivel": "muy intensa"
   },
   "Los Romeros": {
-   "km": 20.8,
-   "max_dbz": 55,
-   "tope_km": 8.2,
+   "km": 24.0,
+   "max_dbz": 56,
+   "tope_km": 7.6,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "Conlara": {
-   "km": 26.6,
-   "max_dbz": 51,
-   "tope_km": 6.4,
-   "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+  "San Javier": {
+   "km": 1.1,
+   "max_dbz": 60,
+   "tope_km": 8.8,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 13
+ "minutos": 12
 }
