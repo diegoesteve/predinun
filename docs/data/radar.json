@@ -1,74 +1,61 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 06:30",
+ "consultado": "2026-12-20 06:45",
  "radar": "RMA17",
- "observacion": "2026-12-20 06:19",
+ "observacion": "2026-12-20 06:35",
  "nucleos": [
   {
-   "lat": -32.0006,
-   "lon": -65.0007,
-   "dbz": 53,
-   "max_dbz": 60,
+   "lat": -32.028,
+   "lon": -64.9677,
+   "dbz": 55,
+   "max_dbz": 63,
    "tope_km": 8.8
+  },
+  {
+   "lat": -32.1101,
+   "lon": -64.9457,
+   "dbz": 53,
+   "max_dbz": 59,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -32.3106,
+   "lon": -64.9347,
+   "dbz": 52,
+   "max_dbz": 56,
+   "tope_km": 7.0
   },
   {
    "lat": -32.6648,
    "lon": -64.9018,
    "dbz": 52,
-   "max_dbz": 57,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -32.1557,
-   "lon": -64.9677,
-   "dbz": 52,
-   "max_dbz": 56,
-   "tope_km": 7.6
+   "max_dbz": 58,
+   "tope_km": 4.7,
+   "descartado": "tope bajo (4.7 km)"
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Villa Dolores": {
-   "km": 21.1,
-   "max_dbz": 60,
-   "tope_km": 8.8,
-   "cuenca_de": "Rio De Los Sauces",
-   "nivel": "muy intensa"
-  },
-  "Chuchiras": {
-   "km": 8.0,
-   "max_dbz": 60,
-   "tope_km": 8.8,
-   "cuenca_de": "Arroyo Chuchiras",
-   "nivel": "muy intensa"
-  },
-  "Luyaba": {
-   "km": 8.3,
-   "max_dbz": 56,
-   "tope_km": 7.6,
-   "cuenca_de": "Acc Privado",
-   "nivel": "muy intensa"
-  },
   "San Javier Y Yacanto": {
-   "km": 4.1,
-   "max_dbz": 60,
+   "km": 3.9,
+   "max_dbz": 63,
    "tope_km": 8.8,
+   "cuenca_de": "Arroyo San Javier",
    "nivel": "muy intensa"
   },
   "Los Romeros": {
-   "km": 24.0,
-   "max_dbz": 56,
-   "tope_km": 7.6,
+   "km": 26.1,
+   "max_dbz": 59,
+   "tope_km": 8.2,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
   "San Javier": {
-   "km": 1.1,
-   "max_dbz": 60,
+   "km": 4.7,
+   "max_dbz": 63,
    "tope_km": 8.8,
    "nivel": "muy intensa"
   }
  },
- "minutos": 12
+ "minutos": 10
 }
