@@ -1,55 +1,69 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 06:01",
+ "consultado": "2026-12-20 06:16",
  "radar": "RMA17",
- "observacion": "2026-12-20 05:46",
+ "observacion": "2026-12-20 06:03",
  "nucleos": [
   {
-   "lat": -32.6557,
-   "lon": -64.9127,
-   "dbz": 50,
-   "max_dbz": 55,
+   "lat": -32.0554,
+   "lon": -64.9567,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -32.6285,
+   "lon": -64.9237,
+   "dbz": 51,
+   "max_dbz": 57,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -32.0554,
-   "lon": -64.9787,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 8.2
+   "lat": -32.5378,
+   "lon": -64.8908,
+   "dbz": 51,
+   "max_dbz": 51,
+   "tope_km": 5.9,
+   "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -32.1192,
-   "lon": -64.9787,
+   "lat": -32.1375,
+   "lon": -65.0007,
    "dbz": 50,
-   "max_dbz": 57,
-   "tope_km": 6.4
+   "max_dbz": 55,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
   "La Travesía": {
-   "km": 5.8,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo de la Cal",
+   "km": 4.6,
+   "max_dbz": 55,
+   "tope_km": 8.2,
    "nivel": "muy intensa"
   },
-  "Los Romeros": {
-   "km": 22.9,
-   "max_dbz": 57,
-   "tope_km": 6.4,
+  "Luyaba": {
+   "km": 6.0,
+   "max_dbz": 55,
+   "tope_km": 8.2,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "La Poblacion": {
-   "km": 1.8,
-   "max_dbz": 53,
+  "Los Romeros": {
+   "km": 20.8,
+   "max_dbz": 55,
    "tope_km": 8.2,
-   "cuenca_de": "Arroyo Cruz Del Quebracho",
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "Conlara": {
+   "km": 26.6,
+   "max_dbz": 51,
+   "tope_km": 6.4,
+   "cuenca_de": "sin nombre",
    "nivel": "intensa"
   }
  },
- "minutos": 14
+ "minutos": 13
 }
