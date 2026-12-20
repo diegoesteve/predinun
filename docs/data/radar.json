@@ -1,18 +1,25 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 18:45",
+ "consultado": "2026-12-20 19:00",
  "radar": "RMA1",
- "observacion": "2026-12-20 18:36",
+ "observacion": "2026-12-20 18:45",
  "nucleos": [
   {
-   "lat": -33.2342,
-   "lon": -64.7944,
-   "dbz": 54,
-   "max_dbz": 56,
+   "lat": -33.2166,
+   "lon": -64.7729,
+   "dbz": 50,
+   "max_dbz": 50,
    "tope_km": 8.2
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 9
+ "localidades": {
+  "La Carolina el Potosí": {
+   "km": 3.6,
+   "max_dbz": 50,
+   "tope_km": 8.2,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 15
 }
