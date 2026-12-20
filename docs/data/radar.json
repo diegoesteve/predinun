@@ -1,49 +1,58 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 05:23",
+ "consultado": "2026-12-20 05:31",
  "radar": "RMA17",
- "observacion": "2026-12-20 05:13",
+ "observacion": "2026-12-20 05:22",
  "nucleos": [
   {
-   "lat": -32.2195,
-   "lon": -65.0007,
-   "dbz": 52,
-   "max_dbz": 57,
-   "tope_km": 6.4
+   "lat": -32.0554,
+   "lon": -64.9897,
+   "dbz": 53,
+   "max_dbz": 56,
+   "tope_km": 8.8
   },
   {
    "lat": -32.1101,
-   "lon": -64.9567,
+   "lon": -64.9457,
    "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 7.6
+   "max_dbz": 54,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -32.1922,
+   "lon": -64.9787,
+   "dbz": 50,
+   "max_dbz": 58,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Paz": {
-   "km": 4.3,
-   "max_dbz": 57,
-   "tope_km": 6.4,
+  "Luyaba": {
+   "km": 7.1,
+   "max_dbz": 58,
+   "tope_km": 7.0,
+   "cuenca_de": "Arroyo Corralito",
+   "nivel": "muy intensa"
+  },
+  "San Javier Y Yacanto": {
+   "km": 4.6,
+   "max_dbz": 56,
+   "tope_km": 8.8,
    "nivel": "muy intensa"
   },
   "Los Romeros": {
-   "km": 25.1,
-   "max_dbz": 55,
-   "tope_km": 7.6,
+   "km": 23.6,
+   "max_dbz": 56,
+   "tope_km": 8.8,
    "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   },
-  "Paraje las Chacras": {
-   "km": 3.5,
-   "max_dbz": 57,
-   "tope_km": 6.4,
-   "nivel": "muy intensa"
-  },
-  "Loma Bola": {
-   "km": 2.6,
-   "max_dbz": 57,
-   "tope_km": 6.4,
+  "La Poblacion": {
+   "km": 0.8,
+   "max_dbz": 56,
+   "tope_km": 8.8,
+   "cuenca_de": "Arroyo Cruz Del Quebracho",
    "nivel": "muy intensa"
   }
  },
