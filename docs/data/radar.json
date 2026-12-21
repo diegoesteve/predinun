@@ -1,18 +1,33 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 21:16",
+ "consultado": "2026-12-20 21:30",
  "radar": "RMA1",
- "observacion": "2026-12-20 20:51",
+ "observacion": "2026-12-20 21:19",
  "nucleos": [
   {
-   "lat": -33.1193,
-   "lon": -65.1064,
+   "lat": -33.3754,
+   "lon": -64.7513,
+   "dbz": 54,
+   "max_dbz": 64,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -33.0131,
+   "lon": -64.8912,
    "dbz": 49,
    "max_dbz": 52,
-   "tope_km": 11.7
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 25
+ "localidades": {
+  "Santa Catalina": {
+   "km": 47.3,
+   "max_dbz": 52,
+   "tope_km": 8.2,
+   "cuenca_de": "Arroyo Santa Catalina",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 12
 }
