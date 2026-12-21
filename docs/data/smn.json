@@ -1,7 +1,70 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-21 01:45",
- "alertas": [],
+ "consultado": "2026-12-21 02:00",
+ "alertas": [
+  {
+   "id": "2026_12_21_0449_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas severas",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "desde": "2026-12-21T04:49:00-03:00",
+   "hasta": "2026-12-21T06:49:00-03:00",
+   "descripcion": "TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Seguí las instrucciones de las autoridades locales. La calma es fundamental en estas situaciones. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Evitá circular por calles inundadas o afectadas. Retirá o asegurá objetos que puedan ser arrastrados por el viento. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el riesgo de ser alcanzado por un rayo, ",
+   "zona": "SANTA FE: GRAL LOPEZ. BUENOS AIRES: FLORENTINO AMEGHINO - GRAL PINTO - GRAL VILLEGAS - L.  N.  ALEM.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_21_0449_cap_es.xml",
+   "desde_local": "21/12 04:49",
+   "hasta_local": "21/12 06:49",
+   "localidades": 3,
+   "poligonos": [
+    [
+     [
+      -62.84,
+      -35.06
+     ],
+     [
+      -62.38,
+      -34.96
+     ],
+     [
+      -62.06,
+      -34.92
+     ],
+     [
+      -61.61,
+      -34.51
+     ],
+     [
+      -61.76,
+      -34.25
+     ],
+     [
+      -62.12,
+      -34.16
+     ],
+     [
+      -62.97,
+      -34.85
+     ],
+     [
+      -62.84,
+      -35.06
+     ]
+    ]
+   ]
+  }
+ ],
  "localidades": {},
- "localidades_santafe": {}
+ "localidades_santafe": {
+  "Christophersen": [
+   "2026_12_21_0449_cap_es"
+  ],
+  "Diego de Alvear": [
+   "2026_12_21_0449_cap_es"
+  ],
+  "San Gregorio": [
+   "2026_12_21_0449_cap_es"
+  ]
+ }
 }
