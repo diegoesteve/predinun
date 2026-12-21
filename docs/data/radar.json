@@ -1,18 +1,25 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-20 22:30",
+ "consultado": "2026-12-20 22:45",
  "radar": "RMA1",
- "observacion": "2026-12-20 22:04",
+ "observacion": "2026-12-20 22:31",
  "nucleos": [
   {
-   "lat": -33.1458,
-   "lon": -64.4931,
-   "dbz": 55,
-   "max_dbz": 64,
-   "tope_km": 11.1
+   "lat": -33.0751,
+   "lon": -64.3641,
+   "dbz": 53,
+   "max_dbz": 62,
+   "tope_km": 10.6
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 27
+ "localidades": {
+  "Rio Cuarto": {
+   "km": 4.3,
+   "max_dbz": 62,
+   "tope_km": 10.6,
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 14
 }
