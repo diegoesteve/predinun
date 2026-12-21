@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-20 18:00",
+ "generado": "2026-12-20 21:00",
  "horas": 48,
- "smap_atraso_dias": 1.9,
+ "smap_atraso_dias": 2.1,
  "cuencas": [
   {
    "cuenca": "SierrasChicas",
    "nombre": "Sierras Chicas",
    "modelos": {
     "GFS": {
-     "max_3h_mm": 2.9,
+     "max_3h_mm": 2.3,
      "umbral_mm": 9.9,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-22 00:00"
+     "cuando": "2026-12-22 10:00"
     },
     "ICON": {
-     "max_3h_mm": 0.2,
+     "max_3h_mm": 0.8,
      "umbral_mm": 14.0,
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-22 01:00"
@@ -27,8 +27,8 @@
     }
    },
    "ensambles": {
-    "ECMWF ENS": 0.0,
-    "GFS ENS": 0.1,
+    "ECMWF ENS": 0.02,
+    "GFS ENS": 0.06,
     "ICON EPS": 0.0
    },
    "nivel": "verde",
@@ -37,8 +37,6 @@
     "smap_m3m3": 0.13,
     "smap_percentil": 78,
     "smap_fecha": "2026-12-18 22:30 UTC",
-    "estimado_hoy_m3m3": 0.115,
-    "estimado_hoy_percentil": 40,
     "percentil": 78,
     "es_estimado": false,
     "estado": "normal"
@@ -50,16 +48,16 @@
    "nombre": "Cosquín",
    "modelos": {
     "GFS": {
-     "max_3h_mm": 2.2,
+     "max_3h_mm": 1.2,
      "umbral_mm": 13.0,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-22 02:00"
+     "cuando": "2026-12-22 10:00"
     },
     "ICON": {
-     "max_3h_mm": 0.2,
+     "max_3h_mm": 0.9,
      "umbral_mm": 12.3,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-22 04:00"
+     "cuando": "2026-12-22 11:00"
     },
     "ECMWF": {
      "max_3h_mm": 4.2,
@@ -69,8 +67,8 @@
     }
    },
    "ensambles": {
-    "ECMWF ENS": 0.0,
-    "GFS ENS": 0.03,
+    "ECMWF ENS": 0.02,
+    "GFS ENS": 0.0,
     "ICON EPS": 0.0
    },
    "nivel": "verde",
@@ -79,6 +77,8 @@
     "smap_m3m3": 0.134,
     "smap_percentil": 75,
     "smap_fecha": "2026-12-18 22:30 UTC",
+    "estimado_hoy_m3m3": 0.117,
+    "estimado_hoy_percentil": 37,
     "percentil": 75,
     "es_estimado": false,
     "estado": "normal"
@@ -102,16 +102,16 @@
    "nombre": "San Antonio / Carlos Paz",
    "modelos": {
     "GFS": {
-     "max_3h_mm": 3.3,
+     "max_3h_mm": 3.0,
      "umbral_mm": 10.1,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-22 01:00"
+     "cuando": "2026-12-22 03:00"
     },
     "ICON": {
-     "max_3h_mm": 0.9,
+     "max_3h_mm": 2.2,
      "umbral_mm": 9.7,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-22 04:00"
+     "cuando": "2026-12-22 03:00"
     },
     "ECMWF": {
      "max_3h_mm": 4.4,
@@ -121,7 +121,7 @@
     }
    },
    "ensambles": {
-    "ECMWF ENS": 0.04,
+    "ECMWF ENS": 0.02,
     "GFS ENS": 0.06,
     "ICON EPS": 0.05
    },
@@ -156,8 +156,14 @@
    "cuenca": "Capital",
    "nombre": "Capital (experimental)",
    "modelos": {
+    "GFS": {
+     "max_3h_mm": 5.2,
+     "umbral_mm": 7.7,
+     "fuente_umbral": "24 h antes",
+     "cuando": "2026-12-22 03:00"
+    },
     "ICON": {
-     "max_3h_mm": 1.6,
+     "max_3h_mm": 3.1,
      "umbral_mm": 11.4,
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-22 00:00"
@@ -174,7 +180,7 @@
     "GFS ENS": 0.1,
     "ICON EPS": 0.05
    },
-   "nivel": "verde",
+   "nivel": "amarillo",
    "nivel_por_lluvia": "verde",
    "suelo": {
     "smap_m3m3": 0.192,
@@ -186,6 +192,7 @@
     "es_estimado": false,
     "estado": "saturado"
    },
+   "agravado_por_suelo": true,
    "secado": {
     "dias_atras": 10,
     "dias_adelante": 7,
@@ -221,10 +228,10 @@
     "prob": [
      0.0,
      0.0,
-     0.03,
-     0.01,
+     0.04,
+     0.02,
      0.05,
-     0.0,
+     0.01,
      0.01,
      0.0,
      0.0,
@@ -233,14 +240,14 @@
     "mm": [
      0.9,
      0.5,
-     4.6,
-     5.5,
-     8.2,
-     2.4,
-     0.3,
+     4.0,
+     5.0,
+     8.1,
+     2.5,
+     0.2,
      0.0,
-     0.3,
-     0.8
+     0.0,
+     1.1
     ]
    },
    "Cosquin": {
@@ -250,10 +257,10 @@
      0.0,
      0.0,
      0.01,
+     0.03,
+     0.05,
+     0.0,
      0.01,
-     0.06,
-     0.0,
-     0.0,
      0.0,
      0.0,
      0.01
@@ -261,70 +268,70 @@
     "mm": [
      1.1,
      0.5,
-     4.8,
-     5.6,
-     8.3,
+     4.1,
+     5.2,
+     8.1,
      2.6,
      0.3,
      0.0,
-     0.2,
-     0.9
+     0.0,
+     1.2
     ]
    },
    "SanAntonio_CPaz": {
     "nombre": "San Antonio / Carlos Paz",
     "suelo_saturado": true,
     "prob": [
+     0.02,
+     0.0,
+     0.2,
+     0.1,
+     0.24,
+     0.02,
      0.03,
      0.01,
-     0.18,
-     0.18,
-     0.24,
-     0.05,
-     0.03,
-     0.0,
      0.02,
-     0.07
+     0.04
     ],
     "mm": [
-     1.9,
-     0.6,
-     6.7,
-     6.5,
-     6.0,
-     2.8,
-     0.4,
+     1.7,
+     0.9,
+     6.3,
+     5.6,
+     6.6,
+     2.9,
+     0.3,
+     0.0,
      0.1,
-     0.4,
-     1.1
+     1.4
     ]
    },
    "Capital": {
     "nombre": "Capital (experimental)",
     "suelo_saturado": true,
     "prob": [
+     0.01,
+     0.07,
+     0.29,
+     0.17,
+     0.32,
+     0.07,
+     0.01,
      0.0,
-     0.05,
-     0.28,
-     0.21,
-     0.24,
-     0.06,
-     0.02,
-     0.0,
-     0.03,
-     0.08
+     0.04,
+     0.06
     ],
     "mm": [
      0.4,
-     0.6,
-     5.6,
-     5.5,
-     7.1,
-     1.7,
-     0.1,
+     0.7,
+     4.4,
+     4.1,
+     7.5,
+     2.0,
      0.0,
-     0.2,
-     1.0
+     0.0,
+     0.0,
+     0.9
     ]
    }
   }
