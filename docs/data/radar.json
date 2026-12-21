@@ -1,18 +1,39 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 20:00",
+ "consultado": "2026-12-21 20:15",
  "radar": "RMA1",
- "observacion": "2026-12-21 19:46",
+ "observacion": "2026-12-21 20:04",
  "nucleos": [
   {
-   "lat": -32.6316,
-   "lon": -63.7293,
-   "dbz": 49,
-   "max_dbz": 54,
-   "tope_km": 10.0
+   "lat": -32.2751,
+   "lon": -64.6222,
+   "dbz": 52,
+   "max_dbz": 60,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.4357,
+   "lon": -63.9122,
+   "dbz": 51,
+   "max_dbz": 61,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.6849,
+   "lon": -65.0418,
+   "dbz": 47,
+   "max_dbz": 47,
+   "tope_km": 8.8
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 14
+ "localidades": {
+  "Villa San Antonio": {
+   "km": 2.1,
+   "max_dbz": 60,
+   "tope_km": 12.3,
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 11
 }
