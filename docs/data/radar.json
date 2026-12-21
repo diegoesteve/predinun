@@ -1,10 +1,40 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 06:00",
- "radar": "RMA16",
- "observacion": "2026-12-21 05:47",
- "nucleos": [],
+ "consultado": "2026-12-21 06:16",
+ "radar": "RMA17",
+ "observacion": "2026-12-21 06:03",
+ "nucleos": [
+  {
+   "lat": -31.9641,
+   "lon": -64.9237,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 7.0
+  }
+ ],
  "cuencas": {},
- "localidades": {},
- "minutos": 14
+ "localidades": {
+  "El Corcovado el Torreon": {
+   "km": 44.4,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "intensa"
+  },
+  "Santa Mónica": {
+   "km": 29.9,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Río Santa Rosa",
+   "nivel": "intensa"
+  },
+  "El Corcovado": {
+   "km": 43.2,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Rio Santa Rosa",
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 12
 }
