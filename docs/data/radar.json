@@ -1,79 +1,124 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 02:45",
+ "consultado": "2026-12-22 03:00",
  "radar": "RMA1",
- "observacion": "2026-12-22 02:26",
+ "observacion": "2026-12-22 02:44",
  "nucleos": [
   {
-   "lat": -31.675,
-   "lon": -64.1812,
-   "dbz": 54,
-   "max_dbz": 67,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.5671,
-   "lon": -63.8369,
+   "lat": -31.1704,
+   "lon": -64.3103,
    "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -31.2065,
-   "lon": -64.4824,
-   "dbz": 52,
-   "max_dbz": 67,
+   "max_dbz": 66,
    "tope_km": 17.0
   },
   {
-   "lat": -31.7917,
-   "lon": -65.3968,
+   "lat": -31.684,
+   "lon": -65.1602,
    "dbz": 52,
-   "max_dbz": 62,
+   "max_dbz": 64,
    "tope_km": 17.0
   },
   {
-   "lat": -32.3911,
-   "lon": -65.4076,
+   "lat": -31.5581,
+   "lon": -63.8261,
+   "dbz": 52,
+   "max_dbz": 63,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -32.3287,
+   "lon": -65.2462,
    "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 10.6
+   "max_dbz": 60,
+   "tope_km": 11.7
   },
   {
-   "lat": -31.648,
-   "lon": -63.7939,
+   "lat": -31.9621,
+   "lon": -65.1817,
    "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 7.0
+   "max_dbz": 52,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -31.6031,
+   "lon": -65.0203,
+   "dbz": 46,
+   "max_dbz": 46,
+   "tope_km": 17.0
   }
  ],
  "cuencas": {
-  "Cosquin": {
+  "SierrasChicas": {
    "nucleos": 1,
-   "max_dbz": 67
+   "max_dbz": 66
   }
  },
  "localidades": {
-  "Cosquin": {
-   "km": 3.5,
-   "max_dbz": 67,
+  "Rio Ceballos": {
+   "km": 2.0,
+   "max_dbz": 66,
    "tope_km": 17.0,
    "nivel": "muy intensa"
   },
-  "Santa María de Punilla": {
+  "Unquillo": {
+   "km": 5.0,
+   "max_dbz": 66,
+   "tope_km": 17.0,
+   "cuenca_de": "Rio Ceballos",
+   "nivel": "muy intensa"
+  },
+  "Salsipuedes": {
+   "km": 4.2,
+   "max_dbz": 66,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
+  },
+  "Villa Dolores": {
+   "km": 2.4,
+   "max_dbz": 52,
+   "tope_km": 11.1,
+   "nivel": "intensa"
+  },
+  "San Lorenzo": {
    "km": 6.6,
-   "max_dbz": 67,
+   "max_dbz": 46,
    "tope_km": 17.0,
-   "cuenca_de": "Río Cosquín",
-   "nivel": "muy intensa"
+   "cuenca_de": "Río Panaholma",
+   "nivel": "intensa"
   },
-  "San Roque": {
-   "km": 14.4,
-   "max_dbz": 67,
+  "Panaholma": {
+   "km": 3.2,
+   "max_dbz": 46,
    "tope_km": 17.0,
-   "cuenca_de": "Lago San Roque",
-   "nivel": "muy intensa"
+   "cuenca_de": "Río Panaholma",
+   "nivel": "intensa"
+  },
+  "Mina Clavero": {
+   "km": 14.7,
+   "max_dbz": 46,
+   "tope_km": 17.0,
+   "cuenca_de": "Panaholma",
+   "nivel": "intensa"
+  },
+  "Villa Benegas": {
+   "km": 4.5,
+   "max_dbz": 46,
+   "tope_km": 17.0,
+   "nivel": "intensa"
+  },
+  "Los Cajones": {
+   "km": 20.4,
+   "max_dbz": 52,
+   "tope_km": 11.1,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Villa Sarmiento": {
+   "km": 3.5,
+   "max_dbz": 52,
+   "tope_km": 11.1,
+   "nivel": "intensa"
   }
  },
- "minutos": 19
+ "minutos": 16
 }
