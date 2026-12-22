@@ -1,192 +1,225 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 01:45",
+ "consultado": "2026-12-22 02:00",
  "radar": "RMA1",
- "observacion": "2026-12-22 01:32",
+ "observacion": "2026-12-22 01:41",
  "nucleos": [
   {
-   "lat": -31.8276,
-   "lon": -64.7083,
-   "dbz": 54,
+   "lat": -31.5761,
+   "lon": -64.1381,
+   "dbz": 53,
    "max_dbz": 63,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.3419,
-   "lon": -64.9557,
-   "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -31.9173,
-   "lon": -64.0521,
-   "dbz": 51,
-   "max_dbz": 58,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -31.5671,
-   "lon": -64.2242,
-   "dbz": 50,
-   "max_dbz": 62,
-   "tope_km": 12.3
-  },
-  {
-   "lat": -32.827,
-   "lon": -64.5577,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -31.7828,
-   "lon": -64.8374,
-   "dbz": 49,
-   "max_dbz": 54,
    "tope_km": 11.1
   },
   {
-   "lat": -32.4624,
-   "lon": -64.2134,
-   "dbz": 48,
-   "max_dbz": 50,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "lat": -31.7917,
+   "lon": -64.6007,
+   "dbz": 52,
+   "max_dbz": 64,
+   "tope_km": 16.4
   },
   {
-   "lat": -31.8814,
-   "lon": -64.902,
-   "dbz": 48,
-   "max_dbz": 53,
-   "tope_km": 6.4
+   "lat": -31.3419,
+   "lon": -64.8589,
+   "dbz": 51,
+   "max_dbz": 66,
+   "tope_km": 17.0
   },
   {
-   "lat": -32.3911,
-   "lon": -64.1274,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -32.8359,
-   "lon": -64.8912,
-   "dbz": 48,
-   "max_dbz": 49,
+   "lat": -31.9083,
+   "lon": -63.9768,
+   "dbz": 51,
+   "max_dbz": 57,
    "tope_km": 7.6
   },
   {
-   "lat": -32.0248,
-   "lon": -64.7298,
-   "dbz": 47,
-   "max_dbz": 52,
-   "tope_km": 12.9
+   "lat": -32.8713,
+   "lon": -64.7729,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 7.6
   },
   {
-   "lat": -32.5248,
-   "lon": -64.8267,
+   "lat": -32.8447,
+   "lon": -64.4824,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -32.5871,
+   "lon": -64.7513,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -32.7826,
+   "lon": -64.5792,
+   "dbz": 49,
+   "max_dbz": 51,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -31.4861,
+   "lon": -64.7406,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -32.3198,
+   "lon": -63.9768,
+   "dbz": 47,
+   "max_dbz": 50,
+   "tope_km": 6.4
+  },
+  {
+   "lat": -32.0427,
+   "lon": -64.6438,
    "dbz": 47,
    "max_dbz": 49,
-   "tope_km": 6.4
+   "tope_km": 10.6
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "SanAntonio_CPaz": {
+   "nucleos": 1,
+   "max_dbz": 51
+  }
+ },
  "localidades": {
-  "San Carlos Minas": {
-   "km": 22.2,
-   "max_dbz": 60,
+  "Villa Carlos Paz": {
+   "km": 24.9,
+   "max_dbz": 51,
+   "tope_km": 14.7,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "intensa"
+  },
+  "Cuesta Blanca": {
+   "km": 14.4,
+   "max_dbz": 51,
+   "tope_km": 14.7,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "intensa"
+  },
+  "La Cruz": {
+   "km": 36.5,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Río de la Cruz",
+   "nivel": "intensa"
+  },
+  "Villa de Soto": {
+   "km": 55.4,
+   "max_dbz": 66,
    "tope_km": 17.0,
-   "cuenca_de": "Noguinet",
+   "cuenca_de": "Río Soto",
+   "nivel": "muy intensa"
+  },
+  "Rio de los Sauces": {
+   "km": 15.7,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Rio De Los Sauces",
+   "nivel": "intensa"
+  },
+  "Cruz de Caña": {
+   "km": 29.8,
+   "max_dbz": 66,
+   "tope_km": 17.0,
+   "cuenca_de": "Río San Guillermo",
    "nivel": "muy intensa"
   },
   "Potrero de Garay": {
-   "km": 13.0,
-   "max_dbz": 63,
-   "tope_km": 13.5,
-   "cuenca_de": "Rio San Pedro",
+   "km": 5.9,
+   "max_dbz": 64,
+   "tope_km": 16.4,
+   "cuenca_de": "Arroyo Potrerillo",
    "nivel": "muy intensa"
   },
-  "Cañada del Sauce": {
-   "km": 23.9,
-   "max_dbz": 49,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "intensa"
+  "Bañado de Soto": {
+   "km": 60.4,
+   "max_dbz": 66,
+   "tope_km": 17.0,
+   "cuenca_de": "San Guillermo De Soto",
+   "nivel": "muy intensa"
   },
   "El Corcovado el Torreon": {
-   "km": 25.3,
-   "max_dbz": 52,
-   "tope_km": 12.9,
+   "km": 17.8,
+   "max_dbz": 49,
+   "tope_km": 10.6,
    "cuenca_de": "Rio Santa Rosa",
+   "nivel": "intensa"
+  },
+  "Mayu Sumaj": {
+   "km": 18.5,
+   "max_dbz": 51,
+   "tope_km": 14.7,
+   "cuenca_de": "Rio San Antonio",
    "nivel": "intensa"
   },
   "Santa Mónica": {
-   "km": 10.4,
-   "max_dbz": 52,
-   "tope_km": 12.9,
-   "cuenca_de": "Río Santa Rosa",
-   "nivel": "intensa"
-  },
-  "Villa la Rivera": {
-   "km": 39.3,
+   "km": 2.1,
    "max_dbz": 49,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio Quillinzo",
+   "tope_km": 10.6,
    "nivel": "intensa"
   },
-  "Tala Cañada": {
-   "km": 3.1,
-   "max_dbz": 60,
-   "tope_km": 17.0,
-   "nivel": "muy intensa"
+  "Tala Huasi": {
+   "km": 16.2,
+   "max_dbz": 51,
+   "tope_km": 14.7,
+   "cuenca_de": "Rio San Antonio",
+   "nivel": "intensa"
+  },
+  "Paso Cabral": {
+   "km": 30.5,
+   "max_dbz": 51,
+   "tope_km": 7.0,
+   "cuenca_de": "Río de la Cruz",
+   "nivel": "intensa"
   },
   "Paso del Río Seco": {
-   "km": 1.0,
-   "max_dbz": 53,
-   "tope_km": 8.8,
+   "km": 4.3,
+   "max_dbz": 51,
+   "tope_km": 6.4,
    "nivel": "intensa"
   },
   "El Corcovado": {
-   "km": 23.9,
-   "max_dbz": 52,
-   "tope_km": 12.9,
+   "km": 16.0,
+   "max_dbz": 49,
+   "tope_km": 10.6,
    "cuenca_de": "Rio Santa Rosa",
    "nivel": "intensa"
   },
-  "San Miguel de los Ríos": {
-   "km": 3.8,
-   "max_dbz": 52,
-   "tope_km": 12.9,
-   "nivel": "intensa"
-  },
   "Santa Rita": {
-   "km": 36.5,
-   "max_dbz": 49,
+   "km": 24.9,
+   "max_dbz": 55,
    "tope_km": 7.6,
    "cuenca_de": "Río Cuarto (Chocancharava)",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "La Boca del Río": {
-   "km": 27.9,
-   "max_dbz": 63,
-   "tope_km": 13.5,
+   "km": 18.6,
+   "max_dbz": 64,
+   "tope_km": 16.4,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 19.4,
-   "max_dbz": 63,
-   "tope_km": 13.5,
+   "km": 9.5,
+   "max_dbz": 64,
+   "tope_km": 16.4,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
-  "San Geronimo": {
-   "km": 1.6,
-   "max_dbz": 60,
-   "tope_km": 17.0,
+  "Villa Ciudad de America": {
+   "km": 6.3,
+   "max_dbz": 64,
+   "tope_km": 16.4,
+   "cuenca_de": "Embalse Los Molinos",
    "nivel": "muy intensa"
   }
  },
- "minutos": 13
+ "minutos": 19
 }
