@@ -1,73 +1,130 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 03:45",
+ "consultado": "2026-12-22 04:01",
  "radar": "RMA1",
- "observacion": "2026-12-22 03:30",
+ "observacion": "2026-12-22 03:48",
  "nucleos": [
   {
-   "lat": -31.423,
-   "lon": -64.6976,
+   "lat": -31.3509,
+   "lon": -64.4501,
    "dbz": 53,
    "max_dbz": 65,
+   "tope_km": 15.8
+  },
+  {
+   "lat": -31.0076,
+   "lon": -63.7939,
+   "dbz": 53,
+   "max_dbz": 63,
    "tope_km": 16.4
   },
   {
-   "lat": -32.2215,
-   "lon": -64.676,
+   "lat": -32.2573,
+   "lon": -64.4609,
    "dbz": 51,
-   "max_dbz": 62,
-   "tope_km": null
+   "max_dbz": 57,
+   "tope_km": 7.6
   },
   {
-   "lat": -31.0619,
-   "lon": -63.9445,
-   "dbz": 51,
-   "max_dbz": 61,
-   "tope_km": 14.1
+   "lat": -31.7468,
+   "lon": -65.0741,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 11.1
   },
   {
-   "lat": -31.5851,
-   "lon": -64.7191,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 12.3
+   "lat": -31.4681,
+   "lon": -64.7621,
+   "dbz": 49,
+   "max_dbz": 55,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.9083,
+   "lon": -65.4829,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -31.387,
+   "lon": -64.3856,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {
-  "SanAntonio_CPaz": {
-   "nucleos": 2,
+  "Cosquin": {
+   "nucleos": 1,
    "max_dbz": 65
+  },
+  "SanAntonio_CPaz": {
+   "nucleos": 1,
+   "max_dbz": 55
   }
  },
  "localidades": {
   "Villa Carlos Paz": {
-   "km": 19.3,
-   "max_dbz": 65,
-   "tope_km": 16.4,
+   "km": 26.2,
+   "max_dbz": 55,
+   "tope_km": 10.0,
    "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
   "Cuesta Blanca": {
-   "km": 12.1,
-   "max_dbz": 65,
-   "tope_km": 16.4,
+   "km": 16.5,
+   "max_dbz": 55,
+   "tope_km": 10.0,
    "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
   "Mayu Sumaj": {
-   "km": 14.8,
-   "max_dbz": 65,
-   "tope_km": 16.4,
+   "km": 20.3,
+   "max_dbz": 55,
+   "tope_km": 10.0,
    "cuenca_de": "Rio San Antonio",
    "nivel": "muy intensa"
   },
   "Tala Huasi": {
-   "km": 13.4,
-   "max_dbz": 65,
-   "tope_km": 16.4,
+   "km": 18.2,
+   "max_dbz": 55,
+   "tope_km": 10.0,
    "cuenca_de": "Rio San Antonio",
+   "nivel": "muy intensa"
+  },
+  "San Roque": {
+   "km": 1.1,
+   "max_dbz": 65,
+   "tope_km": 15.8,
+   "nivel": "muy intensa"
+  },
+  "Altautina": {
+   "km": 9.8,
+   "max_dbz": 53,
+   "tope_km": 11.1,
+   "cuenca_de": "Arroyo de Altautina",
+   "nivel": "intensa"
+  },
+  "La Cortadera": {
+   "km": 28.0,
+   "max_dbz": 53,
+   "tope_km": 11.1,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Bialet Masse": {
+   "km": 4.2,
+   "max_dbz": 65,
+   "tope_km": 15.8,
+   "nivel": "muy intensa"
+  },
+  "Villa Parque Siquiman": {
+   "km": 2.8,
+   "max_dbz": 65,
+   "tope_km": 15.8,
    "nivel": "muy intensa"
   }
  },
- "minutos": 16
+ "minutos": 13
 }
