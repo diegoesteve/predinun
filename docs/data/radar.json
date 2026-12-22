@@ -1,125 +1,224 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 00:31",
+ "consultado": "2026-12-22 00:45",
  "radar": "RMA1",
- "observacion": "2026-12-22 00:20",
+ "observacion": "2026-12-22 00:29",
  "nucleos": [
   {
-   "lat": -32.6316,
+   "lat": -31.63,
    "lon": -65.4614,
-   "dbz": 53,
-   "max_dbz": 61,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -31.1252,
-   "lon": -63.9122,
    "dbz": 52,
-   "max_dbz": 52,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
-  },
-  {
-   "lat": -31.7468,
-   "lon": -64.8374,
-   "dbz": 51,
-   "max_dbz": 62,
+   "max_dbz": 63,
    "tope_km": 17.0
   },
   {
-   "lat": -32.7293,
-   "lon": -64.6438,
+   "lat": -32.6582,
+   "lon": -65.2893,
+   "dbz": 52,
+   "max_dbz": 58,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -31.7468,
+   "lon": -64.7729,
+   "dbz": 51,
+   "max_dbz": 63,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.5604,
+   "lon": -64.8804,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -31.0166,
+   "lon": -63.9122,
    "dbz": 51,
    "max_dbz": 56,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -31.3058,
-   "lon": -63.7831,
-   "dbz": 51,
-   "max_dbz": 51,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -31.1884,
-   "lon": -63.8369,
-   "dbz": 50,
-   "max_dbz": 55,
    "tope_km": 5.9,
    "descartado": "tope bajo (5.9 km)"
   },
   {
-   "lat": -32.5871,
-   "lon": -64.9665,
-   "dbz": 50,
+   "lat": -32.7027,
+   "lon": -64.8697,
+   "dbz": 51,
    "max_dbz": 56,
-   "tope_km": 13.5
+   "tope_km": 10.6
   },
   {
-   "lat": -32.8536,
-   "lon": -64.2565,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -32.1947,
-   "lon": -64.7836,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 12.9
+   "lat": -31.3238,
+   "lon": -63.7508,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
    "lat": -32.6227,
-   "lon": -64.7083,
-   "dbz": 47,
-   "max_dbz": 47,
-   "tope_km": 9.4
+   "lon": -64.6545,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.7828,
+   "lon": -64.0305,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 3.5,
+   "descartado": "tope bajo (3.5 km)"
+  },
+  {
+   "lat": -32.1947,
+   "lon": -64.3533,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 8.8
+  },
+  {
+   "lat": -31.2065,
+   "lon": -63.7831,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 4.7,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -32.6316,
+   "lon": -65.4614,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -32.8447,
+   "lon": -64.1381,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -32.159,
+   "lon": -64.7513,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 14.7
   },
   {
    "lat": -32.7116,
-   "lon": -64.5362,
+   "lon": -64.2242,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -32.6227,
+   "lon": -64.321,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -32.6404,
+   "lon": -64.7621,
+   "dbz": 48,
+   "max_dbz": 49,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.1322,
+   "lon": -64.6438,
    "dbz": 47,
    "max_dbz": 47,
-   "tope_km": 7.6
+   "tope_km": 14.7
   }
  ],
  "cuencas": {},
  "localidades": {
+  "Alpa Corral": {
+   "km": 4.8,
+   "max_dbz": 49,
+   "tope_km": 12.3,
+   "cuenca_de": "Rio Barrancas",
+   "nivel": "intensa"
+  },
   "Potrero de Garay": {
-   "km": 26.7,
-   "max_dbz": 62,
+   "km": 21.1,
+   "max_dbz": 63,
    "tope_km": 17.0,
    "cuenca_de": "Rio San Pedro",
    "nivel": "muy intensa"
   },
-  "Villa Larca": {
-   "km": 4.3,
-   "max_dbz": 56,
-   "tope_km": 13.5,
+  "Cañada del Sauce": {
+   "km": 30.3,
+   "max_dbz": 59,
+   "tope_km": 14.7,
+   "cuenca_de": "Rio Quillinzo",
    "nivel": "muy intensa"
   },
-  "El Durazno": {
-   "km": 1.9,
-   "max_dbz": 52,
-   "tope_km": 12.9,
-   "cuenca_de": "Río El Durazno",
+  "Amboy": {
+   "km": 7.7,
+   "max_dbz": 47,
+   "tope_km": 14.7,
+   "cuenca_de": "Arroyo Amboy",
    "nivel": "intensa"
   },
+  "Villa la Rivera": {
+   "km": 45.7,
+   "max_dbz": 59,
+   "tope_km": 14.7,
+   "cuenca_de": "Rio Quillinzo",
+   "nivel": "muy intensa"
+  },
+  "Paso del Río Seco": {
+   "km": 27.3,
+   "max_dbz": 49,
+   "tope_km": 12.3,
+   "cuenca_de": "Río de las Barrancas",
+   "nivel": "intensa"
+  },
+  "El Durazno": {
+   "km": 3.1,
+   "max_dbz": 53,
+   "tope_km": 14.7,
+   "nivel": "intensa"
+  },
+  "Villa Amancay": {
+   "km": 9.8,
+   "max_dbz": 47,
+   "tope_km": 14.7,
+   "cuenca_de": "Arroyo Amboy",
+   "nivel": "intensa"
+  },
+  "Santa Rita": {
+   "km": 41.2,
+   "max_dbz": 56,
+   "tope_km": 10.6,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "muy intensa"
+  },
   "La Boca del Río": {
-   "km": 41.5,
-   "max_dbz": 62,
+   "km": 35.7,
+   "max_dbz": 63,
    "tope_km": 17.0,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 32.5,
-   "max_dbz": 62,
+   "km": 26.6,
+   "max_dbz": 63,
    "tope_km": 17.0,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
+  },
+  "Unión de los Rios": {
+   "km": 2.6,
+   "max_dbz": 49,
+   "tope_km": 12.3,
+   "nivel": "intensa"
   }
  },
- "minutos": 11
+ "minutos": 17
 }
