@@ -1,74 +1,79 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 06:30",
+ "consultado": "2026-12-22 06:46",
  "radar": "RMA1",
- "observacion": "2026-12-22 06:14",
+ "observacion": "2026-12-22 06:32",
  "nucleos": [
   {
-   "lat": -31.7828,
-   "lon": -64.8482,
+   "lat": -32.1322,
+   "lon": -64.5039,
    "dbz": 52,
-   "max_dbz": 61,
-   "tope_km": 17.0
+   "max_dbz": 58,
+   "tope_km": 6.4
   },
   {
-   "lat": -32.0874,
-   "lon": -64.7298,
-   "dbz": 51,
+   "lat": -31.7917,
+   "lon": -64.6868,
+   "dbz": 52,
    "max_dbz": 64,
-   "tope_km": 11.1
+   "tope_km": 11.7
+  },
+  {
+   "lat": -31.9263,
+   "lon": -64.6007,
+   "dbz": 49,
+   "max_dbz": 55,
+   "tope_km": 10.6
   }
  ],
  "cuencas": {},
  "localidades": {
+  "Los Reartes": {
+   "km": 2.2,
+   "max_dbz": 55,
+   "tope_km": 10.6,
+   "cuenca_de": "Rio De Los Reartes",
+   "nivel": "muy intensa"
+  },
   "Potrero de Garay": {
-   "km": 26.6,
-   "max_dbz": 61,
-   "tope_km": 17.0,
+   "km": 11.6,
+   "max_dbz": 64,
+   "tope_km": 11.7,
    "cuenca_de": "Rio San Pedro",
    "nivel": "muy intensa"
   },
   "El Corcovado el Torreon": {
-   "km": 22.0,
-   "max_dbz": 64,
-   "tope_km": 11.1,
-   "cuenca_de": "Rio Santa Rosa",
-   "nivel": "muy intensa"
-  },
-  "Santa Mónica": {
-   "km": 11.4,
-   "max_dbz": 64,
-   "tope_km": 11.1,
-   "cuenca_de": "Río Santa Rosa",
+   "km": 1.6,
+   "max_dbz": 58,
+   "tope_km": 6.4,
    "nivel": "muy intensa"
   },
   "El Corcovado": {
-   "km": 21.3,
-   "max_dbz": 64,
-   "tope_km": 11.1,
-   "cuenca_de": "Rio Santa Rosa",
+   "km": 0.5,
+   "max_dbz": 58,
+   "tope_km": 6.4,
+   "nivel": "muy intensa"
+  },
+  "Capilla Vieja": {
+   "km": 0.3,
+   "max_dbz": 55,
+   "tope_km": 10.6,
    "nivel": "muy intensa"
   },
   "La Boca del Río": {
-   "km": 41.6,
-   "max_dbz": 61,
-   "tope_km": 17.0,
+   "km": 26.5,
+   "max_dbz": 64,
+   "tope_km": 11.7,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 32.8,
-   "max_dbz": 61,
-   "tope_km": 17.0,
-   "cuenca_de": "Río de los Molinos",
-   "nivel": "muy intensa"
-  },
-  "Villa Yacanto": {
-   "km": 1.8,
+   "km": 17.5,
    "max_dbz": 64,
-   "tope_km": 11.1,
+   "tope_km": 11.7,
+   "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 14
 }
