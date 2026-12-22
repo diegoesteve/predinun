@@ -1,124 +1,74 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 03:00",
+ "consultado": "2026-12-22 03:11",
  "radar": "RMA1",
- "observacion": "2026-12-22 02:44",
+ "observacion": "2026-12-22 02:53",
  "nucleos": [
   {
-   "lat": -31.1704,
-   "lon": -64.3103,
-   "dbz": 52,
-   "max_dbz": 66,
-   "tope_km": 17.0
+   "lat": -32.3108,
+   "lon": -65.1064,
+   "dbz": 53,
+   "max_dbz": 62,
+   "tope_km": 14.1
   },
   {
-   "lat": -31.684,
-   "lon": -65.1602,
-   "dbz": 52,
-   "max_dbz": 64,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -31.5581,
-   "lon": -63.8261,
-   "dbz": 52,
-   "max_dbz": 63,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -32.3287,
-   "lon": -65.2462,
+   "lat": -31.1161,
+   "lon": -64.2242,
    "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": 11.7
+   "max_dbz": 63,
+   "tope_km": 15.2
   },
   {
-   "lat": -31.9621,
-   "lon": -65.1817,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 11.1
-  },
-  {
-   "lat": -31.6031,
+   "lat": -31.5941,
    "lon": -65.0203,
-   "dbz": 46,
-   "max_dbz": 46,
+   "dbz": 51,
+   "max_dbz": 67,
    "tope_km": 17.0
+  },
+  {
+   "lat": -31.675,
+   "lon": -63.7293,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 12.3
   }
  ],
- "cuencas": {
-  "SierrasChicas": {
-   "nucleos": 1,
-   "max_dbz": 66
-  }
- },
+ "cuencas": {},
  "localidades": {
-  "Rio Ceballos": {
-   "km": 2.0,
-   "max_dbz": 66,
-   "tope_km": 17.0,
-   "nivel": "muy intensa"
-  },
-  "Unquillo": {
-   "km": 5.0,
-   "max_dbz": 66,
-   "tope_km": 17.0,
-   "cuenca_de": "Rio Ceballos",
-   "nivel": "muy intensa"
-  },
-  "Salsipuedes": {
-   "km": 4.2,
-   "max_dbz": 66,
-   "tope_km": 17.0,
-   "nivel": "muy intensa"
-  },
   "Villa Dolores": {
-   "km": 2.4,
-   "max_dbz": 52,
-   "tope_km": 11.1,
-   "nivel": "intensa"
+   "km": 38.4,
+   "max_dbz": 67,
+   "tope_km": 17.0,
+   "cuenca_de": "Arroyo De Las Tapias",
+   "nivel": "muy intensa"
   },
   "San Lorenzo": {
-   "km": 6.6,
-   "max_dbz": 46,
+   "km": 7.6,
+   "max_dbz": 67,
    "tope_km": 17.0,
    "cuenca_de": "Río Panaholma",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Panaholma": {
-   "km": 3.2,
-   "max_dbz": 46,
+   "km": 3.5,
+   "max_dbz": 67,
    "tope_km": 17.0,
-   "cuenca_de": "Río Panaholma",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
   "Mina Clavero": {
-   "km": 14.7,
-   "max_dbz": 46,
+   "km": 15.7,
+   "max_dbz": 67,
    "tope_km": 17.0,
    "cuenca_de": "Panaholma",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   },
-  "Villa Benegas": {
-   "km": 4.5,
-   "max_dbz": 46,
-   "tope_km": 17.0,
-   "nivel": "intensa"
-  },
-  "Los Cajones": {
-   "km": 20.4,
-   "max_dbz": 52,
-   "tope_km": 11.1,
+  "General Paz": {
+   "km": 8.0,
+   "max_dbz": 63,
+   "tope_km": 15.2,
    "cuenca_de": "sin nombre",
-   "nivel": "intensa"
-  },
-  "Villa Sarmiento": {
-   "km": 3.5,
-   "max_dbz": 52,
-   "tope_km": 11.1,
-   "nivel": "intensa"
+   "nivel": "muy intensa"
   }
  },
- "minutos": 16
+ "minutos": 18
 }
