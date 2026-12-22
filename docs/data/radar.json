@@ -1,32 +1,59 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 21:16",
+ "consultado": "2026-12-21 21:34",
  "radar": "RMA1",
- "observacion": "2026-12-21 20:58",
+ "observacion": "2026-12-21 21:16",
  "nucleos": [
   {
-   "lat": -32.1322,
-   "lon": -64.1381,
-   "dbz": 53,
-   "max_dbz": 62,
+   "lat": -32.4802,
+   "lon": -65.0203,
+   "dbz": 52,
+   "max_dbz": 60,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -32.0785,
+   "lon": -63.9445,
+   "dbz": 52,
+   "max_dbz": 61,
    "tope_km": 17.0
   },
   {
-   "lat": -32.4624,
-   "lon": -65.1386,
-   "dbz": 50,
+   "lat": -32.9423,
+   "lon": -65.4183,
+   "dbz": 48,
    "max_dbz": 52,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -32.5782,
+   "lon": -64.945,
+   "dbz": 48,
+   "max_dbz": 51,
    "tope_km": 10.0
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Rio Tercero": {
-   "km": 4.4,
-   "max_dbz": 62,
-   "tope_km": 17.0,
+  "Tilisarao": {
+   "km": 24.6,
+   "max_dbz": 52,
+   "tope_km": 7.6,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "Cortaderas": {
+   "km": 2.6,
+   "max_dbz": 60,
+   "tope_km": 9.4,
    "nivel": "muy intensa"
+  },
+  "Naschel": {
+   "km": 4.3,
+   "max_dbz": 52,
+   "tope_km": 7.6,
+   "nivel": "intensa"
   }
  },
- "minutos": 17
+ "minutos": 18
 }
