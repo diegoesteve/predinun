@@ -1,47 +1,54 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 21:46",
+ "consultado": "2026-12-21 22:00",
  "radar": "RMA1",
- "observacion": "2026-12-21 21:28",
+ "observacion": "2026-12-21 21:46",
  "nucleos": [
   {
-   "lat": -32.0427,
-   "lon": -63.9122,
+   "lat": -33.0485,
+   "lon": -65.0526,
+   "dbz": 53,
+   "max_dbz": 62,
+   "tope_km": 11.1
+  },
+  {
+   "lat": -33.2519,
+   "lon": -64.8267,
    "dbz": 52,
-   "max_dbz": 66,
-   "tope_km": 17.0
+   "max_dbz": 58,
+   "tope_km": 10.0
   },
   {
-   "lat": -32.96,
-   "lon": -65.3108,
-   "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -32.7471,
-   "lon": -65.5259,
-   "dbz": 50,
-   "max_dbz": 54,
+   "lat": -32.9688,
+   "lon": -65.0095,
+   "dbz": 51,
+   "max_dbz": 57,
    "tope_km": 10.6
   },
   {
-   "lat": -32.1947,
-   "lon": -63.9337,
-   "dbz": 48,
-   "max_dbz": 51,
-   "tope_km": 14.1
+   "lat": -31.9532,
+   "lon": -63.7293,
+   "dbz": 51,
+   "max_dbz": 63,
+   "tope_km": 17.0
   }
  ],
  "cuencas": {},
  "localidades": {
   "Tilisarao": {
-   "km": 22.9,
-   "max_dbz": 50,
-   "tope_km": 8.8,
+   "km": 38.2,
+   "max_dbz": 62,
+   "tope_km": 11.1,
    "cuenca_de": "sin nombre",
-   "nivel": "intensa"
+   "nivel": "muy intensa"
+  },
+  "Santa Rita": {
+   "km": 46.7,
+   "max_dbz": 57,
+   "tope_km": 10.6,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 14
 }
