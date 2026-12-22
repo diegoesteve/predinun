@@ -1,231 +1,141 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 01:15",
+ "consultado": "2026-12-22 01:32",
  "radar": "RMA1",
- "observacion": "2026-12-22 01:05",
+ "observacion": "2026-12-22 01:14",
  "nucleos": [
   {
-   "lat": -31.63,
-   "lon": -64.4178,
-   "dbz": 53,
-   "max_dbz": 64,
+   "lat": -31.6031,
+   "lon": -64.3425,
+   "dbz": 52,
+   "max_dbz": 69,
+   "tope_km": 15.8
+  },
+  {
+   "lat": -31.432,
+   "lon": -65.0956,
+   "dbz": 51,
+   "max_dbz": 66,
    "tope_km": 17.0
   },
   {
-   "lat": -32.0696,
-   "lon": -64.4501,
-   "dbz": 52,
+   "lat": -32.5515,
+   "lon": -64.3103,
+   "dbz": 51,
+   "max_dbz": 55,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -32.4624,
+   "lon": -64.4286,
+   "dbz": 50,
    "max_dbz": 58,
    "tope_km": 9.4
   },
   {
-   "lat": -31.441,
-   "lon": -65.1602,
-   "dbz": 51,
-   "max_dbz": 64,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -32.7826,
-   "lon": -64.9665,
-   "dbz": 51,
-   "max_dbz": 54,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -32.7471,
-   "lon": -65.2462,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -32.5426,
-   "lon": -64.009,
-   "dbz": 51,
-   "max_dbz": 55,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -32.4981,
-   "lon": -64.59,
+   "lat": -31.9352,
+   "lon": -64.1919,
    "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 12.9
-  },
-  {
-   "lat": -32.6138,
-   "lon": -64.5039,
-   "dbz": 49,
-   "max_dbz": 53,
+   "max_dbz": 58,
    "tope_km": 8.8
   },
   {
-   "lat": -32.7648,
-   "lon": -64.4501,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -31.693,
-   "lon": -65.2893,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -31.989,
-   "lon": -64.9988,
-   "dbz": 49,
-   "max_dbz": 56,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -32.5782,
-   "lon": -64.321,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -32.5337,
-   "lon": -63.7939,
+   "lat": -31.9083,
+   "lon": -64.9342,
    "dbz": 49,
    "max_dbz": 55,
-   "tope_km": 8.8
+   "tope_km": 14.7
   },
   {
-   "lat": -31.657,
-   "lon": -65.1817,
-   "dbz": 48,
-   "max_dbz": 52,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -31.8994,
-   "lon": -65.1494,
+   "lat": -32.0785,
+   "lon": -64.8697,
    "dbz": 48,
    "max_dbz": 51,
-   "tope_km": 12.9
+   "tope_km": 12.3
   },
   {
-   "lat": -32.5515,
-   "lon": -64.4178,
+   "lat": -32.7915,
+   "lon": -64.8804,
    "dbz": 48,
-   "max_dbz": 49,
+   "max_dbz": 51,
    "tope_km": 8.8
   }
  ],
  "cuencas": {},
  "localidades": {
-  "La Cruz": {
-   "km": 19.4,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "cuenca_de": "Río de la Cruz",
-   "nivel": "muy intensa"
-  },
   "San Carlos Minas": {
-   "km": 27.9,
-   "max_dbz": 64,
+   "km": 26.6,
+   "max_dbz": 66,
    "tope_km": 17.0,
    "cuenca_de": "Jaime",
    "nivel": "muy intensa"
   },
-  "Rio de los Sauces": {
-   "km": 3.5,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "nivel": "muy intensa"
-  },
-  "Alta Gracia": {
-   "km": 2.1,
-   "max_dbz": 64,
-   "tope_km": 17.0,
-   "cuenca_de": "Arroyo Falda del Carmen",
-   "nivel": "muy intensa"
-  },
   "Salsacate": {
-   "km": 14.6,
-   "max_dbz": 64,
+   "km": 11.9,
+   "max_dbz": 66,
    "tope_km": 17.0,
    "cuenca_de": "Arroyo Salsacate",
    "nivel": "muy intensa"
   },
   "Villa Dolores": {
-   "km": 20.9,
-   "max_dbz": 56,
-   "tope_km": 17.0,
-   "cuenca_de": "Rio De Los Sauces",
+   "km": 19.5,
+   "max_dbz": 55,
+   "tope_km": 14.7,
+   "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Tilisarao": {
-   "km": 3.6,
-   "max_dbz": 59,
-   "tope_km": 9.4,
+  "Las Rabonas": {
+   "km": 5.3,
+   "max_dbz": 55,
+   "tope_km": 14.7,
+   "cuenca_de": "Las Rabonas",
    "nivel": "muy intensa"
   },
-  "Sauce Arriba": {
-   "km": 2.1,
+  "El Durazno": {
+   "km": 11.7,
    "max_dbz": 51,
-   "tope_km": 12.9,
-   "cuenca_de": "sin nombre",
+   "tope_km": 12.3,
+   "cuenca_de": "Arroyo Sombra de Toro",
    "nivel": "intensa"
   },
-  "Chuchiras": {
-   "km": 7.8,
-   "max_dbz": 56,
+  "Villa Parque Santa Ana": {
+   "km": 2.1,
+   "max_dbz": 69,
+   "tope_km": 15.8,
+   "nivel": "muy intensa"
+  },
+  "Santa Rita": {
+   "km": 37.2,
+   "max_dbz": 51,
+   "tope_km": 8.8,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
+   "nivel": "intensa"
+  },
+  "Mussi": {
+   "km": 3.2,
+   "max_dbz": 66,
    "tope_km": 17.0,
-   "cuenca_de": "Arroyo Chuchiras",
    "nivel": "muy intensa"
   },
-  "Paso Cabral": {
-   "km": 12.6,
-   "max_dbz": 55,
-   "tope_km": 12.9,
-   "cuenca_de": "Río de la Cruz",
-   "nivel": "muy intensa"
-  },
-  "Las Bajadas": {
-   "km": 9.2,
+  "Berrotaran": {
+   "km": 4.7,
    "max_dbz": 58,
    "tope_km": 9.4,
-   "cuenca_de": "Arroyo Soconcho",
    "nivel": "muy intensa"
-  },
-  "Pueblito": {
-   "km": 5.2,
-   "max_dbz": 56,
-   "tope_km": 17.0,
-   "cuenca_de": "Arroyo Hondo",
-   "nivel": "muy intensa"
-  },
-  "San Javier": {
-   "km": 2.2,
-   "max_dbz": 56,
-   "tope_km": 17.0,
-   "nivel": "muy intensa"
-  },
-  "Concarán": {
-   "km": 24.8,
-   "max_dbz": 59,
-   "tope_km": 9.4,
-   "cuenca_de": "sin nombre",
-   "nivel": "muy intensa"
-  },
-  "Elena": {
-   "km": 3.3,
-   "max_dbz": 49,
-   "tope_km": 8.8,
-   "nivel": "intensa"
   },
   "Villa del Prado": {
-   "km": 3.4,
-   "max_dbz": 64,
-   "tope_km": 17.0,
+   "km": 4.4,
+   "max_dbz": 69,
+   "tope_km": 15.8,
+   "nivel": "muy intensa"
+  },
+  "Las Peñas Sud": {
+   "km": 22.8,
+   "max_dbz": 55,
+   "tope_km": 10.6,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   }
  },
- "minutos": 10
+ "minutos": 18
 }
