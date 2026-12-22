@@ -1,120 +1,120 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 00:00",
+ "consultado": "2026-12-22 00:15",
  "radar": "RMA1",
- "observacion": "2026-12-21 23:43",
+ "observacion": "2026-12-22 00:01",
  "nucleos": [
   {
-   "lat": -31.396,
-   "lon": -63.923,
+   "lat": -31.8635,
+   "lon": -64.9773,
    "dbz": 52,
-   "max_dbz": 61,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -33.1547,
-   "lon": -64.9665,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 11.7
-  },
-  {
-   "lat": -31.8814,
-   "lon": -65.0956,
-   "dbz": 52,
-   "max_dbz": 61,
+   "max_dbz": 62,
    "tope_km": 17.0
   },
   {
-   "lat": -32.7204,
-   "lon": -63.7724,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -32.2483,
-   "lon": -65.0311,
-   "dbz": 50,
-   "max_dbz": 54,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -32.6938,
-   "lon": -65.3108,
-   "dbz": 50,
-   "max_dbz": 50,
-   "tope_km": 7.6
-  },
-  {
-   "lat": -32.0696,
-   "lon": -65.0741,
-   "dbz": 50,
-   "max_dbz": 53,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -31.6031,
-   "lon": -63.7616,
-   "dbz": 49,
-   "max_dbz": 55,
-   "tope_km": 2.3,
-   "descartado": "tope bajo (2.3 km)"
-  },
-  {
-   "lat": -33.4107,
-   "lon": -64.7513,
-   "dbz": 49,
-   "max_dbz": 53,
+   "lat": -32.6582,
+   "lon": -65.1279,
+   "dbz": 52,
+   "max_dbz": 57,
    "tope_km": 11.1
+  },
+  {
+   "lat": -32.1858,
+   "lon": -64.8912,
+   "dbz": 50,
+   "max_dbz": 58,
+   "tope_km": 14.1
+  },
+  {
+   "lat": -31.2878,
+   "lon": -63.8369,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 4.7,
+   "descartado": "tope bajo (4.7 km)"
+  },
+  {
+   "lat": -32.8713,
+   "lon": -64.4394,
+   "dbz": 50,
+   "max_dbz": 56,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.405,
+   "lon": -63.7508,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 12.3
+  },
+  {
+   "lat": -32.4981,
+   "lon": -64.9235,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -32.756,
+   "lon": -64.7298,
+   "dbz": 49,
+   "max_dbz": 52,
+   "tope_km": 8.2
   }
  ],
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 6.3,
-   "max_dbz": 61,
+   "km": 16.7,
+   "max_dbz": 62,
    "tope_km": 17.0,
    "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "La Paz": {
-   "km": 3.7,
+  "Cortaderas": {
+   "km": 6.3,
    "max_dbz": 54,
-   "tope_km": 9.4,
-   "nivel": "intensa"
-  },
-  "Conlara": {
-   "km": 15.4,
-   "max_dbz": 53,
-   "tope_km": 9.4,
+   "tope_km": 7.0,
    "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "La Poblacion": {
-   "km": 4.9,
-   "max_dbz": 53,
-   "tope_km": 9.4,
+  "Las Rabonas": {
+   "km": 0.6,
+   "max_dbz": 62,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
+  },
+  "Las Calles": {
+   "km": 4.2,
+   "max_dbz": 62,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
+  },
+  "Santa Rita": {
+   "km": 27.2,
+   "max_dbz": 52,
+   "tope_km": 8.2,
+   "cuenca_de": "Río Cuarto (Chocancharava)",
    "nivel": "intensa"
   },
-  "Paraje las Chacras": {
-   "km": 0.8,
-   "max_dbz": 54,
-   "tope_km": 9.4,
-   "nivel": "intensa"
+  "Los Hornillos": {
+   "km": 4.5,
+   "max_dbz": 62,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
   },
-  "Loma Bola": {
-   "km": 3.9,
-   "max_dbz": 54,
-   "tope_km": 9.4,
-   "nivel": "intensa"
+  "Dos Arroyos": {
+   "km": 2.5,
+   "max_dbz": 62,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
   },
-  "Achiras": {
-   "km": 2.7,
-   "max_dbz": 58,
-   "tope_km": 11.7,
+  "El Pantanillo": {
+   "km": 1.9,
+   "max_dbz": 62,
+   "tope_km": 17.0,
    "nivel": "muy intensa"
   }
  },
- "minutos": 17
+ "minutos": 14
 }
