@@ -1,247 +1,249 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 09:47",
+ "consultado": "2026-12-22 10:01",
  "radar": "RMA1",
- "observacion": "2026-12-22 09:34",
+ "observacion": "2026-12-22 09:52",
  "nucleos": [
   {
-   "lat": -31.1613,
-   "lon": -64.3318,
-   "dbz": 53,
-   "max_dbz": 61,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.1975,
-   "lon": -64.59,
+   "lat": -32.0158,
+   "lon": -64.278,
    "dbz": 52,
-   "max_dbz": 62,
-   "tope_km": 10.6
-  },
-  {
-   "lat": -31.5491,
-   "lon": -65.2893,
-   "dbz": 52,
-   "max_dbz": 57,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -31.9263,
-   "lon": -64.5039,
-   "dbz": 51,
    "max_dbz": 60,
    "tope_km": 10.0
   },
   {
-   "lat": -31.8366,
-   "lon": -64.8697,
-   "dbz": 51,
-   "max_dbz": 60,
-   "tope_km": 14.7
-  },
-  {
-   "lat": -31.8007,
-   "lon": -65.0848,
-   "dbz": 51,
-   "max_dbz": 54,
+   "lat": -31.2336,
+   "lon": -64.4716,
+   "dbz": 52,
+   "max_dbz": 57,
    "tope_km": 7.6
   },
   {
-   "lat": -31.9711,
-   "lon": -64.8267,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -32.3644,
-   "lon": -64.8482,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -32.4,
-   "lon": -64.7513,
-   "dbz": 49,
-   "max_dbz": 52,
-   "tope_km": 10.0
+   "lat": -31.63,
+   "lon": -65.1602,
+   "dbz": 51,
+   "max_dbz": 60,
+   "tope_km": 13.5
   },
   {
    "lat": -31.8814,
-   "lon": -64.7191,
-   "dbz": 48,
+   "lon": -64.8159,
+   "dbz": 51,
+   "max_dbz": 61,
+   "tope_km": 13.5
+  },
+  {
+   "lat": -31.2065,
+   "lon": -64.278,
+   "dbz": 50,
+   "max_dbz": 57,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -32.3733,
+   "lon": -64.8267,
+   "dbz": 50,
+   "max_dbz": 58,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.5761,
+   "lon": -65.2139,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 11.7
+  },
+  {
+   "lat": -32.159,
+   "lon": -65.257,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -32.3555,
+   "lon": -65.0203,
+   "dbz": 49,
+   "max_dbz": 54,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -30.772,
+   "lon": -63.8477,
+   "dbz": 49,
    "max_dbz": 52,
-   "tope_km": 11.1
+   "tope_km": 6.4
+  },
+  {
+   "lat": -31.9621,
+   "lon": -64.4178,
+   "dbz": 49,
+   "max_dbz": 49,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -31.1975,
+   "lon": -64.1381,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 7.0
   }
  ],
  "cuencas": {
-  "SierrasChicas": {
-   "nucleos": 1,
-   "max_dbz": 61
-  },
   "Cosquin": {
    "nucleos": 1,
-   "max_dbz": 62
+   "max_dbz": 57
   }
  },
  "localidades": {
-  "Rio Ceballos": {
-   "km": 0.5,
-   "max_dbz": 61,
-   "tope_km": 10.6,
+  "Cordoba": {
+   "km": 17.9,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "cuenca_de": "Canal",
    "nivel": "muy intensa"
   },
-  "Unquillo": {
-   "km": 6.6,
-   "max_dbz": 61,
-   "tope_km": 10.6,
-   "cuenca_de": "Rio Ceballos",
+  "Cosquin": {
+   "km": 1.1,
+   "max_dbz": 57,
+   "tope_km": 7.6,
    "nivel": "muy intensa"
   },
-  "Salsipuedes": {
-   "km": 4.5,
-   "max_dbz": 61,
-   "tope_km": 10.6,
-   "nivel": "muy intensa"
-  },
-  "Los Reartes": {
-   "km": 10.8,
-   "max_dbz": 52,
-   "tope_km": 11.1,
-   "cuenca_de": "Río del Medio",
+  "San Carlos Minas": {
+   "km": 43.6,
+   "max_dbz": 54,
+   "tope_km": 11.7,
+   "cuenca_de": "Jaime",
    "nivel": "intensa"
   },
+  "Salsacate": {
+   "km": 30.4,
+   "max_dbz": 54,
+   "tope_km": 11.7,
+   "cuenca_de": "Arroyo Salsacate",
+   "nivel": "intensa"
+  },
+  "Los Reartes": {
+   "km": 19.9,
+   "max_dbz": 61,
+   "tope_km": 13.5,
+   "cuenca_de": "Río del Medio",
+   "nivel": "muy intensa"
+  },
   "Santa María de Punilla": {
-   "km": 14.5,
-   "max_dbz": 62,
-   "tope_km": 10.6,
+   "km": 3.5,
+   "max_dbz": 57,
+   "tope_km": 7.6,
    "cuenca_de": "Río Cosquín",
    "nivel": "muy intensa"
   },
   "Villa Dolores": {
-   "km": 27.3,
+   "km": 32.8,
    "max_dbz": 60,
-   "tope_km": 14.7,
+   "tope_km": 13.5,
    "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Cañada del Sauce": {
-   "km": 10.3,
-   "max_dbz": 52,
+  "San Agustin": {
+   "km": 4.5,
+   "max_dbz": 49,
    "tope_km": 10.0,
-   "cuenca_de": "Rio Quillinzo",
    "nivel": "intensa"
   },
-  "El Corcovado el Torreon": {
-   "km": 36.2,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio Santa Rosa",
+  "San Lorenzo": {
+   "km": 12.5,
+   "max_dbz": 60,
+   "tope_km": 13.5,
+   "cuenca_de": "Río Panaholma",
    "nivel": "muy intensa"
   },
   "Villa Berna": {
-   "km": 3.7,
-   "max_dbz": 52,
-   "tope_km": 11.1,
-   "nivel": "intensa"
-  },
-  "Nono": {
-   "km": 11.4,
-   "max_dbz": 60,
-   "tope_km": 14.7,
-   "cuenca_de": "Río Chico de Nono",
-   "nivel": "muy intensa"
-  },
-  "Santa Mónica": {
-   "km": 21.0,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Río Santa Rosa",
-   "nivel": "muy intensa"
-  },
-  "Las Calles": {
-   "km": 8.2,
-   "max_dbz": 60,
-   "tope_km": 14.7,
-   "cuenca_de": "Río Chico de Nono",
-   "nivel": "muy intensa"
-  },
-  "Villa la Rivera": {
-   "km": 25.0,
-   "max_dbz": 52,
-   "tope_km": 10.0,
-   "cuenca_de": "Rio Quillinzo",
-   "nivel": "intensa"
-  },
-  "El Sauce": {
-   "km": 4.8,
+   "km": 8.7,
    "max_dbz": 61,
-   "tope_km": 10.6,
+   "tope_km": 13.5,
+   "cuenca_de": "Río del Medio",
    "nivel": "muy intensa"
+  },
+  "Villa de Merlo": {
+   "km": 3.5,
+   "max_dbz": 54,
+   "tope_km": 8.2,
+   "nivel": "intensa"
+  },
+  "La Ramada": {
+   "km": 4.7,
+   "max_dbz": 54,
+   "tope_km": 8.2,
+   "nivel": "intensa"
+  },
+  "Mina Clavero": {
+   "km": 17.3,
+   "max_dbz": 60,
+   "tope_km": 13.5,
+   "cuenca_de": "Panaholma",
+   "nivel": "muy intensa"
+  },
+  "La Cumbrecita": {
+   "km": 3.9,
+   "max_dbz": 61,
+   "tope_km": 13.5,
+   "cuenca_de": "Rio Del Medio",
+   "nivel": "muy intensa"
+  },
+  "Los Molinos": {
+   "km": 11.3,
+   "max_dbz": 49,
+   "tope_km": 10.0,
+   "cuenca_de": "Rio Los Molinos",
+   "nivel": "intensa"
   },
   "San Roque": {
-   "km": 19.4,
-   "max_dbz": 62,
-   "tope_km": 10.6,
+   "km": 11.4,
+   "max_dbz": 57,
+   "tope_km": 7.6,
    "cuenca_de": "Lago San Roque",
    "nivel": "muy intensa"
   },
-  "Altautina": {
-   "km": 7.6,
+  "Cerro de Oro": {
+   "km": 2.7,
    "max_dbz": 54,
-   "tope_km": 7.6,
-   "cuenca_de": "Arroyo de Altautina",
+   "tope_km": 8.2,
    "nivel": "intensa"
   },
-  "El Corcovado": {
-   "km": 34.8,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Rio Santa Rosa",
-   "nivel": "muy intensa"
-  },
-  "Chancaní": {
-   "km": 22.1,
-   "max_dbz": 57,
-   "tope_km": 8.2,
-   "cuenca_de": "Río del Norte (Chancani)",
-   "nivel": "muy intensa"
-  },
-  "La Cortadera": {
-   "km": 28.9,
+  "Santa Rosa del Conlara": {
+   "km": 14.3,
    "max_dbz": 54,
-   "tope_km": 7.6,
+   "tope_km": 8.2,
    "cuenca_de": "sin nombre",
    "nivel": "intensa"
   },
-  "San Miguel de los Ríos": {
-   "km": 7.8,
-   "max_dbz": 55,
-   "tope_km": 6.4,
-   "cuenca_de": "Arroyo Las Socabonas (Las Mesillas)",
-   "nivel": "muy intensa"
+  "Los Romeros": {
+   "km": 4.2,
+   "max_dbz": 54,
+   "tope_km": 10.6,
+   "nivel": "intensa"
   },
   "La Boca del Río": {
-   "km": 12.5,
-   "max_dbz": 60,
-   "tope_km": 10.0,
+   "km": 38.2,
+   "max_dbz": 61,
+   "tope_km": 13.5,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 12.3,
-   "max_dbz": 60,
-   "tope_km": 10.0,
+   "km": 30.4,
+   "max_dbz": 61,
+   "tope_km": 13.5,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
-  "Villa Ciudad Parque los Reartes": {
-   "km": 4.8,
-   "max_dbz": 60,
-   "tope_km": 10.0,
+  "El Gateado": {
+   "km": 20.2,
+   "max_dbz": 57,
+   "tope_km": 7.6,
+   "cuenca_de": "sin nombre",
    "nivel": "muy intensa"
   }
  },
- "minutos": 13
+ "minutos": 9
 }
