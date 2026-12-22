@@ -1,73 +1,79 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 02:30",
+ "consultado": "2026-12-22 02:45",
  "radar": "RMA1",
- "observacion": "2026-12-22 02:17",
+ "observacion": "2026-12-22 02:26",
  "nucleos": [
   {
-   "lat": -31.684,
-   "lon": -64.2134,
-   "dbz": 55,
+   "lat": -31.675,
+   "lon": -64.1812,
+   "dbz": 54,
    "max_dbz": 67,
-   "tope_km": 14.1
+   "tope_km": 13.5
   },
   {
-   "lat": -31.7468,
-   "lon": -65.5259,
+   "lat": -31.5671,
+   "lon": -63.8369,
    "dbz": 52,
-   "max_dbz": 66,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -31.1975,
-   "lon": -64.5362,
-   "dbz": 52,
-   "max_dbz": 66,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -31.6031,
-   "lon": -63.923,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 8.8
-  },
-  {
-   "lat": -31.8097,
-   "lon": -63.7293,
-   "dbz": 49,
-   "max_dbz": 55,
+   "max_dbz": 58,
    "tope_km": 8.2
   },
   {
-   "lat": -31.3058,
-   "lon": -63.8154,
-   "dbz": 49,
-   "max_dbz": 49,
+   "lat": -31.2065,
+   "lon": -64.4824,
+   "dbz": 52,
+   "max_dbz": 67,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -31.7917,
+   "lon": -65.3968,
+   "dbz": 52,
+   "max_dbz": 62,
+   "tope_km": 17.0
+  },
+  {
+   "lat": -32.3911,
+   "lon": -65.4076,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 10.6
+  },
+  {
+   "lat": -31.648,
+   "lon": -63.7939,
+   "dbz": 48,
+   "max_dbz": 50,
    "tope_km": 7.0
   }
  ],
  "cuencas": {
   "Cosquin": {
    "nucleos": 1,
-   "max_dbz": 66
+   "max_dbz": 67
   }
  },
  "localidades": {
+  "Cosquin": {
+   "km": 3.5,
+   "max_dbz": 67,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
+  },
   "Santa María de Punilla": {
-   "km": 10.4,
-   "max_dbz": 66,
+   "km": 6.6,
+   "max_dbz": 67,
    "tope_km": 17.0,
    "cuenca_de": "Río Cosquín",
    "nivel": "muy intensa"
   },
   "San Roque": {
-   "km": 16.8,
-   "max_dbz": 66,
+   "km": 14.4,
+   "max_dbz": 67,
    "tope_km": 17.0,
    "cuenca_de": "Lago San Roque",
    "nivel": "muy intensa"
   }
  },
- "minutos": 13
+ "minutos": 19
 }
