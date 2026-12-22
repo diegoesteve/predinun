@@ -1,18 +1,32 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 21:00",
+ "consultado": "2026-12-21 21:16",
  "radar": "RMA1",
- "observacion": "2026-12-21 20:40",
+ "observacion": "2026-12-21 20:58",
  "nucleos": [
   {
-   "lat": -32.1858,
-   "lon": -64.321,
-   "dbz": 52,
-   "max_dbz": 61,
+   "lat": -32.1322,
+   "lon": -64.1381,
+   "dbz": 53,
+   "max_dbz": 62,
    "tope_km": 17.0
+  },
+  {
+   "lat": -32.4624,
+   "lon": -65.1386,
+   "dbz": 50,
+   "max_dbz": 52,
+   "tope_km": 10.0
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 20
+ "localidades": {
+  "Rio Tercero": {
+   "km": 4.4,
+   "max_dbz": 62,
+   "tope_km": 17.0,
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 17
 }
