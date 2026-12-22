@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22 09:00",
+ "generado": "2026-12-22 11:00",
  "horas": 48,
  "smap_atraso_dias": 2.6,
  "cuencas": [
@@ -20,10 +20,10 @@
      "cuando": "2026-12-24 03:00"
     },
     "ECMWF": {
-     "max_3h_mm": 6.1,
+     "max_3h_mm": 6.5,
      "umbral_mm": 12.3,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-23 06:00"
+     "cuando": "2026-12-24 10:00"
     }
    },
    "ensambles": {
@@ -37,24 +37,14 @@
     "smap_m3m3": 0.138,
     "smap_percentil": 89,
     "smap_fecha": "2026-12-19 22:30 UTC",
+    "estimado_hoy_m3m3": 0.121,
+    "estimado_hoy_percentil": 52,
     "percentil": 89,
     "es_estimado": false,
     "estado": "saturado"
    },
    "agravado_por_suelo": true,
-   "secado": {
-    "dias_atras": 10,
-    "dias_adelante": 7,
-    "et0_ult_mm": 53.3,
-    "et0_ult_normal_mm": 57.1,
-    "et0_ult_pct": 93,
-    "radiacion_ult_pct": 98,
-    "nubosidad_ult_media": 57,
-    "nubosidad_ult_normal": 40,
-    "dias_nublados_ult": 2,
-    "et0_prox_mm": 37.7,
-    "et0_prox_pct": 96
-   }
+   "secado": null
   },
   {
    "cuenca": "Cosquin",
@@ -73,10 +63,10 @@
      "cuando": "2026-12-24 02:00"
     },
     "ECMWF": {
-     "max_3h_mm": 4.8,
+     "max_3h_mm": 6.1,
      "umbral_mm": 10.6,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-23 06:00"
+     "cuando": "2026-12-24 10:00"
     }
    },
    "ensambles": {
@@ -90,8 +80,8 @@
     "smap_m3m3": 0.141,
     "smap_percentil": 90,
     "smap_fecha": "2026-12-19 22:30 UTC",
-    "estimado_hoy_m3m3": 0.128,
-    "estimado_hoy_percentil": 62,
+    "estimado_hoy_m3m3": 0.127,
+    "estimado_hoy_percentil": 60,
     "percentil": 90,
     "es_estimado": false,
     "estado": "saturado"
@@ -145,13 +135,23 @@
     "smap_m3m3": 0.173,
     "smap_percentil": 93,
     "smap_fecha": "2026-12-19 22:30 UTC",
-    "estimado_hoy_m3m3": 0.168,
-    "estimado_hoy_percentil": 87,
     "percentil": 93,
     "es_estimado": false,
     "estado": "saturado"
    },
-   "secado": null
+   "secado": {
+    "dias_atras": 10,
+    "dias_adelante": 7,
+    "et0_ult_mm": 50.1,
+    "et0_ult_normal_mm": 54.0,
+    "et0_ult_pct": 93,
+    "radiacion_ult_pct": 99,
+    "nubosidad_ult_media": 56,
+    "nubosidad_ult_normal": 42,
+    "dias_nublados_ult": 1,
+    "et0_prox_mm": 37.9,
+    "et0_prox_pct": 101
+   }
   },
   {
    "cuenca": "Capital",
@@ -162,12 +162,6 @@
      "umbral_mm": 7.7,
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-24 03:00"
-    },
-    "ICON": {
-     "max_3h_mm": 15.8,
-     "umbral_mm": 11.4,
-     "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-24 02:00"
     },
     "ECMWF": {
      "max_3h_mm": 10.6,
@@ -182,17 +176,18 @@
     "ICON EPS": 0.23
    },
    "nivel": "naranja",
-   "nivel_por_lluvia": "naranja",
+   "nivel_por_lluvia": "amarillo",
    "suelo": {
     "smap_m3m3": 0.198,
     "smap_percentil": 95,
     "smap_fecha": "2026-12-19 22:30 UTC",
-    "estimado_hoy_m3m3": 0.19,
-    "estimado_hoy_percentil": 92,
+    "estimado_hoy_m3m3": 0.189,
+    "estimado_hoy_percentil": 90,
     "percentil": 95,
     "es_estimado": false,
     "estado": "saturado"
    },
+   "agravado_por_suelo": true,
    "secado": {
     "dias_atras": 10,
     "dias_adelante": 7,
