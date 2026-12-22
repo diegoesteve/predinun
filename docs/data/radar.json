@@ -1,72 +1,120 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-21 23:45",
+ "consultado": "2026-12-22 00:00",
  "radar": "RMA1",
- "observacion": "2026-12-21 23:34",
+ "observacion": "2026-12-21 23:43",
  "nucleos": [
   {
-   "lat": -32.7293,
+   "lat": -31.396,
    "lon": -63.923,
-   "dbz": 53,
-   "max_dbz": 65,
-   "tope_km": 10.6
+   "dbz": 52,
+   "max_dbz": 61,
+   "tope_km": 6.4
   },
   {
    "lat": -33.1547,
-   "lon": -65.0633,
-   "dbz": 51,
+   "lon": -64.9665,
+   "dbz": 52,
    "max_dbz": 58,
-   "tope_km": 9.4
+   "tope_km": 11.7
   },
   {
-   "lat": -33.3754,
-   "lon": -64.902,
-   "dbz": 51,
-   "max_dbz": 59,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.9352,
-   "lon": -65.2247,
-   "dbz": 51,
-   "max_dbz": 60,
+   "lat": -31.8814,
+   "lon": -65.0956,
+   "dbz": 52,
+   "max_dbz": 61,
    "tope_km": 17.0
   },
   {
-   "lat": -32.5604,
-   "lon": -65.4721,
+   "lat": -32.7204,
+   "lon": -63.7724,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 8.2
+  },
+  {
+   "lat": -32.2483,
+   "lon": -65.0311,
    "dbz": 50,
    "max_dbz": 54,
    "tope_km": 9.4
   },
   {
-   "lat": -31.387,
-   "lon": -63.923,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 6.4
+   "lat": -32.6938,
+   "lon": -65.3108,
+   "dbz": 50,
+   "max_dbz": 50,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -32.0696,
+   "lon": -65.0741,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 9.4
+  },
+  {
+   "lat": -31.6031,
+   "lon": -63.7616,
+   "dbz": 49,
+   "max_dbz": 55,
+   "tope_km": 2.3,
+   "descartado": "tope bajo (2.3 km)"
+  },
+  {
+   "lat": -33.4107,
+   "lon": -64.7513,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 11.1
   }
  ],
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 4.1,
-   "max_dbz": 60,
+   "km": 6.3,
+   "max_dbz": 61,
    "tope_km": 17.0,
+   "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Los Callejones": {
-   "km": 0.5,
-   "max_dbz": 60,
-   "tope_km": 17.0,
-   "nivel": "muy intensa"
+  "La Paz": {
+   "km": 3.7,
+   "max_dbz": 54,
+   "tope_km": 9.4,
+   "nivel": "intensa"
   },
-  "Villa Sarmiento": {
-   "km": 3.1,
-   "max_dbz": 60,
-   "tope_km": 17.0,
+  "Conlara": {
+   "km": 15.4,
+   "max_dbz": 53,
+   "tope_km": 9.4,
+   "cuenca_de": "sin nombre",
+   "nivel": "intensa"
+  },
+  "La Poblacion": {
+   "km": 4.9,
+   "max_dbz": 53,
+   "tope_km": 9.4,
+   "nivel": "intensa"
+  },
+  "Paraje las Chacras": {
+   "km": 0.8,
+   "max_dbz": 54,
+   "tope_km": 9.4,
+   "nivel": "intensa"
+  },
+  "Loma Bola": {
+   "km": 3.9,
+   "max_dbz": 54,
+   "tope_km": 9.4,
+   "nivel": "intensa"
+  },
+  "Achiras": {
+   "km": 2.7,
+   "max_dbz": 58,
+   "tope_km": 11.7,
    "nivel": "muy intensa"
   }
  },
- "minutos": 11
+ "minutos": 17
 }
