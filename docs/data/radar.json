@@ -1,80 +1,126 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 09:15",
+ "consultado": "2026-12-22 09:30",
  "radar": "RMA1",
- "observacion": "2026-12-22 08:58",
+ "observacion": "2026-12-22 09:16",
  "nucleos": [
   {
-   "lat": -31.4771,
-   "lon": -64.1274,
-   "dbz": 51,
-   "max_dbz": 56,
-   "tope_km": 5.3,
-   "descartado": "tope bajo (5.3 km)"
+   "lat": -31.1071,
+   "lon": -64.4501,
+   "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 8.2
   },
   {
-   "lat": -31.0709,
-   "lon": -64.3425,
+   "lat": -31.0981,
+   "lon": -64.2672,
    "dbz": 50,
+   "max_dbz": 55,
+   "tope_km": 7.0
+  },
+  {
+   "lat": -31.8725,
+   "lon": -64.6438,
+   "dbz": 49,
    "max_dbz": 54,
    "tope_km": 10.0
   },
   {
-   "lat": -30.7538,
-   "lon": -63.7831,
-   "dbz": 49,
-   "max_dbz": 51,
-   "tope_km": 4.1,
-   "descartado": "tope bajo (4.1 km)"
+   "lat": -30.7811,
+   "lon": -63.7616,
+   "dbz": 48,
+   "max_dbz": 48,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   }
  ],
- "cuencas": {},
+ "cuencas": {
+  "Cosquin": {
+   "nucleos": 1,
+   "max_dbz": 55
+  }
+ },
  "localidades": {
-  "Villa Cerro Azul": {
-   "km": 1.3,
+  "Salsipuedes": {
+   "km": 4.9,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "nivel": "muy intensa"
+  },
+  "La Falda": {
+   "km": 4.4,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "nivel": "muy intensa"
+  },
+  "Los Reartes": {
+   "km": 3.9,
    "max_dbz": 54,
    "tope_km": 10.0,
-   "cuenca_de": "Rio San Vicente",
+   "cuenca_de": "Río del Medio",
    "nivel": "intensa"
   },
-  "Agua de Oro": {
-   "km": 4.7,
+  "Santa María de Punilla": {
+   "km": 17.3,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "cuenca_de": "Río Cosquín",
+   "nivel": "muy intensa"
+  },
+  "Valle Hermoso": {
+   "km": 1.5,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "cuenca_de": "Arroyo Vaquerias",
+   "nivel": "muy intensa"
+  },
+  "Casa Grande": {
+   "km": 7.7,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "cuenca_de": "Rio Grande De Punilla",
+   "nivel": "muy intensa"
+  },
+  "San Roque": {
+   "km": 25.4,
+   "max_dbz": 55,
+   "tope_km": 8.2,
+   "cuenca_de": "Lago San Roque",
+   "nivel": "muy intensa"
+  },
+  "General Paz": {
+   "km": 12.5,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "cuenca_de": "sin nombre",
+   "nivel": "muy intensa"
+  },
+  "La Boca del Río": {
+   "km": 22.0,
    "max_dbz": 54,
    "tope_km": 10.0,
+   "cuenca_de": "Río de los Molinos",
    "nivel": "intensa"
   },
-  "Los Molles": {
-   "km": 10.8,
+  "Villa la Merced": {
+   "km": 14.7,
    "max_dbz": 54,
    "tope_km": 10.0,
-   "cuenca_de": "Río San Cristóbal",
-   "nivel": "intensa"
-  },
-  "Colonia Caroya": {
-   "km": 22.9,
-   "max_dbz": 54,
-   "tope_km": 10.0,
-   "cuenca_de": "Río Carnero",
-   "nivel": "intensa"
-  },
-  "San Vicente": {
-   "km": 3.8,
-   "max_dbz": 54,
-   "tope_km": 10.0,
+   "cuenca_de": "Río de los Molinos",
    "nivel": "intensa"
   },
   "Canteras el Sauce": {
-   "km": 3.6,
-   "max_dbz": 54,
-   "tope_km": 10.0,
-   "nivel": "intensa"
+   "km": 4.5,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "nivel": "muy intensa"
   },
   "El Manzano": {
-   "km": 4.2,
-   "max_dbz": 54,
-   "tope_km": 10.0,
-   "nivel": "intensa"
+   "km": 3.6,
+   "max_dbz": 55,
+   "tope_km": 7.0,
+   "nivel": "muy intensa"
   }
  },
- "minutos": 18
+ "minutos": 15
 }
