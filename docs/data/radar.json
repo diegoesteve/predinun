@@ -1,33 +1,80 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 09:01",
+ "consultado": "2026-12-22 09:15",
  "radar": "RMA1",
- "observacion": "2026-12-22 08:48",
+ "observacion": "2026-12-22 08:58",
  "nucleos": [
   {
-   "lat": -31.423,
-   "lon": -64.2457,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
-  },
-  {
-   "lat": -31.441,
-   "lon": -64.009,
-   "dbz": 50,
+   "lat": -31.4771,
+   "lon": -64.1274,
+   "dbz": 51,
    "max_dbz": 56,
-   "tope_km": 7.0
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
   },
   {
-   "lat": -30.7448,
-   "lon": -63.8046,
+   "lat": -31.0709,
+   "lon": -64.3425,
+   "dbz": 50,
+   "max_dbz": 54,
+   "tope_km": 10.0
+  },
+  {
+   "lat": -30.7538,
+   "lon": -63.7831,
    "dbz": 49,
-   "max_dbz": 49,
-   "tope_km": 8.8
+   "max_dbz": 51,
+   "tope_km": 4.1,
+   "descartado": "tope bajo (4.1 km)"
   }
  ],
  "cuencas": {},
- "localidades": {},
- "minutos": 12
+ "localidades": {
+  "Villa Cerro Azul": {
+   "km": 1.3,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "cuenca_de": "Rio San Vicente",
+   "nivel": "intensa"
+  },
+  "Agua de Oro": {
+   "km": 4.7,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "nivel": "intensa"
+  },
+  "Los Molles": {
+   "km": 10.8,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "cuenca_de": "Río San Cristóbal",
+   "nivel": "intensa"
+  },
+  "Colonia Caroya": {
+   "km": 22.9,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "cuenca_de": "Río Carnero",
+   "nivel": "intensa"
+  },
+  "San Vicente": {
+   "km": 3.8,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "nivel": "intensa"
+  },
+  "Canteras el Sauce": {
+   "km": 3.6,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "nivel": "intensa"
+  },
+  "El Manzano": {
+   "km": 4.2,
+   "max_dbz": 54,
+   "tope_km": 10.0,
+   "nivel": "intensa"
+  }
+ },
+ "minutos": 18
 }
