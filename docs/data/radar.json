@@ -1,10 +1,42 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 08:31",
+ "consultado": "2026-12-22 08:45",
  "radar": "RMA1",
- "observacion": "2026-12-22 08:12",
- "nucleos": [],
+ "observacion": "2026-12-22 08:30",
+ "nucleos": [
+  {
+   "lat": -31.387,
+   "lon": -64.3318,
+   "dbz": 52,
+   "max_dbz": 63,
+   "tope_km": 7.6
+  },
+  {
+   "lat": -30.7175,
+   "lon": -63.8154,
+   "dbz": 50,
+   "max_dbz": 53,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  },
+  {
+   "lat": -30.9261,
+   "lon": -63.8261,
+   "dbz": 48,
+   "max_dbz": 50,
+   "tope_km": 5.3,
+   "descartado": "tope bajo (5.3 km)"
+  }
+ ],
  "cuencas": {},
- "localidades": {},
- "minutos": 18
+ "localidades": {
+  "La Calera": {
+   "km": 2.2,
+   "max_dbz": 63,
+   "tope_km": 7.6,
+   "cuenca_de": "Arroyo Canada De Molina",
+   "nivel": "muy intensa"
+  }
+ },
+ "minutos": 15
 }
