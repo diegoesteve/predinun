@@ -1,7 +1,7 @@
 {
  "generado": "2026-12-21 21:00",
  "horas": 48,
- "smap_atraso_dias": 2.2,
+ "smap_atraso_dias": 2.1,
  "cuencas": [
   {
    "cuenca": "SierrasChicas",
@@ -34,15 +34,27 @@
    "nivel": "amarillo",
    "nivel_por_lluvia": "verde",
    "suelo": {
-    "smap_m3m3": 0.139,
-    "smap_percentil": 90,
-    "smap_fecha": "2026-12-19 19:30 UTC",
-    "percentil": 90,
+    "smap_m3m3": 0.138,
+    "smap_percentil": 89,
+    "smap_fecha": "2026-12-19 22:30 UTC",
+    "percentil": 89,
     "es_estimado": false,
     "estado": "saturado"
    },
    "agravado_por_suelo": true,
-   "secado": null
+   "secado": {
+    "dias_atras": 10,
+    "dias_adelante": 7,
+    "et0_ult_mm": 51.3,
+    "et0_ult_normal_mm": 57.0,
+    "et0_ult_pct": 90,
+    "radiacion_ult_pct": 97,
+    "nubosidad_ult_media": 55,
+    "nubosidad_ult_normal": 40,
+    "dias_nublados_ult": 1,
+    "et0_prox_mm": 37.7,
+    "et0_prox_pct": 95
+   }
   },
   {
    "cuenca": "Cosquin",
@@ -77,9 +89,9 @@
    "suelo": {
     "smap_m3m3": 0.141,
     "smap_percentil": 90,
-    "smap_fecha": "2026-12-19 19:30 UTC",
-    "estimado_hoy_m3m3": 0.124,
-    "estimado_hoy_percentil": 52,
+    "smap_fecha": "2026-12-19 22:30 UTC",
+    "estimado_hoy_m3m3": 0.125,
+    "estimado_hoy_percentil": 54,
     "percentil": 90,
     "es_estimado": false,
     "estado": "saturado"
@@ -132,9 +144,9 @@
    "suelo": {
     "smap_m3m3": 0.173,
     "smap_percentil": 93,
-    "smap_fecha": "2026-12-19 19:30 UTC",
-    "estimado_hoy_m3m3": 0.161,
-    "estimado_hoy_percentil": 77,
+    "smap_fecha": "2026-12-19 22:30 UTC",
+    "estimado_hoy_m3m3": 0.162,
+    "estimado_hoy_percentil": 78,
     "percentil": 93,
     "es_estimado": false,
     "estado": "saturado"
@@ -187,9 +199,9 @@
    "suelo": {
     "smap_m3m3": 0.198,
     "smap_percentil": 95,
-    "smap_fecha": "2026-12-19 19:30 UTC",
-    "estimado_hoy_m3m3": 0.186,
-    "estimado_hoy_percentil": 87,
+    "smap_fecha": "2026-12-19 22:30 UTC",
+    "estimado_hoy_m3m3": 0.187,
+    "estimado_hoy_percentil": 88,
     "percentil": 95,
     "es_estimado": false,
     "estado": "saturado"
