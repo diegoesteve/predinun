@@ -1,89 +1,61 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 05:15",
+ "consultado": "2026-12-22 05:30",
  "radar": "RMA1",
- "observacion": "2026-12-22 05:00",
+ "observacion": "2026-12-22 05:09",
  "nucleos": [
   {
-   "lat": -30.7992,
-   "lon": -63.7293,
+   "lat": -31.989,
+   "lon": -65.3646,
    "dbz": 52,
-   "max_dbz": 55,
-   "tope_km": 7.0
+   "max_dbz": 58,
+   "tope_km": 12.9
   },
   {
-   "lat": -31.8187,
-   "lon": -64.7836,
-   "dbz": 51,
-   "max_dbz": 61,
-   "tope_km": 13.5
-  },
-  {
-   "lat": -31.0347,
-   "lon": -63.7293,
+   "lat": -31.8276,
+   "lon": -64.7083,
    "dbz": 51,
    "max_dbz": 59,
-   "tope_km": 14.1
+   "tope_km": 11.7
   },
   {
-   "lat": -31.9711,
-   "lon": -65.4829,
-   "dbz": 50,
+   "lat": -31.8545,
+   "lon": -65.4399,
+   "dbz": 51,
    "max_dbz": 58,
-   "tope_km": 9.4
-  },
-  {
-   "lat": -31.1794,
-   "lon": -63.7508,
-   "dbz": 50,
-   "max_dbz": 55,
-   "tope_km": 7.0
-  },
-  {
-   "lat": -30.8627,
-   "lon": -64.0521,
-   "dbz": 49,
-   "max_dbz": 53,
-   "tope_km": 5.9,
-   "descartado": "tope bajo (5.9 km)"
+   "tope_km": 12.9
   },
   {
    "lat": -30.8445,
-   "lon": -63.923,
-   "dbz": 48,
-   "max_dbz": 52,
+   "lon": -63.8584,
+   "dbz": 49,
+   "max_dbz": 53,
    "tope_km": 7.6
   }
  ],
  "cuencas": {},
  "localidades": {
   "Potrero de Garay": {
-   "km": 20.1,
-   "max_dbz": 61,
-   "tope_km": 13.5,
+   "km": 13.0,
+   "max_dbz": 59,
+   "tope_km": 11.7,
    "cuenca_de": "Rio San Pedro",
    "nivel": "muy intensa"
   },
   "La Boca del Río": {
-   "km": 35.1,
-   "max_dbz": 61,
-   "tope_km": 13.5,
+   "km": 27.9,
+   "max_dbz": 59,
+   "tope_km": 11.7,
    "cuenca_de": "Río de los Molinos",
    "nivel": "muy intensa"
   },
   "Villa la Merced": {
-   "km": 26.5,
-   "max_dbz": 61,
-   "tope_km": 13.5,
+   "km": 19.4,
+   "max_dbz": 59,
+   "tope_km": 11.7,
    "cuenca_de": "Río de los Molinos",
-   "nivel": "muy intensa"
-  },
-  "Los Cerrillos": {
-   "km": 3.8,
-   "max_dbz": 58,
-   "tope_km": 9.4,
    "nivel": "muy intensa"
   }
  },
- "minutos": 15
+ "minutos": 21
 }
