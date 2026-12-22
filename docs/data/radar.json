@@ -1,92 +1,72 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 04:30",
+ "consultado": "2026-12-22 04:45",
  "radar": "RMA1",
- "observacion": "2026-12-22 04:15",
+ "observacion": "2026-12-22 04:33",
  "nucleos": [
   {
-   "lat": -31.1884,
-   "lon": -64.2672,
-   "dbz": 54,
+   "lat": -31.2065,
+   "lon": -64.0736,
+   "dbz": 55,
    "max_dbz": 66,
-   "tope_km": 13.5
+   "tope_km": 14.7
   },
   {
-   "lat": -32.0248,
-   "lon": -65.0741,
-   "dbz": 52,
-   "max_dbz": 58,
-   "tope_km": 8.2
-  },
-  {
-   "lat": -31.7379,
-   "lon": -64.8374,
-   "dbz": 51,
+   "lat": -31.8635,
+   "lon": -65.0095,
+   "dbz": 53,
    "max_dbz": 60,
-   "tope_km": 10.6
+   "tope_km": 11.7
   },
   {
-   "lat": -31.8904,
-   "lon": -65.2032,
-   "dbz": 51,
-   "max_dbz": 57,
+   "lat": -32.4179,
+   "lon": -65.5367,
+   "dbz": 49,
+   "max_dbz": 53,
    "tope_km": 8.8
+  },
+  {
+   "lat": -31.7828,
+   "lon": -64.6438,
+   "dbz": 48,
+   "max_dbz": 51,
+   "tope_km": 3.5,
+   "descartado": "tope bajo (3.5 km)"
   }
  ],
  "cuencas": {},
  "localidades": {
-  "Anisacate": {
-   "km": 39.8,
+  "Villa Dolores": {
+   "km": 14.0,
    "max_dbz": 60,
-   "tope_km": 10.6,
-   "cuenca_de": "Río Anizacate",
+   "tope_km": 11.7,
+   "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
-  "Sauce Arriba": {
-   "km": 4.1,
-   "max_dbz": 57,
-   "tope_km": 8.8,
-   "nivel": "muy intensa"
-  },
-  "Estación Juárez Celman": {
-   "km": 11.5,
-   "max_dbz": 66,
-   "tope_km": 13.5,
-   "cuenca_de": "Río Salsipuedes",
-   "nivel": "muy intensa"
-  },
-  "La Serranita": {
-   "km": 35.9,
+  "Las Rabonas": {
+   "km": 2.9,
    "max_dbz": 60,
-   "tope_km": 10.6,
-   "cuenca_de": "Río Anizacate",
+   "tope_km": 11.7,
    "nivel": "muy intensa"
   },
-  "San Javier Y Yacanto": {
-   "km": 4.4,
-   "max_dbz": 58,
-   "tope_km": 8.2,
-   "nivel": "muy intensa"
-  },
-  "La Paisanita": {
-   "km": 33.5,
+  "Los Hornillos": {
+   "km": 4.9,
    "max_dbz": 60,
-   "tope_km": 10.6,
-   "cuenca_de": "Río Anizacate",
+   "tope_km": 11.7,
    "nivel": "muy intensa"
   },
-  "Pueblito": {
-   "km": 4.7,
-   "max_dbz": 58,
-   "tope_km": 8.2,
+  "Dos Arroyos": {
+   "km": 3.7,
+   "max_dbz": 60,
+   "tope_km": 11.7,
    "nivel": "muy intensa"
   },
-  "Villa Sarmiento": {
-   "km": 4.7,
-   "max_dbz": 57,
-   "tope_km": 8.8,
+  "El Pantanillo": {
+   "km": 2.6,
+   "max_dbz": 60,
+   "tope_km": 11.7,
    "nivel": "muy intensa"
   }
  },
- "minutos": 15
+ "minutos": 12
 }
