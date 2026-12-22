@@ -1,111 +1,89 @@
 {
  "fuente": "Observatorio Hidro-Meteorológico de Córdoba (OHMC), webmet.ohmc.ar",
- "consultado": "2026-12-22 03:15",
+ "consultado": "2026-12-22 03:31",
  "radar": "RMA1",
- "observacion": "2026-12-22 03:03",
+ "observacion": "2026-12-22 03:12",
  "nucleos": [
   {
-   "lat": -32.3108,
-   "lon": -64.9773,
+   "lat": -31.5131,
+   "lon": -64.8804,
    "dbz": 52,
-   "max_dbz": 61,
+   "max_dbz": 63,
    "tope_km": 17.0
   },
   {
-   "lat": -31.5671,
-   "lon": -64.988,
+   "lat": -32.2751,
+   "lon": -64.8374,
    "dbz": 52,
    "max_dbz": 64,
-   "tope_km": 17.0
-  },
-  {
-   "lat": -31.0981,
-   "lon": -64.1381,
-   "dbz": 50,
-   "max_dbz": 65,
-   "tope_km": 14.1
-  },
-  {
-   "lat": -30.8083,
-   "lon": -63.7724,
-   "dbz": 48,
-   "max_dbz": 48,
-   "tope_km": 6.4
-  },
-  {
-   "lat": -31.8187,
-   "lon": -64.9665,
-   "dbz": 47,
-   "max_dbz": 49,
    "tope_km": 12.9
+  },
+  {
+   "lat": -31.0619,
+   "lon": -64.0628,
+   "dbz": 51,
+   "max_dbz": 59,
+   "tope_km": 14.7
+  },
+  {
+   "lat": -31.7289,
+   "lon": -64.7944,
+   "dbz": 49,
+   "max_dbz": 53,
+   "tope_km": 11.1
   }
  ],
  "cuencas": {},
  "localidades": {
   "Villa Dolores": {
-   "km": 42.2,
-   "max_dbz": 64,
+   "km": 51.9,
+   "max_dbz": 63,
    "tope_km": 17.0,
    "cuenca_de": "Arroyo De Las Tapias",
    "nivel": "muy intensa"
   },
   "San Lorenzo": {
-   "km": 11.3,
-   "max_dbz": 64,
+   "km": 21.9,
+   "max_dbz": 63,
    "tope_km": 17.0,
    "cuenca_de": "Río Panaholma",
    "nivel": "muy intensa"
+  },
+  "Anisacate": {
+   "km": 35.7,
+   "max_dbz": 53,
+   "tope_km": 11.1,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
   },
   "Panaholma": {
-   "km": 7.8,
-   "max_dbz": 64,
+   "km": 19.6,
+   "max_dbz": 63,
    "tope_km": 17.0,
    "cuenca_de": "Río Panaholma",
    "nivel": "muy intensa"
   },
-  "Nono": {
-   "km": 2.6,
-   "max_dbz": 49,
-   "tope_km": 12.9,
-   "nivel": "intensa"
-  },
-  "Villa de Merlo": {
-   "km": 3.1,
-   "max_dbz": 61,
-   "tope_km": 17.0,
-   "nivel": "muy intensa"
-  },
-  "La Ramada": {
-   "km": 3.3,
-   "max_dbz": 61,
-   "tope_km": 17.0,
-   "nivel": "muy intensa"
-  },
-  "Las Rabonas": {
-   "km": 4.6,
-   "max_dbz": 49,
-   "tope_km": 12.9,
-   "nivel": "intensa"
-  },
   "Mina Clavero": {
-   "km": 19.1,
-   "max_dbz": 64,
+   "km": 28.3,
+   "max_dbz": 63,
    "tope_km": 17.0,
    "cuenca_de": "Panaholma",
    "nivel": "muy intensa"
   },
-  "Las Calles": {
-   "km": 0.9,
-   "max_dbz": 49,
-   "tope_km": 12.9,
+  "La Serranita": {
+   "km": 31.9,
+   "max_dbz": 53,
+   "tope_km": 11.1,
+   "cuenca_de": "Río Anizacate",
    "nivel": "intensa"
   },
-  "General Paz": {
-   "km": 4.0,
-   "max_dbz": 65,
-   "tope_km": 14.1,
-   "nivel": "muy intensa"
+  "La Paisanita": {
+   "km": 29.4,
+   "max_dbz": 53,
+   "tope_km": 11.1,
+   "cuenca_de": "Río Anizacate",
+   "nivel": "intensa"
   }
  },
- "minutos": 13
+ "minutos": 19
 }
