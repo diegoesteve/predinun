@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24 11:00",
+ "generado": "2026-12-24 15:00",
  "horas": 72,
  "localidades": {
   "Cordoba": {
@@ -10,11 +10,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "muy húmedo (percentil 90 de humedad, cuenca Capital (experimental))",
-   "lluvia_7d_mm": 42.8,
+   "lluvia_7d_mm": 42.4,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.3
+     1.9
     ],
     "2026-12-25": [
      7.1,
@@ -34,11 +34,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Sierras Chicas)",
-   "lluvia_7d_mm": 39.8,
+   "lluvia_7d_mm": 40.4,
    "dias": {
     "2026-12-24": [
      4.2,
-     5.1
+     4.6
     ],
     "2026-12-25": [
      9.7,
@@ -58,11 +58,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "muy húmedo (percentil 87 de humedad, cuenca San Antonio / Carlos Paz)",
-   "lluvia_7d_mm": 46.4,
+   "lluvia_7d_mm": 48.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     3.2
+     1.7
     ],
     "2026-12-25": [
      2.3,
@@ -81,12 +81,12 @@
    "cuando": "2026-12-25 22:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (43 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 42.6,
+   "suelo": "húmedo (42 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 41.9,
    "dias": {
     "2026-12-24": [
      2.7,
-     3.5
+     2.8
     ],
     "2026-12-25": [
      5.8,
@@ -106,11 +106,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 32.6,
+   "lluvia_7d_mm": 34.0,
    "dias": {
     "2026-12-24": [
      3.0,
-     4.9
+     3.3
     ],
     "2026-12-25": [
      8.7,
@@ -130,11 +130,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Sierras Chicas)",
-   "lluvia_7d_mm": 42.6,
+   "lluvia_7d_mm": 41.9,
    "dias": {
     "2026-12-24": [
      2.7,
-     3.5
+     2.8
     ],
     "2026-12-25": [
      5.8,
@@ -154,11 +154,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Sierras Chicas)",
-   "lluvia_7d_mm": 42.2,
+   "lluvia_7d_mm": 42.9,
    "dias": {
     "2026-12-24": [
      2.9,
-     4.1
+     3.1
     ],
     "2026-12-25": [
      7.3,
@@ -178,11 +178,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "muy húmedo (percentil 87 de humedad, cuenca San Antonio / Carlos Paz)",
-   "lluvia_7d_mm": 66.8,
+   "lluvia_7d_mm": 68.0,
    "dias": {
     "2026-12-24": [
      1.4,
-     2.6
+     2.0
     ],
     "2026-12-25": [
      4.1,
@@ -202,11 +202,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Sierras Chicas)",
-   "lluvia_7d_mm": 42.2,
+   "lluvia_7d_mm": 42.9,
    "dias": {
     "2026-12-24": [
      2.9,
-     4.1
+     3.1
     ],
     "2026-12-25": [
      7.3,
@@ -226,11 +226,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (51 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 50.9,
+   "lluvia_7d_mm": 50.6,
    "dias": {
     "2026-12-24": [
      2.3,
-     2.8
+     2.4
     ],
     "2026-12-25": [
      8.5,
@@ -243,18 +243,18 @@
    }
   },
   "La Granja": {
-   "condicion": "atención",
-   "ahora": "normal",
+   "condicion": "lluvia fuerte",
+   "ahora": "alerta",
    "max_3h_mm": 13.1,
    "cuando": "2026-12-25 00:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (40 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 39.5,
+   "umbral_mm": 10.0,
+   "suelo_humedo": true,
+   "suelo": "húmedo (40 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 40.1,
    "dias": {
     "2026-12-24": [
      7.9,
-     8.6
+     8.0
     ],
     "2026-12-25": [
      13.1,
@@ -267,18 +267,18 @@
    }
   },
   "Salsipuedes": {
-   "condicion": "normal",
-   "ahora": "normal",
+   "condicion": "atención",
+   "ahora": "atención",
    "max_3h_mm": 9.7,
    "cuando": "2026-12-25 00:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (40 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 39.8,
+   "umbral_mm": 10.0,
+   "suelo_humedo": true,
+   "suelo": "húmedo (40 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 40.4,
    "dias": {
     "2026-12-24": [
      4.2,
-     5.1
+     4.6
     ],
     "2026-12-25": [
      9.7,
@@ -302,7 +302,7 @@
    "dias": {
     "2026-12-24": [
      2.1,
-     2.5
+     2.0
     ],
     "2026-12-25": [
      1.0,
@@ -346,11 +346,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (47 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.6,
+   "lluvia_7d_mm": 47.2,
    "dias": {
     "2026-12-24": [
      5.2,
-     6.2
+     5.2
     ],
     "2026-12-25": [
      7.9,
@@ -369,12 +369,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (36 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 35.5,
+   "suelo": "normal (39 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 38.6,
    "dias": {
     "2026-12-24": [
      4.5,
-     6.4
+     3.8
     ],
     "2026-12-25": [
      0.5,
@@ -417,12 +417,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (25 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 24.8,
+   "suelo": "normal (26 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 26.5,
    "dias": {
     "2026-12-24": [
      2.1,
-     2.3
+     1.7
     ],
     "2026-12-25": [
      1.5,
@@ -441,12 +441,12 @@
    "cuando": "2026-12-25 03:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (61 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 61.4,
+   "suelo": "húmedo (62 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 61.5,
    "dias": {
     "2026-12-24": [
      0.4,
-     0.5
+     0.4
     ],
     "2026-12-25": [
      4.2,
@@ -465,12 +465,12 @@
    "cuando": "2026-12-25 22:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (57 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 57.1,
+   "suelo": "húmedo (59 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 58.7,
    "dias": {
     "2026-12-24": [
-     1.7,
-     3.5
+     1.2,
+     1.6
     ],
     "2026-12-25": [
      2.8,
@@ -489,12 +489,12 @@
    "cuando": "2026-12-24 17:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (28 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 28.0,
+   "suelo": "normal (31 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 30.8,
    "dias": {
     "2026-12-24": [
      2.8,
-     7.0
+     4.7
     ],
     "2026-12-25": [
      1.5,
@@ -513,12 +513,12 @@
    "cuando": "2026-12-25 01:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "suelo": "húmedo (48 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 48.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     3.2
+     1.7
     ],
     "2026-12-25": [
      2.3,
@@ -538,11 +538,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 51.1,
+   "lluvia_7d_mm": 53.3,
    "dias": {
     "2026-12-24": [
      11.7,
-     14.5
+     12.9
     ],
     "2026-12-25": [
      17.8,
@@ -557,16 +557,16 @@
   "Santa Rosa de Calamuchita": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 1.9,
-   "cuando": "2026-12-24 12:00",
+   "max_3h_mm": 1.3,
+   "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (55 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 54.8,
+   "suelo": "húmedo (52 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 52.1,
    "dias": {
     "2026-12-24": [
-     1.9,
-     3.4
+     1.3,
+     1.7
     ],
     "2026-12-25": [
      0.7,
@@ -586,11 +586,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 40.2,
+   "lluvia_7d_mm": 41.6,
    "dias": {
     "2026-12-24": [
      4.5,
-     6.3
+     4.8
     ],
     "2026-12-25": [
      9.4,
@@ -609,12 +609,12 @@
    "cuando": "2026-12-24 17:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (42 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 42.4,
+   "suelo": "húmedo (41 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 41.1,
    "dias": {
     "2026-12-24": [
      2.3,
-     6.1
+     3.6
     ],
     "2026-12-25": [
      1.0,
@@ -633,12 +633,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (26 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 25.8,
+   "suelo": "normal (28 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 27.9,
    "dias": {
     "2026-12-24": [
      1.9,
-     4.4
+     2.8
     ],
     "2026-12-25": [
      1.4,
@@ -657,12 +657,12 @@
    "cuando": "2026-12-25 19:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (40 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 40.0,
+   "suelo": "húmedo (42 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 41.6,
    "dias": {
     "2026-12-24": [
-     2.9,
-     3.8
+     1.6,
+     1.4
     ],
     "2026-12-25": [
      5.3,
@@ -682,11 +682,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 30.0,
+   "lluvia_7d_mm": 30.6,
    "dias": {
     "2026-12-24": [
      0.5,
-     1.0
+     0.6
     ],
     "2026-12-25": [
      3.4,
@@ -706,11 +706,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "muy húmedo (percentil 87 de humedad, cuenca San Antonio / Carlos Paz)",
-   "lluvia_7d_mm": 52.6,
+   "lluvia_7d_mm": 53.2,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.7
+     1.1
     ],
     "2026-12-25": [
      2.0,
@@ -730,11 +730,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 36.8,
+   "lluvia_7d_mm": 38.4,
    "dias": {
     "2026-12-24": [
      3.2,
-     5.2
+     3.5
     ],
     "2026-12-25": [
      5.8,
@@ -754,11 +754,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (48 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 47.7,
+   "lluvia_7d_mm": 48.1,
    "dias": {
     "2026-12-24": [
-     0.4,
-     0.5
+     0.3,
+     0.1
     ],
     "2026-12-25": [
      0.6,
@@ -782,7 +782,7 @@
    "dias": {
     "2026-12-24": [
      5.0,
-     5.3
+     5.0
     ],
     "2026-12-25": [
      7.1,
@@ -801,12 +801,12 @@
    "cuando": "2026-12-25 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "suelo": "húmedo (47 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 47.0,
    "dias": {
     "2026-12-24": [
      6.6,
-     7.4
+     6.8
     ],
     "2026-12-25": [
      11.1,
@@ -825,12 +825,12 @@
    "cuando": "2026-12-25 05:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.5,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 15.3,
    "dias": {
     "2026-12-24": [
      0.3,
-     0.4
+     0.2
     ],
     "2026-12-25": [
      2.1,
@@ -850,11 +850,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 40.2,
+   "lluvia_7d_mm": 41.6,
    "dias": {
     "2026-12-24": [
      4.5,
-     6.3
+     4.8
     ],
     "2026-12-25": [
      9.4,
@@ -874,11 +874,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 35.2,
+   "lluvia_7d_mm": 36.5,
    "dias": {
     "2026-12-24": [
      5.1,
-     7.1
+     5.4
     ],
     "2026-12-25": [
      9.7,
@@ -891,18 +891,18 @@
    }
   },
   "Agua de Oro": {
-   "condicion": "atención",
-   "ahora": "normal",
+   "condicion": "lluvia fuerte",
+   "ahora": "atención",
    "max_3h_mm": 13.1,
    "cuando": "2026-12-25 00:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (40 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 39.5,
+   "umbral_mm": 10.0,
+   "suelo_humedo": true,
+   "suelo": "húmedo (40 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 40.1,
    "dias": {
     "2026-12-24": [
      7.9,
-     8.6
+     8.0
     ],
     "2026-12-25": [
      13.1,
@@ -921,12 +921,12 @@
    "cuando": "2026-12-25 05:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.2,
+   "suelo": "normal (20 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.9,
    "dias": {
     "2026-12-24": [
      1.6,
-     2.4
+     1.4
     ],
     "2026-12-25": [
      2.0,
@@ -949,8 +949,8 @@
    "lluvia_7d_mm": 59.1,
    "dias": {
     "2026-12-24": [
-     1.1,
-     0.8
+     0.6,
+     0.6
     ],
     "2026-12-25": [
      6.5,
@@ -969,11 +969,11 @@
    "cuando": "2026-12-25 18:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.9,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.4,
    "dias": {
     "2026-12-24": [
-     0.4,
+     0.0,
      0.0
     ],
     "2026-12-25": [
@@ -993,12 +993,12 @@
    "cuando": "2026-12-25 04:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (29 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 28.9,
+   "suelo": "normal (30 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 30.2,
    "dias": {
     "2026-12-24": [
-     1.3,
-     1.6
+     0.9,
+     0.2
     ],
     "2026-12-25": [
      2.3,
@@ -1013,16 +1013,16 @@
   "Villa del Dique": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 2.1,
-   "cuando": "2026-12-24 11:00",
+   "max_3h_mm": 1.8,
+   "cuando": "2026-12-25 19:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (28 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 28.2,
+   "suelo": "normal (29 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 28.8,
    "dias": {
     "2026-12-24": [
-     2.1,
-     2.1
+     1.0,
+     0.5
     ],
     "2026-12-25": [
      1.8,
@@ -1042,11 +1042,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (43 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 43.4,
+   "lluvia_7d_mm": 43.3,
    "dias": {
     "2026-12-24": [
      1.2,
-     1.9
+     1.0
     ],
     "2026-12-25": [
      1.5,
@@ -1065,12 +1065,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (13 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 13.0,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.7,
    "dias": {
     "2026-12-24": [
      0.7,
-     0.7
+     0.4
     ],
     "2026-12-25": [
      0.7,
@@ -1089,12 +1089,12 @@
    "cuando": "2026-12-25 05:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (33 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 32.9,
+   "suelo": "normal (34 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 34.0,
    "dias": {
     "2026-12-24": [
-     2.8,
-     2.5
+     1.0,
+     0.9
     ],
     "2026-12-25": [
      2.9,
@@ -1185,12 +1185,12 @@
    "cuando": "2026-12-26 00:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (29 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 28.6,
+   "suelo": "normal (31 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 31.2,
    "dias": {
     "2026-12-24": [
      2.5,
-     3.9
+     2.0
     ],
     "2026-12-25": [
      2.3,
@@ -1206,15 +1206,15 @@
    "condicion": "normal",
    "ahora": "normal",
    "max_3h_mm": 3.5,
-   "cuando": "2026-12-24 14:00",
+   "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (33 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 33.1,
+   "suelo": "normal (37 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 37.1,
    "dias": {
     "2026-12-24": [
      3.5,
-     5.2
+     1.7
     ],
     "2026-12-25": [
      1.1,
@@ -1234,7 +1234,7 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.6,
+   "lluvia_7d_mm": 11.8,
    "dias": {
     "2026-12-24": [
      0.5,
@@ -1258,7 +1258,7 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (32 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 32.2,
+   "lluvia_7d_mm": 32.0,
    "dias": {
     "2026-12-24": [
      0.0,
@@ -1282,11 +1282,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (43 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 42.7,
+   "lluvia_7d_mm": 43.2,
    "dias": {
     "2026-12-24": [
      1.5,
-     2.8
+     1.9
     ],
     "2026-12-25": [
      3.5,
@@ -1305,12 +1305,12 @@
    "cuando": "2026-12-25 04:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (49 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 49.3,
+   "suelo": "húmedo (50 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 49.9,
    "dias": {
     "2026-12-24": [
      1.0,
-     1.9
+     1.3
     ],
     "2026-12-25": [
      4.4,
@@ -1329,12 +1329,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (54 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 54.4,
+   "suelo": "húmedo (59 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 59.0,
    "dias": {
     "2026-12-24": [
      4.5,
-     6.5
+     2.8
     ],
     "2026-12-25": [
      1.4,
@@ -1378,11 +1378,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (42 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 41.9,
+   "lluvia_7d_mm": 42.0,
    "dias": {
     "2026-12-24": [
-     0.1,
-     0.1
+     0.0,
+     0.0
     ],
     "2026-12-25": [
      0.9,
@@ -1402,7 +1402,7 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (12 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 11.6,
+   "lluvia_7d_mm": 11.8,
    "dias": {
     "2026-12-24": [
      0.5,
@@ -1426,11 +1426,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (43 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 43.0,
+   "lluvia_7d_mm": 42.8,
    "dias": {
     "2026-12-24": [
      6.2,
-     6.9
+     6.2
     ],
     "2026-12-25": [
      9.6,
@@ -1450,10 +1450,10 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.3,
+   "lluvia_7d_mm": 16.2,
    "dias": {
     "2026-12-24": [
-     0.2,
+     0.1,
      0.1
     ],
     "2026-12-25": [
@@ -1474,11 +1474,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (41 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 40.8,
+   "lluvia_7d_mm": 41.0,
    "dias": {
     "2026-12-24": [
      6.4,
-     6.9
+     6.4
     ],
     "2026-12-25": [
      6.4,
@@ -1497,12 +1497,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (13 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 13.0,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.7,
    "dias": {
     "2026-12-24": [
      0.7,
-     0.7
+     0.4
     ],
     "2026-12-25": [
      0.7,
@@ -1522,11 +1522,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 35.2,
+   "lluvia_7d_mm": 36.5,
    "dias": {
     "2026-12-24": [
      5.1,
-     7.1
+     5.4
     ],
     "2026-12-25": [
      9.7,
@@ -1545,8 +1545,8 @@
    "cuando": "2026-12-25 20:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.8,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.1,
    "dias": {
     "2026-12-24": [
      0.1,
@@ -1569,12 +1569,12 @@
    "cuando": "2026-12-24 17:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (31 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 31.1,
+   "suelo": "normal (32 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 32.4,
    "dias": {
     "2026-12-24": [
      2.1,
-     3.1
+     2.4
     ],
     "2026-12-25": [
      1.1,
@@ -1594,11 +1594,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "lluvia_7d_mm": 46.1,
    "dias": {
     "2026-12-24": [
      1.3,
-     1.9
+     0.7
     ],
     "2026-12-25": [
      1.4,
@@ -1618,11 +1618,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "lluvia_7d_mm": 46.1,
    "dias": {
     "2026-12-24": [
      1.3,
-     1.9
+     0.7
     ],
     "2026-12-25": [
      1.4,
@@ -1641,12 +1641,12 @@
    "cuando": "2026-12-25 22:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (59 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 58.7,
+   "suelo": "húmedo (58 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 58.3,
    "dias": {
     "2026-12-24": [
      2.1,
-     3.8
+     2.1
     ],
     "2026-12-25": [
      3.6,
@@ -1666,11 +1666,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (30 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 29.7,
+   "lluvia_7d_mm": 29.6,
    "dias": {
     "2026-12-24": [
-     0.2,
-     0.2
+     0.0,
+     0.0
     ],
     "2026-12-25": [
      3.1,
@@ -1685,16 +1685,16 @@
   "Ambul": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 9.5,
-   "cuando": "2026-12-24 14:00",
+   "max_3h_mm": 9.2,
+   "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (41 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 41.0,
+   "suelo": "húmedo (51 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 51.4,
    "dias": {
     "2026-12-24": [
-     9.5,
-     13.1
+     9.2,
+     2.8
     ],
     "2026-12-25": [
      0.9,
@@ -1713,12 +1713,12 @@
    "cuando": "2026-12-26 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (56 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 55.6,
+   "suelo": "húmedo (57 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 56.7,
    "dias": {
     "2026-12-24": [
-     1.2,
-     1.9
+     0.7,
+     0.7
     ],
     "2026-12-25": [
      1.2,
@@ -1737,12 +1737,12 @@
    "cuando": "2026-12-25 04:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (49 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 49.3,
+   "suelo": "húmedo (50 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 49.9,
    "dias": {
     "2026-12-24": [
      1.0,
-     1.9
+     1.3
     ],
     "2026-12-25": [
      4.4,
@@ -1785,12 +1785,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.4,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.7
+     1.6
     ],
     "2026-12-25": [
      0.6,
@@ -1810,11 +1810,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.9,
+   "lluvia_7d_mm": 17.1,
    "dias": {
     "2026-12-24": [
      0.2,
-     0.2
+     0.0
     ],
     "2026-12-25": [
      0.8,
@@ -1834,11 +1834,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "muy húmedo (percentil 87 de humedad, cuenca San Antonio / Carlos Paz)",
-   "lluvia_7d_mm": 52.6,
+   "lluvia_7d_mm": 53.2,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.7
+     1.1
     ],
     "2026-12-25": [
      2.0,
@@ -1857,12 +1857,12 @@
    "cuando": "2026-12-24 17:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (42 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 42.4,
+   "suelo": "húmedo (41 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 41.1,
    "dias": {
     "2026-12-24": [
      2.3,
-     6.1
+     3.6
     ],
     "2026-12-25": [
      1.0,
@@ -1885,7 +1885,7 @@
    "lluvia_7d_mm": 11.8,
    "dias": {
     "2026-12-24": [
-     0.3,
+     0.0,
      0.0
     ],
     "2026-12-25": [
@@ -1906,11 +1906,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (10 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 9.8,
+   "lluvia_7d_mm": 10.0,
    "dias": {
     "2026-12-24": [
      0.2,
-     0.2
+     0.1
     ],
     "2026-12-25": [
      0.5,
@@ -1930,11 +1930,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.9,
+   "lluvia_7d_mm": 17.1,
    "dias": {
     "2026-12-24": [
      0.2,
-     0.2
+     0.0
     ],
     "2026-12-25": [
      0.8,
@@ -1953,12 +1953,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.4,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.7
+     1.6
     ],
     "2026-12-25": [
      0.6,
@@ -1977,12 +1977,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (24 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 24.3,
+   "suelo": "normal (26 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 26.4,
    "dias": {
     "2026-12-24": [
      2.1,
-     2.7
+     1.2
     ],
     "2026-12-25": [
      0.9,
@@ -2002,7 +2002,7 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.3,
+   "lluvia_7d_mm": 16.2,
    "dias": {
     "2026-12-24": [
      0.0,
@@ -2025,12 +2025,12 @@
    "cuando": "2026-12-25 05:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (72 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 71.8,
+   "suelo": "húmedo (71 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 70.6,
    "dias": {
     "2026-12-24": [
      3.4,
-     5.3
+     2.9
     ],
     "2026-12-25": [
      5.8,
@@ -2050,11 +2050,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (35 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 35.2,
+   "lluvia_7d_mm": 35.4,
    "dias": {
     "2026-12-24": [
      0.9,
-     1.2
+     0.9
     ],
     "2026-12-25": [
      5.0,
@@ -2074,11 +2074,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "muy húmedo (percentil 87 de humedad, cuenca San Antonio / Carlos Paz)",
-   "lluvia_7d_mm": 52.6,
+   "lluvia_7d_mm": 53.2,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.7
+     1.1
     ],
     "2026-12-25": [
      2.0,
@@ -2097,12 +2097,12 @@
    "cuando": "2026-12-25 04:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (49 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 49.3,
+   "suelo": "húmedo (50 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 49.9,
    "dias": {
     "2026-12-24": [
      1.0,
-     1.9
+     1.3
     ],
     "2026-12-25": [
      4.4,
@@ -2117,16 +2117,16 @@
   "Santa Ana": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 1.1,
-   "cuando": "2026-12-24 14:00",
+   "max_3h_mm": 1.0,
+   "cuando": "2026-12-26 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (57 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 56.6,
+   "suelo": "húmedo (58 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 57.7,
    "dias": {
     "2026-12-24": [
-     1.1,
-     2.2
+     0.8,
+     1.0
     ],
     "2026-12-25": [
      0.9,
@@ -2145,12 +2145,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.4,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.7
+     1.6
     ],
     "2026-12-25": [
      0.6,
@@ -2169,12 +2169,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (32 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 31.9,
+   "suelo": "normal (33 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 33.2,
    "dias": {
     "2026-12-24": [
      2.2,
-     2.6
+     1.7
     ],
     "2026-12-25": [
      1.5,
@@ -2193,8 +2193,8 @@
    "cuando": "2026-12-25 19:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.6,
+   "suelo": "normal (22 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.9,
    "dias": {
     "2026-12-24": [
      0.0,
@@ -2218,10 +2218,10 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.3,
+   "lluvia_7d_mm": 16.2,
    "dias": {
     "2026-12-24": [
-     0.2,
+     0.1,
      0.1
     ],
     "2026-12-25": [
@@ -2242,11 +2242,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (43 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 43.4,
+   "lluvia_7d_mm": 43.3,
    "dias": {
     "2026-12-24": [
      1.2,
-     1.9
+     1.0
     ],
     "2026-12-25": [
      1.5,
@@ -2289,8 +2289,8 @@
    "cuando": "2026-12-25 20:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (15 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.8,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.1,
    "dias": {
     "2026-12-24": [
      0.1,
@@ -2313,12 +2313,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (76 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 76.5,
+   "suelo": "húmedo (79 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 79.3,
    "dias": {
     "2026-12-24": [
      2.6,
-     4.0
+     2.1
     ],
     "2026-12-25": [
      0.8,
@@ -2337,12 +2337,12 @@
    "cuando": "2026-12-25 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (55 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 55.2,
+   "suelo": "húmedo (56 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 55.6,
    "dias": {
     "2026-12-24": [
      5.0,
-     5.7
+     5.0
     ],
     "2026-12-25": [
      6.8,
@@ -2361,12 +2361,12 @@
    "cuando": "2026-12-25 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "suelo": "húmedo (47 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 47.0,
    "dias": {
     "2026-12-24": [
      6.6,
-     7.4
+     6.8
     ],
     "2026-12-25": [
      11.1,
@@ -2385,12 +2385,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.0,
+   "suelo": "normal (21 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 20.7,
    "dias": {
     "2026-12-24": [
      1.6,
-     2.1
+     1.1
     ],
     "2026-12-25": [
      0.9,
@@ -2434,11 +2434,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (32 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 32.5,
+   "lluvia_7d_mm": 32.4,
    "dias": {
     "2026-12-24": [
-     0.8,
-     0.5
+     0.3,
+     0.3
     ],
     "2026-12-25": [
      2.3,
@@ -2453,16 +2453,16 @@
   "Tala Cañada": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 2.6,
-   "cuando": "2026-12-24 14:00",
+   "max_3h_mm": 2.1,
+   "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (33 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 33.4,
+   "suelo": "normal (36 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 36.4,
    "dias": {
     "2026-12-24": [
-     2.6,
-     4.1
+     2.1,
+     1.4
     ],
     "2026-12-25": [
      0.3,
@@ -2481,12 +2481,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.2,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 16.5,
    "dias": {
     "2026-12-24": [
      2.6,
-     3.2
+     1.1
     ],
     "2026-12-25": [
      0.6,
@@ -2506,11 +2506,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (28 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 28.5,
+   "lluvia_7d_mm": 27.8,
    "dias": {
     "2026-12-24": [
-     1.1,
-     0.6
+     0.3,
+     0.2
     ],
     "2026-12-25": [
      2.1,
@@ -2554,11 +2554,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 40.2,
+   "lluvia_7d_mm": 41.3,
    "dias": {
     "2026-12-24": [
      1.6,
-     2.9
+     1.8
     ],
     "2026-12-25": [
      3.3,
@@ -2578,10 +2578,10 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.3,
+   "lluvia_7d_mm": 16.2,
    "dias": {
     "2026-12-24": [
-     0.2,
+     0.1,
      0.1
     ],
     "2026-12-25": [
@@ -2601,12 +2601,12 @@
    "cuando": "2026-12-25 22:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (59 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 58.7,
+   "suelo": "húmedo (58 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 58.3,
    "dias": {
     "2026-12-24": [
      2.1,
-     3.8
+     2.1
     ],
     "2026-12-25": [
      3.6,
@@ -2619,18 +2619,18 @@
    }
   },
   "Altautina": {
-   "condicion": "normal",
+   "condicion": "atención",
    "ahora": "normal",
    "max_3h_mm": 6.8,
    "cuando": "2026-12-24 15:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (34 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 33.6,
+   "umbral_mm": 10.0,
+   "suelo_humedo": true,
+   "suelo": "húmedo (42 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 41.6,
    "dias": {
     "2026-12-24": [
      6.8,
-     9.4
+     3.4
     ],
     "2026-12-25": [
      2.5,
@@ -2650,11 +2650,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (43 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 43.3,
+   "lluvia_7d_mm": 43.2,
    "dias": {
     "2026-12-24": [
      1.5,
-     1.8
+     1.7
     ],
     "2026-12-25": [
      5.0,
@@ -2674,11 +2674,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "lluvia_7d_mm": 46.1,
    "dias": {
     "2026-12-24": [
      1.3,
-     1.9
+     0.7
     ],
     "2026-12-25": [
      1.4,
@@ -2695,14 +2695,14 @@
    "ahora": "normal",
    "max_3h_mm": 4.3,
    "cuando": "2026-12-24 15:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (39 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 39.3,
+   "umbral_mm": 10.0,
+   "suelo_humedo": true,
+   "suelo": "húmedo (44 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 44.0,
    "dias": {
     "2026-12-24": [
      4.3,
-     7.0
+     4.5
     ],
     "2026-12-25": [
      0.9,
@@ -2721,12 +2721,12 @@
    "cuando": "2026-12-25 19:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.6,
+   "suelo": "normal (20 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 20.5,
    "dias": {
     "2026-12-24": [
-     0.1,
-     0.1
+     0.0,
+     0.0
     ],
     "2026-12-25": [
      3.6,
@@ -2745,12 +2745,12 @@
    "cuando": "2026-12-26 00:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (29 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 28.6,
+   "suelo": "normal (31 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 31.2,
    "dias": {
     "2026-12-24": [
      2.5,
-     3.9
+     2.0
     ],
     "2026-12-25": [
      2.3,
@@ -2770,11 +2770,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (30 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 30.5,
+   "lluvia_7d_mm": 30.0,
    "dias": {
     "2026-12-24": [
      1.2,
-     1.9
+     1.1
     ],
     "2026-12-25": [
      0.8,
@@ -2794,7 +2794,7 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (52 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 51.6,
+   "lluvia_7d_mm": 51.7,
    "dias": {
     "2026-12-24": [
      0.4,
@@ -2817,12 +2817,12 @@
    "cuando": "2026-12-25 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (55 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 55.2,
+   "suelo": "húmedo (56 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 55.6,
    "dias": {
     "2026-12-24": [
      5.0,
-     5.7
+     5.0
     ],
     "2026-12-25": [
      6.8,
@@ -2842,10 +2842,10 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (18 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 18.4,
+   "lluvia_7d_mm": 18.2,
    "dias": {
     "2026-12-24": [
-     1.1,
+     0.0,
      0.0
     ],
     "2026-12-25": [
@@ -2865,12 +2865,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (76 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 76.5,
+   "suelo": "húmedo (79 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 79.3,
    "dias": {
     "2026-12-24": [
      2.6,
-     4.0
+     2.1
     ],
     "2026-12-25": [
      0.8,
@@ -2889,12 +2889,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.4,
+   "suelo": "normal (22 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.5,
    "dias": {
     "2026-12-24": [
      0.6,
-     0.6
+     0.3
     ],
     "2026-12-25": [
      0.3,
@@ -2913,12 +2913,12 @@
    "cuando": "2026-12-25 18:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (30 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 29.7,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.5,
    "dias": {
     "2026-12-24": [
-     0.3,
-     0.1
+     0.0,
+     0.0
     ],
     "2026-12-25": [
      7.1,
@@ -2938,11 +2938,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (48 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 47.9,
+   "lluvia_7d_mm": 48.0,
    "dias": {
     "2026-12-24": [
      5.9,
-     6.4
+     5.9
     ],
     "2026-12-25": [
      8.8,
@@ -2962,11 +2962,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (47 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.8,
+   "lluvia_7d_mm": 47.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.1
+     1.7
     ],
     "2026-12-25": [
      2.8,
@@ -2985,12 +2985,12 @@
    "cuando": "2026-12-25 01:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "suelo": "húmedo (48 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 48.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     3.2
+     1.7
     ],
     "2026-12-25": [
      2.3,
@@ -3010,11 +3010,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.3,
+   "lluvia_7d_mm": 16.2,
    "dias": {
     "2026-12-24": [
      0.1,
-     0.1
+     0.0
     ],
     "2026-12-25": [
      1.6,
@@ -3033,12 +3033,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (24 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 23.7,
+   "suelo": "normal (26 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 25.5,
    "dias": {
     "2026-12-24": [
      1.6,
-     2.2
+     0.7
     ],
     "2026-12-25": [
      0.5,
@@ -3057,12 +3057,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (42 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 41.7,
+   "suelo": "húmedo (48 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 48.3,
    "dias": {
     "2026-12-24": [
      6.1,
-     8.2
+     2.9
     ],
     "2026-12-25": [
      0.5,
@@ -3077,12 +3077,12 @@
   "Santa Rosa del Conlara": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 2.5,
-   "cuando": "2026-12-27 11:00",
+   "max_3h_mm": 2.6,
+   "cuando": "2026-12-27 12:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.4,
+   "suelo": "normal (20 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 19.6,
    "dias": {
     "2026-12-24": [
      0.3,
@@ -3105,12 +3105,12 @@
    "cuando": "2026-12-25 20:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (58 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 58.0,
+   "suelo": "húmedo (60 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 59.9,
    "dias": {
     "2026-12-24": [
-     1.8,
-     3.1
+     1.5,
+     1.2
     ],
     "2026-12-25": [
      2.3,
@@ -3129,12 +3129,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.2,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 16.5,
    "dias": {
     "2026-12-24": [
      2.6,
-     3.2
+     1.1
     ],
     "2026-12-25": [
      0.6,
@@ -3153,12 +3153,12 @@
    "cuando": "2026-12-25 21:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (41 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 41.0,
+   "suelo": "húmedo (44 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 43.8,
    "dias": {
     "2026-12-24": [
      3.5,
-     5.3
+     3.4
     ],
     "2026-12-25": [
      4.4,
@@ -3178,11 +3178,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (47 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.6,
+   "lluvia_7d_mm": 47.2,
    "dias": {
     "2026-12-24": [
      5.2,
-     6.2
+     5.2
     ],
     "2026-12-25": [
      7.9,
@@ -3201,12 +3201,12 @@
    "cuando": "2026-12-27 11:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.4,
+   "suelo": "normal (23 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 22.9,
    "dias": {
     "2026-12-24": [
      0.5,
-     0.5
+     0.4
     ],
     "2026-12-25": [
      0.6,
@@ -3249,12 +3249,12 @@
    "cuando": "2026-12-24 18:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (8 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 8.4,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.0,
    "dias": {
     "2026-12-24": [
      1.0,
-     1.6
+     1.1
     ],
     "2026-12-25": [
      0.5,
@@ -3273,12 +3273,12 @@
    "cuando": "2026-12-25 03:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (45 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 45.4,
+   "suelo": "húmedo (47 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 46.8,
    "dias": {
     "2026-12-24": [
      1.1,
-     1.6
+     0.7
     ],
     "2026-12-25": [
      1.3,
@@ -3297,12 +3297,12 @@
    "cuando": "2026-12-25 20:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (58 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 58.0,
+   "suelo": "húmedo (60 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 59.9,
    "dias": {
     "2026-12-24": [
-     1.8,
-     3.1
+     1.5,
+     1.2
     ],
     "2026-12-25": [
      2.3,
@@ -3345,12 +3345,12 @@
    "cuando": "2026-12-25 04:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (42 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 42.5,
+   "suelo": "húmedo (43 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 42.6,
    "dias": {
     "2026-12-24": [
-     0.6,
-     0.8
+     0.3,
+     0.5
     ],
     "2026-12-25": [
      2.3,
@@ -3369,12 +3369,12 @@
    "cuando": "2026-12-25 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (58 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 58.5,
+   "suelo": "húmedo (59 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 59.3,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.8
+     2.0
     ],
     "2026-12-25": [
      2.0,
@@ -3393,12 +3393,12 @@
    "cuando": "2026-12-24 18:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (8 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 8.4,
+   "suelo": "normal (9 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 9.0,
    "dias": {
     "2026-12-24": [
      1.0,
-     1.6
+     1.1
     ],
     "2026-12-25": [
      0.5,
@@ -3442,11 +3442,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (44 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 43.7,
+   "lluvia_7d_mm": 44.5,
    "dias": {
     "2026-12-24": [
-     0.8,
-     0.9
+     0.4,
+     0.1
     ],
     "2026-12-25": [
      2.8,
@@ -3461,16 +3461,16 @@
   "Parque Calmayo": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 3.1,
-   "cuando": "2026-12-24 12:00",
+   "max_3h_mm": 2.2,
+   "cuando": "2026-12-25 17:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (47 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.6,
+   "suelo": "húmedo (48 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 48.3,
    "dias": {
     "2026-12-24": [
-     3.1,
-     3.8
+     1.2,
+     1.1
     ],
     "2026-12-25": [
      2.2,
@@ -3537,12 +3537,12 @@
    "cuando": "2026-12-26 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (56 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 56.5,
+   "suelo": "húmedo (58 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 57.7,
    "dias": {
     "2026-12-24": [
      1.4,
-     2.8
+     2.0
     ],
     "2026-12-25": [
      2.7,
@@ -3561,12 +3561,12 @@
    "cuando": "2026-12-25 18:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (48 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 47.5,
+   "suelo": "húmedo (46 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 46.3,
    "dias": {
     "2026-12-24": [
-     3.4,
-     1.8
+     0.0,
+     0.0
     ],
     "2026-12-25": [
      6.4,
@@ -3585,12 +3585,12 @@
    "cuando": "2026-12-25 03:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (57 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 57.0,
+   "suelo": "húmedo (58 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 57.8,
    "dias": {
     "2026-12-24": [
-     1.3,
-     2.4
+     1.0,
+     1.2
     ],
     "2026-12-25": [
      12.8,
@@ -3613,7 +3613,7 @@
    "lluvia_7d_mm": 21.2,
    "dias": {
     "2026-12-24": [
-     0.5,
+     0.0,
      0.0
     ],
     "2026-12-25": [
@@ -3631,14 +3631,14 @@
    "ahora": "normal",
    "max_3h_mm": 4.3,
    "cuando": "2026-12-24 15:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (39 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 39.3,
+   "umbral_mm": 10.0,
+   "suelo_humedo": true,
+   "suelo": "húmedo (44 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 44.0,
    "dias": {
     "2026-12-24": [
      4.3,
-     7.0
+     4.5
     ],
     "2026-12-25": [
      0.9,
@@ -3657,12 +3657,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.0,
+   "suelo": "normal (25 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 25.0,
    "dias": {
     "2026-12-24": [
      3.0,
-     6.1
+     3.0
     ],
     "2026-12-25": [
      1.7,
@@ -3681,12 +3681,12 @@
    "cuando": "2026-12-25 05:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (19 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 19.2,
+   "suelo": "normal (22 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.8,
    "dias": {
     "2026-12-24": [
-     2.5,
-     4.1
+     2.0,
+     1.5
     ],
     "2026-12-25": [
      3.4,
@@ -3705,12 +3705,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (88 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 88.1,
+   "suelo": "húmedo (102 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 101.9,
    "dias": {
     "2026-12-24": [
      12.8,
-     16.1
+     2.0
     ],
     "2026-12-25": [
      1.4,
@@ -3729,12 +3729,12 @@
    "cuando": "2026-12-25 01:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "suelo": "húmedo (48 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 48.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     3.2
+     1.7
     ],
     "2026-12-25": [
      2.3,
@@ -3777,12 +3777,12 @@
    "cuando": "2026-12-25 04:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (67 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 67.3,
+   "suelo": "húmedo (69 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 69.3,
    "dias": {
     "2026-12-24": [
-     1.8,
-     3.1
+     1.5,
+     1.2
     ],
     "2026-12-25": [
      1.9,
@@ -3801,12 +3801,12 @@
    "cuando": "2026-12-25 03:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (50 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 50.1,
+   "suelo": "húmedo (51 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 51.0,
    "dias": {
     "2026-12-24": [
      8.8,
-     10.2
+     8.9
     ],
     "2026-12-25": [
      11.4,
@@ -3825,12 +3825,12 @@
    "cuando": "2026-12-25 20:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (41 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 41.4,
+   "suelo": "húmedo (44 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 43.8,
    "dias": {
     "2026-12-24": [
-     2.1,
-     3.0
+     1.9,
+     0.9
     ],
     "2026-12-25": [
      2.3,
@@ -3846,15 +3846,15 @@
    "condicion": "normal",
    "ahora": "normal",
    "max_3h_mm": 3.5,
-   "cuando": "2026-12-24 14:00",
+   "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (33 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 33.1,
+   "suelo": "normal (37 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 37.1,
    "dias": {
     "2026-12-24": [
      3.5,
-     5.2
+     1.7
     ],
     "2026-12-25": [
      1.1,
@@ -3873,12 +3873,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.4,
+   "suelo": "normal (22 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.5,
    "dias": {
     "2026-12-24": [
      0.6,
-     0.6
+     0.3
     ],
     "2026-12-25": [
      0.3,
@@ -3897,12 +3897,12 @@
    "cuando": "2026-12-25 20:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (54 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 54.1,
+   "suelo": "húmedo (55 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 54.6,
    "dias": {
     "2026-12-24": [
      3.3,
-     5.3
+     3.5
     ],
     "2026-12-25": [
      4.0,
@@ -3946,11 +3946,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (61 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 60.6,
+   "lluvia_7d_mm": 60.9,
    "dias": {
     "2026-12-24": [
      1.1,
-     1.6
+     1.2
     ],
     "2026-12-25": [
      6.6,
@@ -3993,12 +3993,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (33 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 33.3,
+   "suelo": "normal (35 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 35.3,
    "dias": {
     "2026-12-24": [
      1.6,
-     3.1
+     1.5
     ],
     "2026-12-25": [
      0.4,
@@ -4017,12 +4017,12 @@
    "cuando": "2026-12-25 20:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (41 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 41.4,
+   "suelo": "húmedo (44 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 43.8,
    "dias": {
     "2026-12-24": [
-     2.1,
-     3.0
+     1.9,
+     0.9
     ],
     "2026-12-25": [
      2.3,
@@ -4041,12 +4041,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (67 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 66.6,
+   "suelo": "húmedo (73 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 72.9,
    "dias": {
     "2026-12-24": [
      5.1,
-     9.2
+     3.2
     ],
     "2026-12-25": [
      3.2,
@@ -4066,11 +4066,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "lluvia_7d_mm": 46.1,
    "dias": {
     "2026-12-24": [
      1.3,
-     1.9
+     0.7
     ],
     "2026-12-25": [
      1.4,
@@ -4089,12 +4089,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (13 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 12.6,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.5,
    "dias": {
     "2026-12-24": [
      0.9,
-     1.8
+     1.1
     ],
     "2026-12-25": [
      0.5,
@@ -4113,12 +4113,12 @@
    "cuando": "2026-12-25 22:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (32 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 32.4,
+   "suelo": "normal (35 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 34.7,
    "dias": {
     "2026-12-24": [
      3.7,
-     5.5
+     2.9
     ],
     "2026-12-25": [
      3.8,
@@ -4137,12 +4137,12 @@
    "cuando": "2026-12-25 19:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (27 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 26.7,
+   "suelo": "normal (25 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 25.1,
    "dias": {
     "2026-12-24": [
-     0.9,
-     0.2
+     0.0,
+     0.0
     ],
     "2026-12-25": [
      3.4,
@@ -4157,16 +4157,16 @@
   "Mussi": {
    "condicion": "atención",
    "ahora": "normal",
-   "max_3h_mm": 9.5,
-   "cuando": "2026-12-24 14:00",
+   "max_3h_mm": 9.2,
+   "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (41 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 41.0,
+   "suelo": "húmedo (51 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 51.4,
    "dias": {
     "2026-12-24": [
-     9.5,
-     13.1
+     9.2,
+     2.8
     ],
     "2026-12-25": [
      0.9,
@@ -4185,12 +4185,12 @@
    "cuando": "2026-12-25 21:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (59 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 58.8,
+   "suelo": "húmedo (58 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 58.3,
    "dias": {
     "2026-12-24": [
      3.1,
-     3.8
+     3.3
     ],
     "2026-12-25": [
      9.0,
@@ -4209,12 +4209,12 @@
    "cuando": "2026-12-25 04:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (42 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 42.5,
+   "suelo": "húmedo (43 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 42.6,
    "dias": {
     "2026-12-24": [
-     0.6,
-     0.8
+     0.3,
+     0.5
     ],
     "2026-12-25": [
      2.3,
@@ -4233,12 +4233,12 @@
    "cuando": "2026-12-25 04:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (42 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 42.5,
+   "suelo": "húmedo (43 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 42.6,
    "dias": {
     "2026-12-24": [
-     0.6,
-     0.8
+     0.3,
+     0.5
     ],
     "2026-12-25": [
      2.3,
@@ -4257,12 +4257,12 @@
    "cuando": "2026-12-25 04:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (32 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 32.2,
+   "suelo": "normal (34 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 33.7,
    "dias": {
     "2026-12-24": [
-     1.3,
-     2.1
+     1.0,
+     0.7
     ],
     "2026-12-25": [
      2.3,
@@ -4281,12 +4281,12 @@
    "cuando": "2026-12-25 20:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (43 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 42.6,
+   "suelo": "húmedo (44 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 43.7,
    "dias": {
     "2026-12-24": [
      1.8,
-     3.4
+     1.8
     ],
     "2026-12-25": [
      4.9,
@@ -4329,12 +4329,12 @@
    "cuando": "2026-12-25 01:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (49 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 49.2,
+   "suelo": "húmedo (50 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 49.5,
    "dias": {
     "2026-12-24": [
      8.4,
-     9.1
+     8.4
     ],
     "2026-12-25": [
      13.6,
@@ -4354,11 +4354,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "muy húmedo (percentil 87 de humedad, cuenca San Antonio / Carlos Paz)",
-   "lluvia_7d_mm": 66.8,
+   "lluvia_7d_mm": 68.0,
    "dias": {
     "2026-12-24": [
      1.4,
-     2.6
+     2.0
     ],
     "2026-12-25": [
      4.1,
@@ -4377,12 +4377,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.2,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 16.5,
    "dias": {
     "2026-12-24": [
      2.6,
-     3.2
+     1.1
     ],
     "2026-12-25": [
      0.6,
@@ -4422,15 +4422,15 @@
    "condicion": "normal",
    "ahora": "normal",
    "max_3h_mm": 2.2,
-   "cuando": "2026-12-24 13:00",
+   "cuando": "2026-12-26 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (64 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 63.9,
+   "suelo": "húmedo (66 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 66.2,
    "dias": {
     "2026-12-24": [
-     2.2,
-     5.2
+     1.9,
+     2.3
     ],
     "2026-12-25": [
      1.7,
@@ -4449,12 +4449,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (42 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 41.7,
+   "suelo": "húmedo (48 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 48.3,
    "dias": {
     "2026-12-24": [
      6.1,
-     8.2
+     2.9
     ],
     "2026-12-25": [
      0.5,
@@ -4473,12 +4473,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (34 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 33.8,
+   "suelo": "normal (37 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 36.8,
    "dias": {
     "2026-12-24": [
      2.2,
-     4.6
+     2.1
     ],
     "2026-12-25": [
      0.5,
@@ -4497,12 +4497,12 @@
    "cuando": "2026-12-26 00:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (29 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 28.6,
+   "suelo": "normal (31 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 31.2,
    "dias": {
     "2026-12-24": [
      2.5,
-     3.9
+     2.0
     ],
     "2026-12-25": [
      2.3,
@@ -4522,11 +4522,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.1,
+   "lluvia_7d_mm": 16.2,
    "dias": {
     "2026-12-24": [
      0.2,
-     0.3
+     0.1
     ],
     "2026-12-25": [
      0.4,
@@ -4546,11 +4546,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (35 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 35.2,
+   "lluvia_7d_mm": 35.4,
    "dias": {
     "2026-12-24": [
      0.9,
-     1.2
+     0.9
     ],
     "2026-12-25": [
      5.0,
@@ -4569,12 +4569,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.4,
+   "suelo": "normal (22 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.5,
    "dias": {
     "2026-12-24": [
      0.6,
-     0.6
+     0.3
     ],
     "2026-12-25": [
      0.3,
@@ -4594,7 +4594,7 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.2,
+   "lluvia_7d_mm": 22.1,
    "dias": {
     "2026-12-24": [
      0.0,
@@ -4618,10 +4618,10 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.3,
+   "lluvia_7d_mm": 16.2,
    "dias": {
     "2026-12-24": [
-     0.2,
+     0.1,
      0.1
     ],
     "2026-12-25": [
@@ -4642,11 +4642,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (53 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 52.7,
+   "lluvia_7d_mm": 52.9,
    "dias": {
     "2026-12-24": [
-     0.2,
-     0.2
+     0.1,
+     0.0
     ],
     "2026-12-25": [
      1.3,
@@ -4669,8 +4669,8 @@
    "lluvia_7d_mm": 29.3,
    "dias": {
     "2026-12-24": [
-     0.4,
-     0.4
+     0.0,
+     0.0
     ],
     "2026-12-25": [
      2.5,
@@ -4689,12 +4689,12 @@
    "cuando": "2026-12-24 17:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (37 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 37.2,
+   "suelo": "normal (40 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 39.8,
    "dias": {
     "2026-12-24": [
      3.1,
-     7.2
+     5.0
     ],
     "2026-12-25": [
      1.6,
@@ -4713,12 +4713,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (71 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 71.1,
+   "suelo": "húmedo (78 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 77.9,
    "dias": {
     "2026-12-24": [
      6.6,
-     10.6
+     5.0
     ],
     "2026-12-25": [
      2.1,
@@ -4737,12 +4737,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.4,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.7
+     1.6
     ],
     "2026-12-25": [
      0.6,
@@ -4761,12 +4761,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (48 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 48.4,
+   "suelo": "húmedo (50 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 49.7,
    "dias": {
     "2026-12-24": [
      1.5,
-     1.6
+     1.3
     ],
     "2026-12-25": [
      1.3,
@@ -4809,12 +4809,12 @@
    "cuando": "2026-12-25 18:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (25 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 25.4,
+   "suelo": "normal (24 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 24.3,
    "dias": {
     "2026-12-24": [
-     1.3,
-     0.2
+     0.0,
+     0.0
     ],
     "2026-12-25": [
      4.0,
@@ -4829,16 +4829,16 @@
   "Los Cajones": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 0.6,
-   "cuando": "2026-12-24 11:00",
+   "max_3h_mm": 0.4,
+   "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (31 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 30.9,
+   "lluvia_7d_mm": 31.3,
    "dias": {
     "2026-12-24": [
-     0.6,
-     0.4
+     0.4,
+     0.3
     ],
     "2026-12-25": [
      0.4,
@@ -4858,11 +4858,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 36.8,
+   "lluvia_7d_mm": 38.4,
    "dias": {
     "2026-12-24": [
      3.2,
-     5.2
+     3.5
     ],
     "2026-12-25": [
      5.8,
@@ -4906,11 +4906,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (50 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 50.0,
+   "lluvia_7d_mm": 50.2,
    "dias": {
     "2026-12-24": [
      5.4,
-     5.8
+     5.5
     ],
     "2026-12-25": [
      5.4,
@@ -4930,11 +4930,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (61 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 61.5,
+   "lluvia_7d_mm": 60.6,
    "dias": {
     "2026-12-24": [
      1.3,
-     2.8
+     2.3
     ],
     "2026-12-25": [
      3.8,
@@ -4953,12 +4953,12 @@
    "cuando": "2026-12-25 03:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (61 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 61.4,
+   "suelo": "húmedo (62 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 61.5,
    "dias": {
     "2026-12-24": [
      0.4,
-     0.5
+     0.4
     ],
     "2026-12-25": [
      4.2,
@@ -4973,16 +4973,16 @@
   "Iglesia Vieja": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 1.5,
-   "cuando": "2026-12-24 14:00",
+   "max_3h_mm": 1.4,
+   "cuando": "2026-12-26 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (54 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 54.5,
+   "suelo": "húmedo (56 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 56.1,
    "dias": {
     "2026-12-24": [
-     1.5,
-     2.8
+     1.0,
+     1.1
     ],
     "2026-12-25": [
      1.3,
@@ -5001,12 +5001,12 @@
    "cuando": "2026-12-24 17:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (37 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 37.2,
+   "suelo": "normal (40 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 39.8,
    "dias": {
     "2026-12-24": [
      3.1,
-     7.2
+     5.0
     ],
     "2026-12-25": [
      1.6,
@@ -5026,11 +5026,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.5,
+   "lluvia_7d_mm": 21.7,
    "dias": {
     "2026-12-24": [
-     0.9,
-     0.8
+     0.5,
+     0.0
     ],
     "2026-12-25": [
      3.0,
@@ -5050,11 +5050,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 45.7,
+   "lluvia_7d_mm": 46.2,
    "dias": {
     "2026-12-24": [
      0.5,
-     0.5
+     0.0
     ],
     "2026-12-25": [
      0.8,
@@ -5073,12 +5073,12 @@
    "cuando": "2026-12-25 19:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (23 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 22.7,
+   "suelo": "normal (24 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 23.8,
    "dias": {
     "2026-12-24": [
      2.0,
-     2.4
+     0.8
     ],
     "2026-12-25": [
      3.4,
@@ -5097,12 +5097,12 @@
    "cuando": "2026-12-25 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "suelo": "húmedo (47 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 47.0,
    "dias": {
     "2026-12-24": [
      6.6,
-     7.4
+     6.8
     ],
     "2026-12-25": [
      11.1,
@@ -5146,11 +5146,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 15.7,
+   "lluvia_7d_mm": 15.5,
    "dias": {
     "2026-12-24": [
-     0.7,
-     0.3
+     0.0,
+     0.0
     ],
     "2026-12-25": [
      2.3,
@@ -5169,12 +5169,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (88 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 88.1,
+   "suelo": "húmedo (102 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 101.9,
    "dias": {
     "2026-12-24": [
      12.8,
-     16.1
+     2.0
     ],
     "2026-12-25": [
      1.4,
@@ -5193,12 +5193,12 @@
    "cuando": "2026-12-25 19:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (21 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.1,
+   "suelo": "normal (22 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 21.7,
    "dias": {
     "2026-12-24": [
-     0.8,
-     0.8
+     0.5,
+     0.0
     ],
     "2026-12-25": [
      3.1,
@@ -5217,12 +5217,12 @@
    "cuando": "2026-12-25 04:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (49 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 49.3,
+   "suelo": "húmedo (50 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 49.9,
    "dias": {
     "2026-12-24": [
      1.0,
-     1.9
+     1.3
     ],
     "2026-12-25": [
      4.4,
@@ -5242,11 +5242,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (39 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 39.4,
+   "lluvia_7d_mm": 39.3,
    "dias": {
     "2026-12-24": [
      0.6,
-     0.8
+     0.7
     ],
     "2026-12-25": [
      3.3,
@@ -5265,12 +5265,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.4,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.7
+     1.6
     ],
     "2026-12-25": [
      0.6,
@@ -5307,18 +5307,18 @@
    }
   },
   "El Manzano": {
-   "condicion": "atención",
-   "ahora": "normal",
+   "condicion": "lluvia fuerte",
+   "ahora": "atención",
    "max_3h_mm": 13.1,
    "cuando": "2026-12-25 00:00",
-   "umbral_mm": 20.0,
-   "suelo_humedo": false,
-   "suelo": "normal (40 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 39.5,
+   "umbral_mm": 10.0,
+   "suelo_humedo": true,
+   "suelo": "húmedo (40 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 40.1,
    "dias": {
     "2026-12-24": [
      7.9,
-     8.6
+     8.0
     ],
     "2026-12-25": [
      13.1,
@@ -5337,12 +5337,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (16 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 16.4,
+   "suelo": "normal (18 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 18.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.7
+     1.6
     ],
     "2026-12-25": [
      0.6,
@@ -5362,11 +5362,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (73 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 72.6,
+   "lluvia_7d_mm": 72.8,
    "dias": {
     "2026-12-24": [
      9.1,
-     9.4
+     9.1
     ],
     "2026-12-25": [
      11.5,
@@ -5386,11 +5386,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (22 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 21.8,
+   "lluvia_7d_mm": 21.7,
    "dias": {
     "2026-12-24": [
-     1.0,
-     1.2
+     0.7,
+     0.1
     ],
     "2026-12-25": [
      4.0,
@@ -5409,12 +5409,12 @@
    "cuando": "2026-12-25 22:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (37 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 37.3,
+   "suelo": "normal (38 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 37.7,
    "dias": {
     "2026-12-24": [
      1.5,
-     2.0
+     1.6
     ],
     "2026-12-25": [
      5.7,
@@ -5433,12 +5433,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (80 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 80.5,
+   "suelo": "húmedo (83 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 83.3,
    "dias": {
     "2026-12-24": [
      2.4,
-     4.7
+     1.4
     ],
     "2026-12-25": [
      1.7,
@@ -5457,12 +5457,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (49 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 49.4,
+   "suelo": "húmedo (50 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 49.5,
    "dias": {
     "2026-12-24": [
      2.0,
-     2.4
+     1.8
     ],
     "2026-12-25": [
      1.0,
@@ -5485,7 +5485,7 @@
    "lluvia_7d_mm": 11.2,
    "dias": {
     "2026-12-24": [
-     0.5,
+     0.0,
      0.0
     ],
     "2026-12-25": [
@@ -5529,11 +5529,11 @@
    "cuando": "2026-12-25 17:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (11 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 10.6,
+   "suelo": "normal (10 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 10.5,
    "dias": {
     "2026-12-24": [
-     0.7,
+     0.0,
      0.0
     ],
     "2026-12-25": [
@@ -5578,11 +5578,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (27 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 26.9,
+   "lluvia_7d_mm": 27.2,
    "dias": {
     "2026-12-24": [
      0.7,
-     0.8
+     0.7
     ],
     "2026-12-25": [
      0.3,
@@ -5602,11 +5602,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 45.7,
+   "lluvia_7d_mm": 46.2,
    "dias": {
     "2026-12-24": [
      0.5,
-     0.5
+     0.0
     ],
     "2026-12-25": [
      0.8,
@@ -5626,11 +5626,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (47 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.8,
+   "lluvia_7d_mm": 47.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.1
+     1.7
     ],
     "2026-12-25": [
      2.8,
@@ -5650,11 +5650,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (17 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 17.2,
+   "lluvia_7d_mm": 17.1,
    "dias": {
     "2026-12-24": [
      0.3,
-     0.5
+     0.2
     ],
     "2026-12-25": [
      2.0,
@@ -5674,11 +5674,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 45.5,
+   "lluvia_7d_mm": 45.6,
    "dias": {
     "2026-12-24": [
      2.0,
-     2.4
+     2.3
     ],
     "2026-12-25": [
      6.1,
@@ -5697,12 +5697,12 @@
    "cuando": "2026-12-25 21:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (59 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 58.8,
+   "suelo": "húmedo (58 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 58.3,
    "dias": {
     "2026-12-24": [
      3.1,
-     3.8
+     3.3
     ],
     "2026-12-25": [
      9.0,
@@ -5746,11 +5746,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (35 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 35.2,
+   "lluvia_7d_mm": 35.4,
    "dias": {
     "2026-12-24": [
      0.9,
-     1.2
+     0.9
     ],
     "2026-12-25": [
      5.0,
@@ -5769,12 +5769,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.2,
+   "suelo": "normal (16 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 16.5,
    "dias": {
     "2026-12-24": [
      2.6,
-     3.2
+     1.1
     ],
     "2026-12-25": [
      0.6,
@@ -5794,11 +5794,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (42 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 42.2,
+   "lluvia_7d_mm": 41.9,
    "dias": {
     "2026-12-24": [
      3.0,
-     3.5
+     3.3
     ],
     "2026-12-25": [
      7.1,
@@ -5870,7 +5870,7 @@
    "dias": {
     "2026-12-24": [
      5.0,
-     5.3
+     5.0
     ],
     "2026-12-25": [
      7.1,
@@ -5889,12 +5889,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (77 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 76.7,
+   "suelo": "húmedo (82 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 81.9,
    "dias": {
     "2026-12-24": [
      4.5,
-     9.0
+     2.8
     ],
     "2026-12-25": [
      1.0,
@@ -5909,16 +5909,16 @@
   "Tuclame": {
    "condicion": "normal",
    "ahora": "normal",
-   "max_3h_mm": 1.8,
-   "cuando": "2026-12-24 14:00",
+   "max_3h_mm": 1.6,
+   "cuando": "2026-12-26 00:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 45.6,
+   "suelo": "húmedo (48 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 47.5,
    "dias": {
     "2026-12-24": [
-     1.8,
-     2.7
+     1.3,
+     0.8
     ],
     "2026-12-25": [
      1.4,
@@ -5937,12 +5937,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (26 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 25.8,
+   "suelo": "normal (28 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 27.9,
    "dias": {
     "2026-12-24": [
      1.9,
-     4.4
+     2.8
     ],
     "2026-12-25": [
      1.4,
@@ -5961,12 +5961,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (24 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 24.3,
+   "suelo": "normal (26 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 26.4,
    "dias": {
     "2026-12-24": [
      2.1,
-     2.7
+     1.2
     ],
     "2026-12-25": [
      0.9,
@@ -5985,12 +5985,12 @@
    "cuando": "2026-12-24 16:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (75 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 75.0,
+   "suelo": "húmedo (82 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 82.5,
    "dias": {
     "2026-12-24": [
      9.4,
-     17.1
+     10.4
     ],
     "2026-12-25": [
      1.7,
@@ -6009,12 +6009,12 @@
    "cuando": "2026-12-25 20:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (54 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 54.1,
+   "suelo": "húmedo (55 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 54.6,
    "dias": {
     "2026-12-24": [
      3.3,
-     5.3
+     3.5
     ],
     "2026-12-25": [
      4.0,
@@ -6034,11 +6034,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (41 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 40.8,
+   "lluvia_7d_mm": 41.0,
    "dias": {
     "2026-12-24": [
      6.4,
-     6.9
+     6.4
     ],
     "2026-12-25": [
      6.4,
@@ -6058,11 +6058,11 @@
    "umbral_mm": 20.0,
    "suelo_humedo": false,
    "suelo": "normal (percentil 79 de humedad, cuenca Cosquín)",
-   "lluvia_7d_mm": 36.8,
+   "lluvia_7d_mm": 38.4,
    "dias": {
     "2026-12-24": [
      3.2,
-     5.2
+     3.5
     ],
     "2026-12-25": [
      5.8,
@@ -6082,11 +6082,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "muy húmedo (percentil 87 de humedad, cuenca San Antonio / Carlos Paz)",
-   "lluvia_7d_mm": 52.6,
+   "lluvia_7d_mm": 53.2,
    "dias": {
     "2026-12-24": [
      1.7,
-     2.7
+     1.1
     ],
     "2026-12-25": [
      2.0,
@@ -6106,11 +6106,11 @@
    "umbral_mm": 10.0,
    "suelo_humedo": true,
    "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "lluvia_7d_mm": 46.1,
    "dias": {
     "2026-12-24": [
      1.3,
-     1.9
+     0.7
     ],
     "2026-12-25": [
      1.4,
@@ -6129,12 +6129,12 @@
    "cuando": "2026-12-25 01:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (46 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 46.4,
+   "suelo": "húmedo (48 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 48.1,
    "dias": {
     "2026-12-24": [
      1.7,
-     3.2
+     1.7
     ],
     "2026-12-25": [
      2.3,
@@ -6153,12 +6153,12 @@
    "cuando": "2026-12-24 15:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (13 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 13.0,
+   "suelo": "normal (14 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 13.7,
    "dias": {
     "2026-12-24": [
      0.7,
-     0.7
+     0.4
     ],
     "2026-12-25": [
      0.7,
@@ -6177,12 +6177,12 @@
    "cuando": "2026-12-25 21:00",
    "umbral_mm": 10.0,
    "suelo_humedo": true,
-   "suelo": "húmedo (41 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 41.0,
+   "suelo": "húmedo (44 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 43.8,
    "dias": {
     "2026-12-24": [
      3.5,
-     5.3
+     3.4
     ],
     "2026-12-25": [
      4.4,
@@ -6201,12 +6201,12 @@
    "cuando": "2026-12-25 19:00",
    "umbral_mm": 20.0,
    "suelo_humedo": false,
-   "suelo": "normal (14 mm en los últimos 7 días)",
-   "lluvia_7d_mm": 14.2,
+   "suelo": "normal (15 mm en los últimos 7 días)",
+   "lluvia_7d_mm": 14.7,
    "dias": {
     "2026-12-24": [
-     0.7,
-     0.8
+     0.4,
+     0.0
     ],
     "2026-12-25": [
      2.5,
