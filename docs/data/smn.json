@@ -1,6 +1,6 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-24 03:36",
+ "consultado": "2026-12-24 03:45",
  "alertas": [
   {
    "id": "2026_12_24_0452_cap_es",
@@ -182,6 +182,46 @@
      [
       -61.45,
       -30.74
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "2026_12_24_0639_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "desde": "2026-12-24T06:39:00-03:00",
+   "hasta": "2026-12-24T07:39:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
+   "zona": "SANTA FE: CONSTITUCION. ENTRE RIOS: GUALEGUAY - NOGOYA - TALA - VICTORIA. BUENOS AIRES: RAMALLO - SAN NICOLAS.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0639_cap_es.xml",
+   "desde_local": "24/12 06:39",
+   "hasta_local": "24/12 07:39",
+   "localidades": 2,
+   "poligonos": [
+    [
+     [
+      -59.77,
+      -33.54
+     ],
+     [
+      -60.4,
+      -33.39
+     ],
+     [
+      -59.77,
+      -32.25
+     ],
+     [
+      -59.15,
+      -32.42
+     ],
+     [
+      -59.77,
+      -33.54
      ]
     ]
    ]
@@ -19648,6 +19688,7 @@
   "Theobald": [
    "CAP_20261224034320_Tormenta_Llanura_alertas_alertas_10",
    "CAP_20261224034320_Tormenta_Patagonia_alertas_alertas_10",
+   "2026_12_24_0639_cap_es",
    "CAP_20261224034320_Tormenta_Llanura_alertas_alertas_47",
    "CAP_20261224034320_Tormenta_Patagonia_alertas_alertas_47"
   ],
@@ -19681,6 +19722,7 @@
   "Villa Constitución": [
    "CAP_20261224034320_Tormenta_Llanura_alertas_alertas_10",
    "CAP_20261224034320_Tormenta_Patagonia_alertas_alertas_10",
+   "2026_12_24_0639_cap_es",
    "CAP_20261224034320_Tormenta_Llanura_alertas_alertas_47",
    "CAP_20261224034320_Tormenta_Patagonia_alertas_alertas_47"
   ],
