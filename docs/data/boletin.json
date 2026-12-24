@@ -37,11 +37,25 @@
     "smap_m3m3": 0.131,
     "smap_percentil": 79,
     "smap_fecha": "2026-12-21 22:30 UTC",
+    "estimado_hoy_m3m3": 0.167,
+    "estimado_hoy_percentil": 100,
     "percentil": 79,
     "es_estimado": false,
     "estado": "normal"
    },
-   "secado": null
+   "secado": {
+    "dias_atras": 10,
+    "dias_adelante": 7,
+    "et0_ult_mm": 54.7,
+    "et0_ult_normal_mm": 57.2,
+    "et0_ult_pct": 96,
+    "radiacion_ult_pct": 100,
+    "nubosidad_ult_media": 58,
+    "nubosidad_ult_normal": 40,
+    "dias_nublados_ult": 3,
+    "et0_prox_mm": 41.0,
+    "et0_prox_pct": 104
+   }
   },
   {
    "cuenca": "Cosquin",
@@ -156,12 +170,6 @@
    "cuenca": "Capital",
    "nombre": "Capital (experimental)",
    "modelos": {
-    "GFS": {
-     "max_3h_mm": 7.9,
-     "umbral_mm": 7.7,
-     "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-24 03:00"
-    },
     "ICON": {
      "max_3h_mm": 6.5,
      "umbral_mm": 11.4,
@@ -226,28 +234,28 @@
     "nombre": "Sierras Chicas",
     "suelo_saturado": false,
     "prob": [
-     0.2,
-     0.01,
-     0.03,
-     0.0,
-     0.0,
-     0.0,
+     0.28,
      0.02,
+     0.04,
+     0.0,
+     0.0,
+     0.0,
+     0.03,
      0.02,
      0.03,
-     0.01
+     0.02
     ],
     "mm": [
-     14.5,
-     4.0,
+     15.6,
+     3.6,
      1.2,
      0.0,
      0.0,
-     0.1,
-     2.7,
+     0.0,
+     2.5,
      0.3,
-     0.6,
-     0.4
+     0.8,
+     0.5
     ]
    },
    "Cosquin": {
@@ -310,28 +318,28 @@
     "nombre": "Capital (experimental)",
     "suelo_saturado": true,
     "prob": [
-     0.71,
-     0.13,
+     0.59,
+     0.1,
      0.16,
      0.0,
      0.0,
-     0.01,
-     0.09,
-     0.07,
-     0.08,
-     0.07
+     0.0,
+     0.03,
+     0.04,
+     0.03,
+     0.01
     ],
     "mm": [
-     14.1,
-     4.1,
-     1.0,
+     12.8,
+     3.4,
+     1.2,
      0.0,
      0.0,
-     0.2,
-     2.2,
-     0.2,
-     0.7,
-     0.2
+     0.3,
+     1.9,
+     0.0,
+     0.0,
+     0.0
     ]
    }
   }
