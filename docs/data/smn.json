@@ -1,7 +1,51 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-25 17:45",
+ "consultado": "2026-12-25 18:00",
  "alertas": [
+  {
+   "id": "2026_12_25_2044_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-12-25T20:44:00-03:00",
+   "hasta": "2026-12-25T21:44:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
+   "zona": "SANTA FE: GRAL LOPEZ. BUENOS AIRES: FLORENTINO AMEGHINO - GRAL ARENALES - GRAL PINTO - GRAL VILLEGAS - JUNIN - L.  N.  ALEM - LINCOLN.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2044_cap_es.xml",
+   "desde_local": "25/12 20:44",
+   "hasta_local": "25/12 21:44",
+   "localidades": 5,
+   "poligonos": [
+    [
+     [
+      -62.4,
+      -34.71
+     ],
+     [
+      -62.39,
+      -34.19
+     ],
+     [
+      -61.32,
+      -34.08
+     ],
+     [
+      -61.13,
+      -34.39
+     ],
+     [
+      -61.25,
+      -34.75
+     ],
+     [
+      -62.4,
+      -34.71
+     ]
+    ]
+   ]
+  },
   {
    "id": "CAP_20261225170749_Tormenta_Llanura_alertas_alertas_10",
    "tipo": "alerta",
@@ -15568,6 +15612,7 @@
    "CAP_20261225170749_Tormenta_Llanura_alertas_alertas_69"
   ],
   "Aarón Castellanos": [
+   "2026_12_25_2044_cap_es",
    "CAP_20261225170749_Tormenta_Llanura_alertas_alertas_23",
    "CAP_20261225170751_Tormenta_Patagonia_alertas_alertas_23"
   ],
@@ -15628,10 +15673,12 @@
    "CAP_20261225170751_Tormenta_Patagonia_alertas_alertas_23"
   ],
   "Christophersen": [
+   "2026_12_25_2044_cap_es",
    "CAP_20261225170749_Tormenta_Llanura_alertas_alertas_23",
    "CAP_20261225170751_Tormenta_Patagonia_alertas_alertas_23"
   ],
   "Diego de Alvear": [
+   "2026_12_25_2044_cap_es",
    "CAP_20261225170749_Tormenta_Llanura_alertas_alertas_23",
    "CAP_20261225170751_Tormenta_Patagonia_alertas_alertas_23"
   ],
@@ -15700,6 +15747,7 @@
    "CAP_20261225170751_Tormenta_Patagonia_alertas_alertas_23"
   ],
   "San Gregorio": [
+   "2026_12_25_2044_cap_es",
    "CAP_20261225170749_Tormenta_Llanura_alertas_alertas_23",
    "CAP_20261225170751_Tormenta_Patagonia_alertas_alertas_23"
   ],
@@ -15720,6 +15768,7 @@
    "CAP_20261225170751_Tormenta_Patagonia_alertas_alertas_23"
   ],
   "Teodelina": [
+   "2026_12_25_2044_cap_es",
    "CAP_20261225170749_Tormenta_Llanura_alertas_alertas_23",
    "CAP_20261225170751_Tormenta_Patagonia_alertas_alertas_23"
   ],
