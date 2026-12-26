@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-26 15:00",
+ "generado": "2026-12-26 18:00",
  "horas": 48,
- "smap_atraso_dias": 2.8,
+ "smap_atraso_dias": 1.9,
  "cuencas": [
   {
    "cuenca": "SierrasChicas",
@@ -34,12 +34,10 @@
    "nivel": "verde",
    "nivel_por_lluvia": "verde",
    "suelo": {
-    "smap_m3m3": 0.134,
-    "smap_percentil": 85,
-    "smap_fecha": "2026-12-23 22:30 UTC",
-    "estimado_hoy_m3m3": 0.15,
-    "estimado_hoy_percentil": 97,
-    "percentil": 85,
+    "smap_m3m3": 0.154,
+    "smap_percentil": 99,
+    "smap_fecha": "2026-12-24 22:30 UTC",
+    "percentil": 99,
     "es_estimado": false,
     "estado": "saturado"
    },
@@ -53,8 +51,8 @@
     "nubosidad_ult_media": 67,
     "nubosidad_ult_normal": 41,
     "dias_nublados_ult": 4,
-    "et0_prox_mm": 43.8,
-    "et0_prox_pct": 112
+    "et0_prox_mm": 43.7,
+    "et0_prox_pct": 111
    }
   },
   {
@@ -88,12 +86,12 @@
    "nivel": "verde",
    "nivel_por_lluvia": "verde",
    "suelo": {
-    "smap_m3m3": 0.138,
-    "smap_percentil": 87,
-    "smap_fecha": "2026-12-23 22:30 UTC",
-    "estimado_hoy_m3m3": 0.152,
-    "estimado_hoy_percentil": 99,
-    "percentil": 87,
+    "smap_m3m3": 0.154,
+    "smap_percentil": 99,
+    "smap_fecha": "2026-12-24 22:30 UTC",
+    "estimado_hoy_m3m3": 0.158,
+    "estimado_hoy_percentil": 100,
+    "percentil": 99,
     "es_estimado": false,
     "estado": "saturado"
    },
@@ -107,8 +105,8 @@
     "nubosidad_ult_media": 64,
     "nubosidad_ult_normal": 42,
     "dias_nublados_ult": 2,
-    "et0_prox_mm": 41.8,
-    "et0_prox_pct": 111
+    "et0_prox_mm": 42.3,
+    "et0_prox_pct": 112
    }
   },
   {
@@ -142,12 +140,12 @@
    "nivel": "verde",
    "nivel_por_lluvia": "verde",
    "suelo": {
-    "smap_m3m3": 0.172,
-    "smap_percentil": 92,
-    "smap_fecha": "2026-12-23 22:30 UTC",
-    "estimado_hoy_m3m3": 0.178,
-    "estimado_hoy_percentil": 98,
-    "percentil": 92,
+    "smap_m3m3": 0.181,
+    "smap_percentil": 99,
+    "smap_fecha": "2026-12-24 22:30 UTC",
+    "estimado_hoy_m3m3": 0.173,
+    "estimado_hoy_percentil": 93,
+    "percentil": 99,
     "es_estimado": false,
     "estado": "saturado"
    },
@@ -180,6 +178,12 @@
      "umbral_mm": 11.4,
      "fuente_umbral": "24 h antes",
      "cuando": null
+    },
+    "ECMWF": {
+     "max_3h_mm": 0.0,
+     "umbral_mm": 12.1,
+     "fuente_umbral": "24 h antes",
+     "cuando": null
     }
    },
    "ensambles": {
@@ -190,12 +194,12 @@
    "nivel": "verde",
    "nivel_por_lluvia": "verde",
    "suelo": {
-    "smap_m3m3": 0.194,
-    "smap_percentil": 94,
-    "smap_fecha": "2026-12-23 22:30 UTC",
-    "estimado_hoy_m3m3": 0.19,
-    "estimado_hoy_percentil": 91,
-    "percentil": 94,
+    "smap_m3m3": 0.208,
+    "smap_percentil": 98,
+    "smap_fecha": "2026-12-24 22:30 UTC",
+    "estimado_hoy_m3m3": 0.205,
+    "estimado_hoy_percentil": 97,
+    "percentil": 98,
     "es_estimado": false,
     "estado": "saturado"
    },
@@ -209,8 +213,8 @@
     "nubosidad_ult_media": 62,
     "nubosidad_ult_normal": 40,
     "dias_nublados_ult": 3,
-    "et0_prox_mm": 46.0,
-    "et0_prox_pct": 115
+    "et0_prox_mm": 45.6,
+    "et0_prox_pct": 114
    }
   }
  ],
@@ -232,28 +236,28 @@
     "nombre": "Sierras Chicas",
     "suelo_saturado": true,
     "prob": [
-     0.26,
-     0.0,
-     0.0,
-     0.03,
-     0.29,
-     0.03,
+     0.18,
      0.0,
      0.0,
      0.02,
-     0.1
+     0.23,
+     0.02,
+     0.0,
+     0.02,
+     0.02,
+     0.08
     ],
     "mm": [
-     4.8,
+     3.7,
      0.0,
      0.0,
      0.1,
-     8.3,
+     6.5,
      0.0,
      0.0,
-     0.0,
-     0.2,
-     2.0
+     0.1,
+     0.9,
+     2.6
     ]
    },
    "Cosquin": {
