@@ -1,7 +1,99 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-25 23:00",
+ "consultado": "2026-12-25 23:15",
  "alertas": [
+  {
+   "id": "2026_12_26_0157_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-12-26T01:57:00-03:00",
+   "hasta": "2026-12-26T03:57:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
+   "zona": "LA RIOJA: CHAMICAL - GRAL A.  V.  PENALOZA - GRAL BELGRANO - GRAL JUAN F.  QUIROGA - GRAL OCAMPO - INDEPENDENCIA - LA RIOJA. CORDOBA: CRUZ DEL EJE - MINAS.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0157_cap_es.xml",
+   "desde_local": "26/12 01:57",
+   "hasta_local": "26/12 03:57",
+   "localidades": 1,
+   "poligonos": [
+    [
+     [
+      -67.18,
+      -30.12
+     ],
+     [
+      -67.1,
+      -30.65
+     ],
+     [
+      -65.37,
+      -31.0
+     ],
+     [
+      -65.23,
+      -30.28
+     ],
+     [
+      -67.18,
+      -30.12
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "2026_12_26_0203_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-12-26T02:03:00-03:00",
+   "hasta": "2026-12-26T04:03:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
+   "zona": "SANTA FE: CASTELLANOS - SAN MARTIN. CORDOBA: RIO PRIMERO - RIO SEGUNDO - SAN JUSTO.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0203_cap_es.xml",
+   "desde_local": "26/12 02:03",
+   "hasta_local": "26/12 04:03",
+   "localidades": 38,
+   "poligonos": [
+    [
+     [
+      -62.41,
+      -30.61
+     ],
+     [
+      -63.71,
+      -31.33
+     ],
+     [
+      -63.37,
+      -31.56
+     ],
+     [
+      -61.69,
+      -32.08
+     ],
+     [
+      -61.63,
+      -31.79
+     ],
+     [
+      -61.61,
+      -31.41
+     ],
+     [
+      -61.44,
+      -30.87
+     ],
+     [
+      -62.41,
+      -30.61
+     ]
+    ]
+   ]
+  },
   {
    "id": "CAP_20261225225248_Tormenta_Cordillera_alertas_alertas_10",
    "tipo": "alerta",
@@ -30548,7 +30640,8 @@
    "CAP_20261225225248_Tormenta_Cordillera_alertas_alertas_7"
   ],
   "Serrezuela": [
-   "CAP_20261225225248_Tormenta_Cordillera_alertas_alertas_7"
+   "CAP_20261225225248_Tormenta_Cordillera_alertas_alertas_7",
+   "2026_12_26_0157_cap_es"
   ],
   "Santa Ana": [
    "CAP_20261225225248_Tormenta_Cordillera_alertas_alertas_7"
@@ -32364,6 +32457,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32414,6 +32508,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32424,6 +32519,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32454,6 +32550,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32474,6 +32571,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32484,6 +32582,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32494,6 +32593,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32504,6 +32604,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32514,6 +32615,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32544,6 +32646,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32554,6 +32657,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32574,6 +32678,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32614,6 +32719,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32634,6 +32740,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32644,6 +32751,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32654,6 +32762,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32674,6 +32783,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32694,6 +32804,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32714,6 +32825,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32744,6 +32856,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32794,6 +32907,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32844,6 +32958,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32894,6 +33009,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32974,6 +33090,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -32984,6 +33101,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33014,6 +33132,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33044,6 +33163,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33074,6 +33194,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33094,6 +33215,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33154,6 +33276,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33214,6 +33337,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33264,6 +33388,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33284,6 +33409,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33314,6 +33440,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33334,6 +33461,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33344,6 +33472,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33354,6 +33483,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
@@ -33374,6 +33504,7 @@
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_49",
    "CAP_20261225220329_Tormenta_Llanura_alertas_alertas_49",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_49",
+   "2026_12_26_0203_cap_es",
    "CAP_20261225225224_Tormenta_Llanura_alertas_alertas_71",
    "CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_71",
    "CAP_20261225220306_Tormenta_Patagonia_alertas_alertas_67",
