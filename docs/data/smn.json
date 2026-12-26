@@ -1,51 +1,7 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-26 01:45",
+ "consultado": "2026-12-26 02:01",
  "alertas": [
-  {
-   "id": "2026_12_26_0348_cap_es",
-   "tipo": "aviso a corto plazo",
-   "evento": "Tormentas fuertes",
-   "nivel": "naranja",
-   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "desde": "2026-12-26T03:48:00-03:00",
-   "hasta": "2026-12-26T04:48:00-03:00",
-   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
-   "zona": "CORDOBA: COLON - CRUZ DEL EJE - ISCHILIN - PUNILLA - RIO PRIMERO - TOTORAL.",
-   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0348_cap_es.xml",
-   "desde_local": "26/12 03:48",
-   "hasta_local": "26/12 04:48",
-   "localidades": 35,
-   "poligonos": [
-    [
-     [
-      -64.66,
-      -30.77
-     ],
-     [
-      -64.52,
-      -30.88
-     ],
-     [
-      -64.5,
-      -31.26
-     ],
-     [
-      -63.59,
-      -31.18
-     ],
-     [
-      -63.39,
-      -30.54
-     ],
-     [
-      -64.66,
-      -30.77
-     ]
-    ]
-   ]
-  },
   {
    "id": "2026_12_26_0415_cap_es",
    "tipo": "aviso a corto plazo",
@@ -189,6 +145,50 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "2026_12_26_0445_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-12-26T04:45:00-03:00",
+   "hasta": "2026-12-26T06:45:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
+   "zona": "CORDOBA: COLON - ISCHILIN - PUNILLA - RIO PRIMERO - TOTORAL - TULUMBA.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0445_cap_es.xml",
+   "desde_local": "26/12 04:45",
+   "hasta_local": "26/12 06:45",
+   "localidades": 17,
+   "poligonos": [
+    [
+     [
+      -64.42,
+      -30.48
+     ],
+     [
+      -64.52,
+      -30.96
+     ],
+     [
+      -64.04,
+      -31.05
+     ],
+     [
+      -63.16,
+      -31.19
+     ],
+     [
+      -62.98,
+      -30.5
+     ],
+     [
+      -64.42,
+      -30.48
+     ]
+    ]
+   ]
   }
  ],
  "localidades": {
@@ -306,116 +306,13 @@
   "Villa Santa Cruz del Lago": [
    "2026_12_26_0221_cap_es"
   ],
-  "Rio Ceballos": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Cosquin": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Unquillo": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "La Granja": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Salsipuedes": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Ascochinga": [
-   "2026_12_26_0348_cap_es"
-  ],
   "San Marcos Sierras": [
-   "2026_12_26_0348_cap_es",
    "2026_12_26_0415_cap_es"
-  ],
-  "La Falda": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Villa Giardino": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Jesús María": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Villa Cerro Azul": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Huerta Grande": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Valle Hermoso": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Agua de Oro": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Capilla del Monte": [
-   "2026_12_26_0348_cap_es",
-   "2026_12_26_0415_cap_es"
-  ],
-  "Colonia Caroya": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Villa del Totoral": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Casa Grande": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Colonia Hogar": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "El Sauce": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Santa Isabel": [
-   "2026_12_26_0348_cap_es",
-   "2026_12_26_0415_cap_es"
-  ],
-  "Paraje San Pellegrino": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "General Paz": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "La Cumbre": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "La Pampa": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Quebrada de Luna": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "San Vicente": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Cañada Martel": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Charbonier": [
-   "2026_12_26_0348_cap_es",
-   "2026_12_26_0415_cap_es"
-  ],
-  "Las Manzanas": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Canteras el Sauce": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "El Manzano": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "El Rincon": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Los Cocos": [
-   "2026_12_26_0348_cap_es"
-  ],
-  "Sinsacate": [
-   "2026_12_26_0348_cap_es"
   ],
   "San José de las Salinas": [
+   "2026_12_26_0415_cap_es"
+  ],
+  "Capilla del Monte": [
    "2026_12_26_0415_cap_es"
   ],
   "Quilino": [
@@ -425,6 +322,9 @@
    "2026_12_26_0415_cap_es"
   ],
   "Los Sauces": [
+   "2026_12_26_0415_cap_es"
+  ],
+  "Santa Isabel": [
    "2026_12_26_0415_cap_es"
   ],
   "Las Palmas": [
@@ -442,6 +342,9 @@
   "Jaime Peter": [
    "2026_12_26_0415_cap_es"
   ],
+  "Charbonier": [
+   "2026_12_26_0415_cap_es"
+  ],
   "Huascha": [
    "2026_12_26_0415_cap_es"
   ],
@@ -456,6 +359,57 @@
   ],
   "San Pedro de Toyos": [
    "2026_12_26_0415_cap_es"
+  ],
+  "Ascochinga": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Jesús María": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Colonia Caroya": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Villa del Totoral": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Colonia Hogar": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Paraje San Pellegrino": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "La Pampa": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Villa Albertina": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Cañada Martel": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Ischilín": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Ischilín Viejo": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Las Manzanas": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "El Rincon": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Los Cocos": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Los Pozos": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Sinsacate": [
+   "2026_12_26_0445_cap_es"
+  ],
+  "Villa Gutierrez": [
+   "2026_12_26_0445_cap_es"
   ]
  },
  "localidades_santafe": {
