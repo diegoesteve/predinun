@@ -1,59 +1,7 @@
 {
  "fuente": "Servicio Meteorológico Nacional, ssl.smn.gob.ar/CAP",
- "consultado": "2026-12-26 02:15",
+ "consultado": "2026-12-26 02:31",
  "alertas": [
-  {
-   "id": "2026_12_26_0221_cap_es",
-   "tipo": "aviso a corto plazo",
-   "evento": "Tormentas fuertes",
-   "nivel": "naranja",
-   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "desde": "2026-12-26T02:21:00-03:00",
-   "hasta": "2026-12-26T05:21:00-03:00",
-   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
-   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
-   "zona": "CORDOBA: CRUZ DEL EJE - MINAS - POCHO - PUNILLA.",
-   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0221_cap_es.xml",
-   "desde_local": "26/12 02:21",
-   "hasta_local": "26/12 05:21",
-   "localidades": 38,
-   "poligonos": [
-    [
-     [
-      -65.74,
-      -30.94
-     ],
-     [
-      -65.72,
-      -31.44
-     ],
-     [
-      -65.06,
-      -31.38
-     ],
-     [
-      -64.5,
-      -31.41
-     ],
-     [
-      -64.56,
-      -30.93
-     ],
-     [
-      -65.24,
-      -30.38
-     ],
-     [
-      -65.34,
-      -31.03
-     ],
-     [
-      -65.74,
-      -30.94
-     ]
-    ]
-   ]
-  },
   {
    "id": "2026_12_26_0357_cap_es",
    "tipo": "aviso a corto plazo",
@@ -149,123 +97,57 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "2026_12_26_0514_cap_es",
+   "tipo": "aviso a corto plazo",
+   "evento": "Tormentas fuertes",
+   "nivel": "naranja",
+   "titulo": "AVISO NARANJA POR TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "desde": "2026-12-26T05:14:00-03:00",
+   "hasta": "2026-12-26T07:14:00-03:00",
+   "descripcion": "TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO",
+   "instruccion": "Retirá o asegurá objetos que puedan ser arrojados por el viento. Cerrá y alejate de puertas y ventanas. No te refugies debajo de marquesinas, carteles publicitarios, árboles o postes. Permanecé en construcciones cerradas como casas, escuelas o edificios públicos. Desconectá los electrodomésticos y cortá el suministro eléctrico si ingresa agua. Alejate de zonas inundables y no ingreses en calles anegadas. Mantenete alejado de artefactos eléctricos y evitá el uso de teléfonos con cable. Si estás al aire libre, buscá refugio inmediato en un edificio, casa o vehículo cerrado. Para minimizar el rie",
+   "zona": "SANTIAGO DEL ESTERO: AGUIRRE - ATAMISQUI - AVELLANEDA - BELGRANO - MITRE - OJO DE AGUA - QUEBRACHOS - RIVADAVIA - SALAVINA. SANTA FE: 9 DE JULIO - SAN CRISTOBAL.",
+   "url": "https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0514_cap_es.xml",
+   "desde_local": "26/12 05:14",
+   "hasta_local": "26/12 07:14",
+   "localidades": 4,
+   "poligonos": [
+    [
+     [
+      -63.69,
+      -28.61
+     ],
+     [
+      -63.9,
+      -28.94
+     ],
+     [
+      -62.47,
+      -29.71
+     ],
+     [
+      -62.46,
+      -29.98
+     ],
+     [
+      -61.86,
+      -30.08
+     ],
+     [
+      -61.63,
+      -29.34
+     ],
+     [
+      -63.69,
+      -28.61
+     ]
+    ]
+   ]
   }
  ],
  "localidades": {
-  "Villa de Soto": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "San Carlos Minas": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Salsacate": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Cabalango": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Tanti": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Cruz de Caña": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Bañado de Soto": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Santa Ana": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "La Higuera": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Tala Cañada": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Taninga": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Las Cañadas": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Agua de Crespin": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Estancia Vieja": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Chancaní": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Characato": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Paraje Puesto del Gallo": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Tres Árboles": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Los Talares": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Rumi Huasi": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Villa Flor Serrana": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Piedras Amontonadas": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Paraje Palo Parado": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Sauce de los Quevedos": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "La Argentina": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Piedras Anchas": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Guasapampa": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "San Geronimo": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Talaini": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Cañada de Salas": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Canteras Quilpo": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Cienaga del Coro": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Estancia de Guadalupe": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Las Playas": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Media Naranja": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Tosno": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Tuclame": [
-   "2026_12_26_0221_cap_es"
-  ],
-  "Villa Santa Cruz del Lago": [
-   "2026_12_26_0221_cap_es"
-  ],
   "Ascochinga": [
    "2026_12_26_0445_cap_es"
   ],
@@ -504,6 +386,18 @@
   ],
   "Ñanducita": [
    "2026_12_26_0357_cap_es"
+  ],
+  "Ceres": [
+   "2026_12_26_0514_cap_es"
+  ],
+  "Hersilia": [
+   "2026_12_26_0514_cap_es"
+  ],
+  "Logroño": [
+   "2026_12_26_0514_cap_es"
+  ],
+  "Montefiore": [
+   "2026_12_26_0514_cap_es"
   ]
  }
 }
