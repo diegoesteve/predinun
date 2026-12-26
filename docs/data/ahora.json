@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-25 21:00",
+ "actualizado": "2026-12-25 21:13",
  "boletin_generado": "2026-12-25 19:00",
  "zonas": [
   {
    "zona": "Córdoba / La Calera",
-   "estado": "normal"
+   "estado": "naranja"
   },
   {
    "zona": "Punilla norte",
@@ -12,7 +12,7 @@
   },
   {
    "zona": "Punilla sur / San Antonio",
-   "estado": "normal"
+   "estado": "naranja"
   },
   {
    "zona": "Sierras Chicas",
@@ -44,20 +44,20 @@
    "cuenca": "SanAntonio_CPaz",
    "nombre": "San Antonio / Carlos Paz",
    "zona_estaciones": "Punilla sur / San Antonio",
-   "nivel": "amarillo",
-   "estaciones": "verde",
+   "nivel": "naranja",
+   "estaciones": "naranja",
    "pronostico": "amarillo",
-   "motivo": "pronóstico 48 h: amarillo",
+   "motivo": "estaciones: naranja; pronóstico 48 h: amarillo",
    "suelo": "saturado"
   },
   {
    "cuenca": "Capital",
    "nombre": "Capital (experimental)",
    "zona_estaciones": "Córdoba / La Calera",
-   "nivel": "amarillo",
-   "estaciones": "verde",
+   "nivel": "naranja",
+   "estaciones": "naranja",
    "pronostico": "amarillo",
-   "motivo": "pronóstico 48 h: amarillo",
+   "motivo": "estaciones: naranja; pronóstico 48 h: amarillo",
    "suelo": "saturado"
   }
  ],
