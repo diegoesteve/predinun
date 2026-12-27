@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-27 10:00",
+ "generado": "2026-12-27 15:00",
  "horas": 48,
- "smap_atraso_dias": 2.6,
+ "smap_atraso_dias": 2.8,
  "cuencas": [
   {
    "cuenca": "SierrasChicas",
@@ -20,10 +20,10 @@
      "cuando": null
     },
     "ECMWF": {
-     "max_3h_mm": 0.0,
+     "max_3h_mm": 0.6,
      "umbral_mm": 12.3,
      "fuente_umbral": "24 h antes",
-     "cuando": null
+     "cuando": "2026-12-29 15:00"
     }
    },
    "ensambles": {
@@ -37,8 +37,8 @@
     "smap_m3m3": 0.154,
     "smap_percentil": 99,
     "smap_fecha": "2026-12-24 22:30 UTC",
-    "estimado_hoy_m3m3": 0.159,
-    "estimado_hoy_percentil": 100,
+    "estimado_hoy_m3m3": 0.155,
+    "estimado_hoy_percentil": 99,
     "percentil": 99,
     "es_estimado": false,
     "estado": "saturado"
@@ -74,10 +74,10 @@
      "cuando": null
     },
     "ECMWF": {
-     "max_3h_mm": 0.0,
+     "max_3h_mm": 0.1,
      "umbral_mm": 10.6,
      "fuente_umbral": "24 h antes",
-     "cuando": null
+     "cuando": "2026-12-29 15:00"
     }
    },
    "ensambles": {
@@ -91,8 +91,8 @@
     "smap_m3m3": 0.154,
     "smap_percentil": 99,
     "smap_fecha": "2026-12-24 22:30 UTC",
-    "estimado_hoy_m3m3": 0.155,
-    "estimado_hoy_percentil": 100,
+    "estimado_hoy_m3m3": 0.151,
+    "estimado_hoy_percentil": 99,
     "percentil": 99,
     "es_estimado": false,
     "estado": "saturado"
@@ -116,10 +116,10 @@
    "nombre": "San Antonio / Carlos Paz",
    "modelos": {
     "GFS": {
-     "max_3h_mm": 0.0,
+     "max_3h_mm": 0.1,
      "umbral_mm": 10.1,
      "fuente_umbral": "24 h antes",
-     "cuando": null
+     "cuando": "2026-12-29 15:00"
     },
     "ICON": {
      "max_3h_mm": 0.0,
@@ -145,8 +145,8 @@
     "smap_m3m3": 0.181,
     "smap_percentil": 99,
     "smap_fecha": "2026-12-24 22:30 UTC",
-    "estimado_hoy_m3m3": 0.17,
-    "estimado_hoy_percentil": 89,
+    "estimado_hoy_m3m3": 0.166,
+    "estimado_hoy_percentil": 85,
     "percentil": 99,
     "es_estimado": false,
     "estado": "saturado"
@@ -199,8 +199,8 @@
     "smap_m3m3": 0.208,
     "smap_percentil": 98,
     "smap_fecha": "2026-12-24 22:30 UTC",
-    "estimado_hoy_m3m3": 0.196,
-    "estimado_hoy_percentil": 95,
+    "estimado_hoy_m3m3": 0.192,
+    "estimado_hoy_percentil": 93,
     "percentil": 98,
     "es_estimado": false,
     "estado": "saturado"
@@ -240,26 +240,26 @@
     "prob": [
      0.0,
      0.0,
-     0.0,
-     0.22,
-     0.01,
-     0.01,
      0.02,
+     0.29,
+     0.01,
+     0.01,
      0.03,
-     0.22,
-     0.22
+     0.07,
+     0.24,
+     0.21
     ],
     "mm": [
      0.0,
      0.0,
-     0.2,
-     5.0,
+     0.6,
+     6.3,
      0.0,
      0.0,
-     0.1,
-     1.1,
-     6.1,
-     6.2
+     0.5,
+     1.7,
+     6.4,
+     6.6
     ]
    },
    "Cosquin": {
@@ -269,25 +269,25 @@
      0.0,
      0.0,
      0.0,
-     0.19,
-     0.01,
-     0.01,
+     0.25,
+     0.0,
      0.01,
      0.04,
-     0.17,
+     0.04,
+     0.18,
      0.19
     ],
     "mm": [
      0.0,
      0.0,
-     0.3,
-     5.0,
-     0.0,
-     0.0,
+     0.6,
+     6.3,
      0.1,
-     1.2,
-     5.8,
-     6.3
+     0.1,
+     0.6,
+     1.7,
+     6.4,
+     7.4
     ]
    },
    "SanAntonio_CPaz": {
@@ -296,26 +296,26 @@
     "prob": [
      0.0,
      0.0,
-     0.0,
-     0.28,
+     0.03,
+     0.34,
      0.01,
      0.02,
-     0.05,
-     0.07,
-     0.19,
+     0.09,
+     0.09,
+     0.23,
      0.27
     ],
     "mm": [
-     0.0,
-     0.0,
-     0.7,
-     5.4,
-     0.0,
-     0.0,
      0.1,
-     1.7,
+     0.0,
+     1.5,
+     6.4,
+     0.4,
+     0.1,
+     0.6,
+     2.1,
      6.6,
-     8.0
+     7.9
     ]
    },
    "Capital": {
@@ -324,26 +324,26 @@
     "prob": [
      0.0,
      0.0,
-     0.0,
-     0.23,
+     0.02,
+     0.3,
      0.0,
      0.01,
-     0.04,
      0.07,
-     0.26,
-     0.3
+     0.12,
+     0.28,
+     0.29
     ],
     "mm": [
      0.0,
      0.0,
-     0.1,
-     3.9,
+     0.4,
+     5.1,
      0.0,
      0.0,
-     0.0,
-     0.8,
-     7.1,
-     7.3
+     0.3,
+     1.3,
+     7.7,
+     6.4
     ]
    }
   }
