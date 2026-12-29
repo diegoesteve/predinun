@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-29 03:00",
+ "generado": "2026-12-29 04:00",
  "horas": 48,
- "smap_atraso_dias": 2.3,
+ "smap_atraso_dias": 2.4,
  "cuencas": [
   {
    "cuenca": "SierrasChicas",
@@ -14,13 +14,13 @@
      "cuando": "2026-12-30 06:00"
     },
     "ICON": {
-     "max_3h_mm": 5.8,
+     "max_3h_mm": 14.8,
      "umbral_mm": 14.0,
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-30 04:00"
     },
     "ECMWF": {
-     "max_3h_mm": 2.3,
+     "max_3h_mm": 3.9,
      "umbral_mm": 12.3,
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-30 02:00"
@@ -32,17 +32,30 @@
     "ICON EPS": 0.25
    },
    "nivel": "naranja",
-   "nivel_por_lluvia": "amarillo",
+   "nivel_por_lluvia": "naranja",
    "suelo": {
     "smap_m3m3": 0.151,
     "smap_percentil": 97,
     "smap_fecha": "2026-12-26 22:30 UTC",
+    "estimado_hoy_m3m3": 0.134,
+    "estimado_hoy_percentil": 85,
     "percentil": 97,
     "es_estimado": false,
     "estado": "saturado"
    },
-   "agravado_por_suelo": true,
-   "secado": null
+   "secado": {
+    "dias_atras": 10,
+    "dias_adelante": 7,
+    "et0_ult_mm": 56.2,
+    "et0_ult_normal_mm": 56.7,
+    "et0_ult_pct": 99,
+    "radiacion_ult_pct": 106,
+    "nubosidad_ult_media": 50,
+    "nubosidad_ult_normal": 41,
+    "dias_nublados_ult": 4,
+    "et0_prox_mm": 40.0,
+    "et0_prox_pct": 103
+   }
   },
   {
    "cuenca": "Cosquin",
@@ -55,13 +68,13 @@
      "cuando": "2026-12-30 05:00"
     },
     "ICON": {
-     "max_3h_mm": 7.0,
+     "max_3h_mm": 12.1,
      "umbral_mm": 12.3,
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-30 04:00"
     },
     "ECMWF": {
-     "max_3h_mm": 1.9,
+     "max_3h_mm": 3.0,
      "umbral_mm": 10.6,
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-30 02:00"
@@ -78,8 +91,6 @@
     "smap_m3m3": 0.15,
     "smap_percentil": 98,
     "smap_fecha": "2026-12-26 22:30 UTC",
-    "estimado_hoy_m3m3": 0.132,
-    "estimado_hoy_percentil": 70,
     "percentil": 98,
     "es_estimado": false,
     "estado": "saturado"
@@ -95,8 +106,8 @@
     "nubosidad_ult_media": 47,
     "nubosidad_ult_normal": 43,
     "dias_nublados_ult": 1,
-    "et0_prox_mm": 37.5,
-    "et0_prox_pct": 100
+    "et0_prox_mm": 39.0,
+    "et0_prox_pct": 104
    }
   },
   {
@@ -110,16 +121,16 @@
      "cuando": "2026-12-30 05:00"
     },
     "ICON": {
-     "max_3h_mm": 8.8,
+     "max_3h_mm": 7.1,
      "umbral_mm": 9.7,
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-30 04:00"
     },
     "ECMWF": {
-     "max_3h_mm": 1.9,
+     "max_3h_mm": 1.6,
      "umbral_mm": 8.8,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-30 02:00"
+     "cuando": "2026-12-30 01:00"
     }
    },
    "ensambles": {
@@ -133,8 +144,8 @@
     "smap_m3m3": 0.18,
     "smap_percentil": 99,
     "smap_fecha": "2026-12-26 22:30 UTC",
-    "estimado_hoy_m3m3": 0.162,
-    "estimado_hoy_percentil": 78,
+    "estimado_hoy_m3m3": 0.163,
+    "estimado_hoy_percentil": 80,
     "percentil": 99,
     "es_estimado": false,
     "estado": "saturado"
@@ -150,28 +161,22 @@
     "nubosidad_ult_media": 49,
     "nubosidad_ult_normal": 43,
     "dias_nublados_ult": 3,
-    "et0_prox_mm": 37.3,
-    "et0_prox_pct": 100
+    "et0_prox_mm": 38.1,
+    "et0_prox_pct": 103
    }
   },
   {
    "cuenca": "Capital",
    "nombre": "Capital (experimental)",
    "modelos": {
-    "GFS": {
-     "max_3h_mm": 21.0,
-     "umbral_mm": 7.7,
-     "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-30 06:00"
-    },
     "ICON": {
-     "max_3h_mm": 7.5,
+     "max_3h_mm": 16.6,
      "umbral_mm": 11.4,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-30 00:00"
+     "cuando": "2026-12-29 23:00"
     },
     "ECMWF": {
-     "max_3h_mm": 4.6,
+     "max_3h_mm": 1.0,
      "umbral_mm": 12.1,
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-30 02:00"
@@ -189,7 +194,7 @@
     "smap_percentil": 97,
     "smap_fecha": "2026-12-26 22:30 UTC",
     "estimado_hoy_m3m3": 0.185,
-    "estimado_hoy_percentil": 85,
+    "estimado_hoy_percentil": 86,
     "percentil": 97,
     "es_estimado": false,
     "estado": "saturado"
@@ -205,8 +210,8 @@
     "nubosidad_ult_media": 46,
     "nubosidad_ult_normal": 41,
     "dias_nublados_ult": 3,
-    "et0_prox_mm": 39.5,
-    "et0_prox_pct": 100
+    "et0_prox_mm": 41.9,
+    "et0_prox_pct": 106
    }
   }
  ],
@@ -312,28 +317,28 @@
     "nombre": "Capital (experimental)",
     "suelo_saturado": true,
     "prob": [
-     0.21,
-     0.68,
+     0.06,
+     0.59,
      0.0,
      0.0,
-     0.03,
-     0.11,
+     0.05,
      0.17,
-     0.23,
-     0.19,
-     0.18
+     0.25,
+     0.34,
+     0.29,
+     0.26
     ],
     "mm": [
-     3.8,
-     8.9,
+     2.5,
+     9.3,
      0.0,
      0.0,
-     0.0,
-     1.9,
-     3.4,
-     5.8,
-     5.1,
-     3.7
+     0.1,
+     2.8,
+     4.6,
+     8.6,
+     7.7,
+     5.6
     ]
    }
   }
