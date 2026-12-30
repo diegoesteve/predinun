@@ -1,23 +1,23 @@
 {
- "generado": "2026-12-29 21:00",
+ "generado": "2026-12-30 03:00",
  "horas": 48,
- "smap_atraso_dias": 2.1,
+ "smap_atraso_dias": 2.3,
  "cuencas": [
   {
    "cuenca": "SierrasChicas",
    "nombre": "Sierras Chicas",
    "modelos": {
     "GFS": {
-     "max_3h_mm": 21.6,
+     "max_3h_mm": 27.9,
      "umbral_mm": 9.9,
      "fuente_umbral": "24 h antes",
      "cuando": "2026-12-30 06:00"
     },
     "ICON": {
-     "max_3h_mm": 6.4,
+     "max_3h_mm": 2.2,
      "umbral_mm": 14.0,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-29 23:00"
+     "cuando": "2026-12-30 04:00"
     },
     "ECMWF": {
      "max_3h_mm": 6.1,
@@ -28,11 +28,11 @@
    },
    "ensambles": {
     "ECMWF ENS": 0.02,
-    "GFS ENS": 0.45,
-    "ICON EPS": 0.4
+    "GFS ENS": 0.71,
+    "ICON EPS": 0.17
    },
    "nivel": "naranja",
-   "nivel_por_lluvia": "amarillo",
+   "nivel_por_lluvia": "naranja",
    "suelo": {
     "smap_m3m3": 0.146,
     "smap_percentil": 95,
@@ -41,36 +41,23 @@
     "es_estimado": false,
     "estado": "saturado"
    },
-   "agravado_por_suelo": true,
-   "secado": {
-    "dias_atras": 10,
-    "dias_adelante": 7,
-    "et0_ult_mm": 56.2,
-    "et0_ult_normal_mm": 56.7,
-    "et0_ult_pct": 99,
-    "radiacion_ult_pct": 106,
-    "nubosidad_ult_media": 50,
-    "nubosidad_ult_normal": 41,
-    "dias_nublados_ult": 4,
-    "et0_prox_mm": 38.6,
-    "et0_prox_pct": 99
-   }
+   "secado": null
   },
   {
    "cuenca": "Cosquin",
    "nombre": "Cosquín",
    "modelos": {
     "GFS": {
-     "max_3h_mm": 20.4,
+     "max_3h_mm": 23.8,
      "umbral_mm": 13.0,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-30 06:00"
+     "cuando": "2026-12-30 05:00"
     },
     "ICON": {
-     "max_3h_mm": 6.3,
+     "max_3h_mm": 0.7,
      "umbral_mm": 12.3,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-30 01:00"
+     "cuando": "2026-12-30 03:00"
     },
     "ECMWF": {
      "max_3h_mm": 3.0,
@@ -80,9 +67,9 @@
     }
    },
    "ensambles": {
-    "ECMWF ENS": 0.1,
-    "GFS ENS": 0.26,
-    "ICON EPS": 0.33
+    "ECMWF ENS": 0.12,
+    "GFS ENS": 0.52,
+    "ICON EPS": 0.17
    },
    "nivel": "naranja",
    "nivel_por_lluvia": "amarillo",
@@ -90,8 +77,8 @@
     "smap_m3m3": 0.147,
     "smap_percentil": 95,
     "smap_fecha": "2026-12-27 22:30 UTC",
-    "estimado_hoy_m3m3": 0.14,
-    "estimado_hoy_percentil": 88,
+    "estimado_hoy_m3m3": 0.144,
+    "estimado_hoy_percentil": 92,
     "percentil": 95,
     "es_estimado": false,
     "estado": "saturado"
@@ -100,15 +87,15 @@
    "secado": {
     "dias_atras": 10,
     "dias_adelante": 7,
-    "et0_ult_mm": 54.9,
+    "et0_ult_mm": 55.4,
     "et0_ult_normal_mm": 54.0,
-    "et0_ult_pct": 102,
+    "et0_ult_pct": 103,
     "radiacion_ult_pct": 107,
-    "nubosidad_ult_media": 47,
+    "nubosidad_ult_media": 46,
     "nubosidad_ult_normal": 43,
     "dias_nublados_ult": 1,
-    "et0_prox_mm": 37.6,
-    "et0_prox_pct": 101
+    "et0_prox_mm": 35.9,
+    "et0_prox_pct": 96
    }
   },
   {
@@ -116,16 +103,16 @@
    "nombre": "San Antonio / Carlos Paz",
    "modelos": {
     "GFS": {
-     "max_3h_mm": 7.4,
+     "max_3h_mm": 7.1,
      "umbral_mm": 10.1,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-30 02:00"
+     "cuando": "2026-12-30 03:00"
     },
     "ICON": {
-     "max_3h_mm": 3.6,
+     "max_3h_mm": 0.6,
      "umbral_mm": 9.7,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-30 00:00"
+     "cuando": "2026-12-30 10:00"
     },
     "ECMWF": {
      "max_3h_mm": 2.4,
@@ -135,9 +122,9 @@
     }
    },
    "ensambles": {
-    "ECMWF ENS": 0.06,
-    "GFS ENS": 0.61,
-    "ICON EPS": 0.42
+    "ECMWF ENS": 0.12,
+    "GFS ENS": 0.77,
+    "ICON EPS": 0.17
    },
    "nivel": "naranja",
    "nivel_por_lluvia": "naranja",
@@ -145,8 +132,8 @@
     "smap_m3m3": 0.176,
     "smap_percentil": 97,
     "smap_fecha": "2026-12-27 22:30 UTC",
-    "estimado_hoy_m3m3": 0.166,
-    "estimado_hoy_percentil": 84,
+    "estimado_hoy_m3m3": 0.168,
+    "estimado_hoy_percentil": 87,
     "percentil": 97,
     "es_estimado": false,
     "estado": "saturado"
@@ -154,26 +141,32 @@
    "secado": {
     "dias_atras": 10,
     "dias_adelante": 7,
-    "et0_ult_mm": 56.1,
-    "et0_ult_normal_mm": 54.0,
-    "et0_ult_pct": 104,
-    "radiacion_ult_pct": 108,
-    "nubosidad_ult_media": 49,
-    "nubosidad_ult_normal": 43,
+    "et0_ult_mm": 56.6,
+    "et0_ult_normal_mm": 53.9,
+    "et0_ult_pct": 105,
+    "radiacion_ult_pct": 109,
+    "nubosidad_ult_media": 47,
+    "nubosidad_ult_normal": 44,
     "dias_nublados_ult": 3,
-    "et0_prox_mm": 36.9,
-    "et0_prox_pct": 99
+    "et0_prox_mm": 35.4,
+    "et0_prox_pct": 96
    }
   },
   {
    "cuenca": "Capital",
    "nombre": "Capital (experimental)",
    "modelos": {
+    "GFS": {
+     "max_3h_mm": 9.2,
+     "umbral_mm": 7.7,
+     "fuente_umbral": "24 h antes",
+     "cuando": "2026-12-30 06:00"
+    },
     "ICON": {
-     "max_3h_mm": 9.9,
+     "max_3h_mm": 0.6,
      "umbral_mm": 11.4,
      "fuente_umbral": "24 h antes",
-     "cuando": "2026-12-30 00:00"
+     "cuando": "2026-12-30 09:00"
     },
     "ECMWF": {
      "max_3h_mm": 1.5,
@@ -183,9 +176,9 @@
     }
    },
    "ensambles": {
-    "ECMWF ENS": 0.04,
-    "GFS ENS": 0.65,
-    "ICON EPS": 0.42
+    "ECMWF ENS": 0.02,
+    "GFS ENS": 0.9,
+    "ICON EPS": 0.15
    },
    "nivel": "naranja",
    "nivel_por_lluvia": "naranja",
@@ -193,7 +186,7 @@
     "smap_m3m3": 0.2,
     "smap_percentil": 96,
     "smap_fecha": "2026-12-27 22:30 UTC",
-    "estimado_hoy_m3m3": 0.211,
+    "estimado_hoy_m3m3": 0.213,
     "estimado_hoy_percentil": 99,
     "percentil": 96,
     "es_estimado": false,
@@ -202,21 +195,20 @@
    "secado": {
     "dias_atras": 10,
     "dias_adelante": 7,
-    "et0_ult_mm": 57.6,
-    "et0_ult_normal_mm": 58.1,
-    "et0_ult_pct": 99,
+    "et0_ult_mm": 57.7,
+    "et0_ult_normal_mm": 57.9,
+    "et0_ult_pct": 100,
     "radiacion_ult_pct": 106,
-    "nubosidad_ult_media": 46,
+    "nubosidad_ult_media": 44,
     "nubosidad_ult_normal": 41,
     "dias_nublados_ult": 3,
-    "et0_prox_mm": 40.0,
-    "et0_prox_pct": 101
+    "et0_prox_mm": 37.6,
+    "et0_prox_pct": 95
    }
   }
  ],
  "perspectiva": {
   "dias": [
-   "2026-12-29",
    "2026-12-30",
    "2026-12-31",
    "2027-01-01",
@@ -225,119 +217,120 @@
    "2027-01-04",
    "2027-01-05",
    "2027-01-06",
-   "2027-01-07"
+   "2027-01-07",
+   "2027-01-08"
   ],
   "cuencas": {
    "SierrasChicas": {
     "nombre": "Sierras Chicas",
     "suelo_saturado": true,
     "prob": [
-     0.24,
-     0.68,
+     0.6,
      0.0,
      0.0,
-     0.0,
-     0.17,
+     0.01,
      0.16,
+     0.13,
      0.16,
-     0.17,
-     0.21
+     0.23,
+     0.21,
+     0.08
     ],
     "mm": [
-     4.4,
-     11.6,
+     14.5,
      0.0,
      0.0,
-     0.0,
-     4.1,
+     0.1,
+     4.2,
      3.4,
-     4.4,
-     6.0,
-     6.2
+     4.2,
+     7.0,
+     5.5,
+     2.8
     ]
    },
    "Cosquin": {
     "nombre": "Cosquín",
     "suelo_saturado": true,
     "prob": [
-     0.2,
-     0.69,
+     0.61,
      0.0,
      0.0,
      0.01,
-     0.14,
+     0.17,
+     0.09,
      0.1,
-     0.13,
-     0.11,
-     0.18
+     0.21,
+     0.19,
+     0.05
     ],
     "mm": [
-     4.0,
-     11.1,
+     13.7,
      0.0,
      0.0,
-     0.1,
-     4.2,
-     3.7,
+     0.4,
      4.7,
-     6.1,
-     6.0
+     3.2,
+     4.4,
+     7.0,
+     5.9,
+     3.0
     ]
    },
    "SanAntonio_CPaz": {
     "nombre": "San Antonio / Carlos Paz",
     "suelo_saturado": true,
     "prob": [
-     0.39,
-     0.74,
+     0.65,
      0.0,
      0.0,
      0.01,
      0.21,
      0.14,
-     0.21,
      0.17,
-     0.21
+     0.32,
+     0.19,
+     0.12
     ],
     "mm": [
-     5.1,
-     10.3,
+     11.7,
      0.0,
      0.0,
-     0.2,
-     5.2,
-     5.3,
-     5.8,
-     6.4,
-     7.3
+     0.4,
+     5.4,
+     3.8,
+     5.5,
+     7.6,
+     6.5,
+     3.7
     ]
    },
    "Capital": {
     "nombre": "Capital (experimental)",
     "suelo_saturado": true,
     "prob": [
-     0.67,
-     0.93,
+     0.55,
      0.0,
      0.0,
      0.02,
-     0.13,
+     0.2,
+     0.17,
      0.23,
-     0.26,
-     0.13,
-     0.27
+     0.34,
+     0.27,
+     0.11
     ],
     "mm": [
-     7.9,
-     13.2,
+     12.0,
      0.0,
      0.0,
      0.0,
-     3.0,
-     3.6,
-     4.8,
-     2.4,
-     5.0
+     4.1,
+     2.0,
+     3.9,
+     8.0,
+     5.7,
+     2.1
     ]
    }
   }
