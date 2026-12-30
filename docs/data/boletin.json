@@ -37,11 +37,25 @@
     "smap_m3m3": 0.146,
     "smap_percentil": 95,
     "smap_fecha": "2026-12-27 22:30 UTC",
+    "estimado_hoy_m3m3": 0.145,
+    "estimado_hoy_percentil": 94,
     "percentil": 95,
     "es_estimado": false,
     "estado": "saturado"
    },
-   "secado": null
+   "secado": {
+    "dias_atras": 10,
+    "dias_adelante": 7,
+    "et0_ult_mm": 56.2,
+    "et0_ult_normal_mm": 56.6,
+    "et0_ult_pct": 99,
+    "radiacion_ult_pct": 106,
+    "nubosidad_ult_media": 48,
+    "nubosidad_ult_normal": 42,
+    "dias_nublados_ult": 4,
+    "et0_prox_mm": 36.5,
+    "et0_prox_pct": 94
+   }
   },
   {
    "cuenca": "Cosquin",
