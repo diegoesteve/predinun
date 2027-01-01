@@ -1,7 +1,7 @@
 {
- "generado": "2027-01-01 03:00",
+ "generado": "2027-01-01 04:00",
  "horas": 48,
- "smap_atraso_dias": 2.3,
+ "smap_atraso_dias": 2.4,
  "cuencas": [
   {
    "cuenca": "SierrasChicas",
@@ -20,7 +20,7 @@
      "cuando": "2027-01-03 02:00"
     },
     "ECMWF": {
-     "max_3h_mm": 0.2,
+     "max_3h_mm": 0.4,
      "umbral_mm": 12.3,
      "fuente_umbral": "24 h antes",
      "cuando": "2027-01-02 16:00"
@@ -37,23 +37,13 @@
     "smap_m3m3": 0.14,
     "smap_percentil": 91,
     "smap_fecha": "2026-12-29 22:30 UTC",
+    "estimado_hoy_m3m3": 0.139,
+    "estimado_hoy_percentil": 90,
     "percentil": 91,
     "es_estimado": false,
     "estado": "saturado"
    },
-   "secado": {
-    "dias_atras": 10,
-    "dias_adelante": 7,
-    "et0_ult_mm": 55.3,
-    "et0_ult_normal_mm": 56.4,
-    "et0_ult_pct": 98,
-    "radiacion_ult_pct": 109,
-    "nubosidad_ult_media": 40,
-    "nubosidad_ult_normal": 42,
-    "dias_nublados_ult": 3,
-    "et0_prox_mm": 38.5,
-    "et0_prox_pct": 100
-   }
+   "secado": null
   },
   {
    "cuenca": "Cosquin",
@@ -63,7 +53,7 @@
      "max_3h_mm": 0.0,
      "umbral_mm": 13.0,
      "fuente_umbral": "24 h antes",
-     "cuando": null
+     "cuando": "2027-01-03 04:00"
     },
     "ICON": {
      "max_3h_mm": 0.3,
@@ -75,7 +65,7 @@
      "max_3h_mm": 0.3,
      "umbral_mm": 10.6,
      "fuente_umbral": "24 h antes",
-     "cuando": "2027-01-02 18:00"
+     "cuando": "2027-01-02 17:00"
     }
    },
    "ensambles": {
@@ -89,8 +79,8 @@
     "smap_m3m3": 0.142,
     "smap_percentil": 91,
     "smap_fecha": "2026-12-29 22:30 UTC",
-    "estimado_hoy_m3m3": 0.137,
-    "estimado_hoy_percentil": 83,
+    "estimado_hoy_m3m3": 0.136,
+    "estimado_hoy_percentil": 81,
     "percentil": 91,
     "es_estimado": false,
     "estado": "saturado"
@@ -105,8 +95,8 @@
     "nubosidad_ult_media": 38,
     "nubosidad_ult_normal": 43,
     "dias_nublados_ult": 1,
-    "et0_prox_mm": 36.2,
-    "et0_prox_pct": 98
+    "et0_prox_mm": 34.1,
+    "et0_prox_pct": 92
    }
   },
   {
@@ -117,7 +107,7 @@
      "max_3h_mm": 0.1,
      "umbral_mm": 10.1,
      "fuente_umbral": "24 h antes",
-     "cuando": "2027-01-03 03:00"
+     "cuando": "2027-01-03 04:00"
     },
     "ICON": {
      "max_3h_mm": 0.0,
@@ -126,7 +116,7 @@
      "cuando": "2027-01-02 19:00"
     },
     "ECMWF": {
-     "max_3h_mm": 0.8,
+     "max_3h_mm": 0.5,
      "umbral_mm": 8.8,
      "fuente_umbral": "24 h antes",
      "cuando": "2027-01-02 15:00"
@@ -143,8 +133,8 @@
     "smap_m3m3": 0.171,
     "smap_percentil": 91,
     "smap_fecha": "2026-12-29 22:30 UTC",
-    "estimado_hoy_m3m3": 0.158,
-    "estimado_hoy_percentil": 68,
+    "estimado_hoy_m3m3": 0.157,
+    "estimado_hoy_percentil": 65,
     "percentil": 91,
     "es_estimado": false,
     "estado": "saturado"
@@ -159,19 +149,25 @@
     "nubosidad_ult_media": 39,
     "nubosidad_ult_normal": 44,
     "dias_nublados_ult": 3,
-    "et0_prox_mm": 35.8,
-    "et0_prox_pct": 98
+    "et0_prox_mm": 33.7,
+    "et0_prox_pct": 92
    }
   },
   {
    "cuenca": "Capital",
    "nombre": "Capital (experimental)",
    "modelos": {
-    "ICON": {
+    "GFS": {
      "max_3h_mm": 0.0,
-     "umbral_mm": 11.4,
+     "umbral_mm": 7.7,
      "fuente_umbral": "24 h antes",
      "cuando": null
+    },
+    "ICON": {
+     "max_3h_mm": 0.1,
+     "umbral_mm": 11.4,
+     "fuente_umbral": "24 h antes",
+     "cuando": "2027-01-03 04:00"
     },
     "ECMWF": {
      "max_3h_mm": 0.0,
@@ -182,8 +178,7 @@
    },
    "ensambles": {
     "ECMWF ENS": 0.0,
-    "GFS ENS": 0.0,
-    "ICON EPS": 0.0
+    "GFS ENS": 0.0
    },
    "nivel": "verde",
    "nivel_por_lluvia": "verde",
@@ -191,8 +186,8 @@
     "smap_m3m3": 0.191,
     "smap_percentil": 93,
     "smap_fecha": "2026-12-29 22:30 UTC",
-    "estimado_hoy_m3m3": 0.176,
-    "estimado_hoy_percentil": 70,
+    "estimado_hoy_m3m3": 0.174,
+    "estimado_hoy_percentil": 66,
     "percentil": 93,
     "es_estimado": false,
     "estado": "saturado"
@@ -204,11 +199,11 @@
     "et0_ult_normal_mm": 57.7,
     "et0_ult_pct": 99,
     "radiacion_ult_pct": 109,
-    "nubosidad_ult_media": 36,
+    "nubosidad_ult_media": 37,
     "nubosidad_ult_normal": 42,
     "dias_nublados_ult": 3,
-    "et0_prox_mm": 39.9,
-    "et0_prox_pct": 102
+    "et0_prox_mm": 36.3,
+    "et0_prox_pct": 93
    }
   }
  ],
@@ -226,34 +221,6 @@
    "2027-01-10"
   ],
   "cuencas": {
-   "SierrasChicas": {
-    "nombre": "Sierras Chicas",
-    "suelo_saturado": true,
-    "prob": [
-     0.0,
-     0.0,
-     0.11,
-     0.05,
-     0.01,
-     0.22,
-     0.39,
-     0.13,
-     0.08,
-     0.01
-    ],
-    "mm": [
-     0.0,
-     0.0,
-     4.2,
-     2.9,
-     0.6,
-     8.1,
-     12.6,
-     2.7,
-     1.8,
-     0.7
-    ]
-   },
    "Cosquin": {
     "nombre": "Cosquín",
     "suelo_saturado": true,
@@ -316,26 +283,26 @@
     "prob": [
      0.0,
      0.0,
-     0.11,
-     0.03,
+     0.09,
+     0.04,
      0.01,
-     0.21,
-     0.51,
-     0.19,
+     0.38,
+     0.48,
+     0.15,
      0.1,
-     0.02
+     0.03
     ],
     "mm": [
      0.0,
      0.0,
-     2.7,
-     1.2,
-     0.1,
-     7.0,
-     13.7,
+     2.9,
+     1.7,
+     0.3,
+     10.4,
+     12.8,
      2.5,
-     0.1,
-     0.0
+     1.4,
+     0.2
     ]
    }
   }
